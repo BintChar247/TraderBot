@@ -42952,18 +42952,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-09-22T08:21:10Z",
-      "routine": "daily-summary",
-      "status": "success",
-      "summary": "EOD 2026-09-22 Day 112 Wk23 Day2 BI-RDG-T-0: equity IDR 9.716B (0.00% today). Alpha +1.01pp vs IHSG provisional -1.01% (~6,320). Cum alpha +14.37pp Tue provisional vs Mon reconciled +13.02pp = +1.35pp EXPANSION Day-5. 0 positions, 100% cash Day 65. Trades this week 0/3 (23rd consecutive zero-trade week candidate). No risk alerts.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "Day 112 EOD snapshot committed to TRADE-LOG.md + RISK-STATE.json + dashboard/data.json; IHSG Tue provisional ~6,320 pending Wed reconciliation"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-09-23T00:10:14Z",
       "routine": "pre-market",
       "status": "success",
@@ -47391,6 +47379,36 @@
           "detail": "Day 167 EOD snapshot committed; IHSG Fri Nov 27 PENDING multi-source (6-day backlog); Wk 32 FULL CLOSE = 32nd consecutive zero-trade week; dashboard+RISK-STATE updated"
         }
       ]
+    },
+    {
+      "timestamp": "2026-11-30T00:08:21Z",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "Scanned 50 watchlist tickers under DQG-Day-199 outage. Top: BBCA 6/10 (Rp5,650 Nov 19; TP 6,775 +19.9%; post-RDG top net-SELL Rp321B; gate-blocked) + BBRI 6/10 (Rp3,090 Nov 19; TP 3,360; Wk31 top foreign net-BUY Rp380B; gate-blocked). All 50 SKIP under crisis-track FURTHER-ESCALATED 0.50-1.75/5 gap 3.25-4.50/5 STILL BINDING. BRPT+BRMS passive outflow Dec 1 effective Day T-1 TODAY close cutoff Rp ~980B Mirae recalc. 33rd consecutive zero-trade week Day 1 OPEN target.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned under DQG-Day-199 outage"
+        },
+        {
+          "type": "research",
+          "detail": "2 candidates scored >=6 both PRE-BLOCKED crisis-track gate"
+        },
+        {
+          "type": "research",
+          "ticker": "BBCA",
+          "detail": "score 6/10 \u2014 Q3 BEAT + Nov 19 top foreign net-SELL post-RDG Day T+12 HIKE-NIM-compression countersignal"
+        },
+        {
+          "type": "research",
+          "ticker": "BBRI",
+          "detail": "score 6/10 \u2014 Q3 Rp 48.2T absolute leader + Wk 31 top foreign net-BUY Rp 380.49B contrarian outlier"
+        },
+        {
+          "type": "risk",
+          "detail": "BRPT+BRMS passive outflow Dec 1 effective Day T-1 TODAY close cutoff Rp ~980B Mirae"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -47406,48 +47424,48 @@
     "ihsg_level": 5247.88,
     "ihsg_change_pct": -1.07,
     "ihsg_date": "2026-11-18",
-    "ihsg_source": "CNBC Indonesia + Bisnis + Kumparan triple-source reconciled FRESHEST Day-9 carry (Nov 19 partial dual-source conflict journalarta 5,181.14 vs Bisnis 5,194.141 not elevated to FRESHEST; 5-day Wk 32 backlog Fri Nov 20 + Mon-Thu Nov 23-26 PENDING)",
+    "ihsg_source": "CNBC Indonesia + Bisnis + Kumparan triple-source reconciled FRESHEST Day-12 carry (Nov 19 partial dual-source conflict journalarta 5,181.14 vs Bisnis 5,194.14 not elevated to FRESHEST; 6-day Wk 32 backlog Fri Nov 20 + Mon-Fri Nov 23-27 PENDING)",
     "idr_usd_jisdor": 18275,
     "idr_usd_date": "2026-11-19",
-    "idr_usd_source": "Databoks Nov 19 spot 18,275; Jisdor Nov 17 18,248.4 + Nov 18 18,244.6; Fri Nov 20 + Mon-Thu Nov 23-26 Jisdor fresh prints not surfaced",
-    "idr_stage": "Stage 5 pierced Day-28 carry band 18,244-18,275 \u2014 HIKE-reinforced defense under Destry-HAWKISH-PIVOT Day-9",
+    "idr_usd_source": "Databoks Nov 19 spot 18,275; Jisdor Nov 17 18,248.4 + Nov 18 18,244.6; Fri Nov 20 + Mon-Fri Nov 23-27 Jisdor fresh prints not surfaced",
+    "idr_stage": "Stage 5 pierced Day-31 carry band 18,244-18,275 \u2014 HIKE-reinforced defense under Destry-HAWKISH-PIVOT Day-12",
     "cpi_mom_pct": 0.22,
     "cpi_yoy_pct": 3.23,
     "cpi_core_yoy_pct": 2.56,
-    "cpi_date": "2026-10 (BPS release Nov 2)",
-    "regime": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day128 + IDR-STAGE-5-PIERCED-Day-28 + MSCI-STANDALONE-Day-T+43 + MSCI-Nov-11-binary-RESOLVED-status-quo-Day-T+16 + BI-RDG-HIKE-25bp-Day-T+9 + Destry-HAWKISH-PIVOT-Day-9 + DQG-Day-198 + Crisis-track-gate-0.50-1.75/5-FURTHER-ESCALATED-gap-3.25-4.50-STILL-BINDING",
+    "cpi_date": "2026-10 (BPS release Nov 2; Nov CPI release early Dec pending)",
+    "regime": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day131 + IDR-STAGE-5-PIERCED-Day-31 + MSCI-STANDALONE-Day-T+46 + MSCI-Nov-11-binary-RESOLVED-status-quo-Day-T+19 + BI-RDG-HIKE-25bp-Day-T+12 + Destry-HAWKISH-PIVOT-Day-12 + DQG-Day-199 + BRPT+BRMS-passive-outflow-Dec-1-effective-Day-T-1-TODAY + Crisis-track-gate-0.50-1.75/5-FURTHER-ESCALATED-gap-3.25-4.50-STILL-BINDING",
     "foreign_net_sell_ytd_idrT": -97.6,
     "crisis_track_gate_score": "0.50-1.75/5 (gap 3.25-4.50/5 STILL BINDING)",
-    "msci_next_event": "BRPT+BRMS passive outflow Dec 1 effective (Mon Nov 30 close cutoff); Mirae recalc ~Rp 980B combined",
-    "bi_rdg_next": "Dec 2026 meeting T-weeks (one economist expects another 25bp hike to 6.25%)",
-    "updated": "2026-11-27T07:00:00+07:00"
+    "msci_next_event": "BRPT+BRMS passive outflow Dec 1 effective TODAY Mon Nov 30 close cutoff; Mirae recalc ~Rp 980B combined (vs Katadata Rp 1.2T earlier, vs Ajaib Rp 2.77T pre-announcement)",
+    "bi_rdg_next": "Dec 15-16 2026 meeting T-15/16 (one economist expects another 25bp hike to 6.25%); FOMC Dec 8-9 T-8/9 paired overlay",
+    "updated": "2026-11-30T07:00:00+07:00"
   },
   "research": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "holiday": false,
-    "as_of_date": "2026-11-27",
+    "as_of_date": "2026-11-30",
     "as_of_time": "07:00 WIB",
-    "as_of_label": "Pre-market Fri Nov 27 2026 Wk 32 Day 5 OPEN \u2014 US-Thanksgiving-thin-overnight \u2014 Wk 32 weekly review filing TODAY 16:00 WIB window",
+    "as_of_label": "Pre-market Mon Nov 30 2026 Wk 33 Day 1 OPEN \u2014 33rd consecutive zero-trade week Day 1 OPEN target \u2014 BRPT+BRMS passive outflow Dec 1 effective Day T-1 TODAY close cutoff \u2014 US-Thanksgiving + Fri half-day overnight-thin signal carry \u2014 DQG-Day-199",
     "ihsg_last": 5247.88,
-    "ihsg_last_label": "Wed Nov 18 2026 CNBC Indonesia + Bisnis + Kumparan triple-source reconciled FRESHEST Day-9 carry (5-day Fri Nov 20 + Mon-Thu Nov 23-26 backlog persists)",
+    "ihsg_last_label": "Wed Nov 18 2026 CNBC Indonesia + Bisnis + Kumparan triple-source reconciled FRESHEST Day-12 carry (6-day Fri Nov 20 + Mon-Fri Wk 32 Nov 23-27 backlog persists)",
     "candidates_scored_ge_6": 2,
     "top_candidates": [
       {
         "ticker": "BBCA",
         "score": 6,
         "sector": "Banking",
-        "note": "Q3 BEAT +9% NIM +30bp; Nov 19 carry ~5,650; HIKE-NIM-compression countersignal Day T+9; TP 6,775 Kontan; SKIP (crisis-track gate FURTHER-ESCALATED)"
+        "note": "Q3 BEAT +9% NIM +30bp; Nov 19 carry ~5,650 -1.74% top foreign net-SELL Rp 321.28B post-RDG; HIKE-NIM-compression countersignal Day T+12; TP 6,775 Kontan (+19.9% upside); SKIP (crisis-track gate FURTHER-ESCALATED 0.50-1.75/5)"
       },
       {
         "ticker": "BBRI",
         "score": 6,
         "sector": "Banking",
-        "note": "Q3 absolute leader Rp 48.2T; Nov 19 contrarian big-4 outlier +1.64%; Wk 31 foreign-flow top net-BUY Rp 380.49B; TP 3,360; SKIP (gate)"
+        "note": "Q3 absolute leader Rp 48.2T; Nov 19 contrarian big-4 outlier +1.64%; Wk 31 top foreign net-BUY Rp 380.49B; TP 3,360 Kontan (+8.7%); SKIP (gate)"
       }
     ],
-    "updated": "2026-11-27T07:00:00+07:00"
+    "updated": "2026-11-30T07:00:00+07:00"
   },
-  "last_updated": "2026-11-27T15:15:00+07:00",
+  "last_updated": "2026-11-30T07:00:00+07:00",
   "market": {
     "ihsg_close": 6038.989,
     "ihsg_close_basis": "Mon Oct 5 sesi I 6,038.989 (+0.03% chain-basis vs Fri Oct 2 RECONCILED prev close 6,036.88); 2-source cluster Beritamoneter+Periskop; Journalarta post-market ~6,055 secondary signal (sesi II TBD Tue pre-market reconciliation)",
@@ -47457,20 +47475,20 @@
     "ihsg_source": "Beritamoneter sesi I + Periskop sesi II open 2-source cluster; Journalarta post-market ~6,055 single-source secondary signal"
   },
   "pre_market": {
-    "date": "2026-11-27",
-    "day_label": "Wk 32 Day 5 OPEN \u2014 Q4-2026-Week-9-Day-5 \u2014 Fri Nov 27 \u2014 Day 169 trial / Day 128 since KLBF hard-cut \u2014 32ND CONSECUTIVE ZERO-TRADE WEEK Day 5 OPEN target \u2014 US-THANKSGIVING-THU-Nov-26-CLOSED + HALF-DAY-FRI-NOV-27-overnight-thin-abbreviated \u2014 Post-BI-RDG-Nov-17-18-Day-T+9-HIKE-25bp-to-6%-first-hike-under-Destry \u2014 Destry-HAWKISH-PIVOT-Day-9 \u2014 MSCI-STANDALONE-Day-T+43 (through Apr 30 2027) \u2014 MSCI-Nov-11-binary-RESOLVED-status-quo-Day-T+16 \u2014 DQG-Day-198 \u2014 IDR-Stage-5-pierced-Day-28-band-18,244-18,275 \u2014 JSMR-EGM-Wed-Nov-25-outcome-PENDING \u2014 BRPT+BRMS-passive-outflow-Dec-1-effective-T+4 \u2014 HSC-exclusion-Day-24 \u2014 BEI-UMA-Day-22 \u2014 Crisis-track-gate-0.50-1.75/5-maintained-gap-3.25-4.50-STILL-BINDING",
-    "regime_label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day128-Wk32-Day-5-OPEN-32ND-CONSECUTIVE-ZERO-TRADE-WEEK-Day-5-target-Post-BI-RDG-Nov-17-18-Day-T+9-HIKE-25bp-to-6%-Destry-HAWKISH-PIVOT-Day-9-MSCI-STANDALONE-overlay-Day-T+43-MSCI-Nov-11-binary-RESOLVED-status-quo-Day-T+16-DQG-Day-198-IDR-Stage-5-pierced-Day-28-US-THANKSGIVING-THU-Nov-26-CLOSED-Fri-Nov-27-HALF-DAY-overnight-thin-abbreviated-JSMR-EGM-Wed-outcome-PENDING-BRPT+BRMS-Dec-1-T+4-Crisis-track-gate-0.50-1.75/5-gap-3.25-4.50-STILL-BINDING",
+    "date": "2026-11-30",
+    "day_label": "Wk 33 Day 1 OPEN \u2014 Q4-2026-Week-10-Day-1 \u2014 Mon Nov 30 \u2014 Day 170 trial / Day 131 since KLBF hard-cut \u2014 33RD CONSECUTIVE ZERO-TRADE WEEK Day 1 OPEN target \u2014 Post-BI-RDG-Nov-17-18-Day-T+12-HIKE-25bp-to-6%-first-hike-under-Destry \u2014 Destry-HAWKISH-PIVOT-Day-12 \u2014 MSCI-STANDALONE-Day-T+46 (through Apr 30 2027) \u2014 MSCI-Nov-11-binary-RESOLVED-status-quo-Day-T+19 \u2014 DQG-Day-199 \u2014 IDR-Stage-5-pierced-Day-31-band-18,244-18,275 \u2014 BRPT+BRMS-passive-outflow-Dec-1-effective-Day-T-1-TODAY-close-cutoff (Rp ~980B Mirae) \u2014 JSMR-EGM-Wed-Nov-25-outcome-Day-T+3-PENDING \u2014 ADHI+PTPP-merger-push-end-Nov-cutoff-TODAY-EOD \u2014 Wk-32-weekly-review-filed-on-time-Fri-Nov-27-=-3-of-4-toward-formal-RE-REMOVAL \u2014 Wk-33-Fri-Dec-4-formal-clearance-target \u2014 Crisis-track-gate-0.50-1.75/5-maintained-gap-3.25-4.50-STILL-BINDING",
+    "regime_label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day131-Wk33-Day-1-OPEN-33RD-CONSECUTIVE-ZERO-TRADE-WEEK-Day-1-target-Post-BI-RDG-Nov-17-18-Day-T+12-HIKE-25bp-to-6%-Destry-HAWKISH-PIVOT-Day-12-MSCI-STANDALONE-overlay-Day-T+46-MSCI-Nov-11-binary-RESOLVED-status-quo-Day-T+19-DQG-Day-199-IDR-Stage-5-pierced-Day-31-BRPT+BRMS-Dec-1-effective-Day-T-1-TODAY-close-cutoff-JSMR-EGM-Day-T+3-PENDING-ADHI+PTPP-merger-end-Nov-cutoff-TODAY-EOD-Wk-32-weekly-review-filed-Fri-Nov-27-3-of-4-formal-RE-REMOVAL-Wk-33-Fri-Dec-4-clearance-target-Crisis-track-gate-0.50-1.75/5-gap-3.25-4.50-STILL-BINDING",
     "ihsg_last_reconciled": 5247.88,
     "idr_last": 18275,
-    "brent_last": 91.55,
+    "brent_last": 92.51,
     "candidates_scored_6plus": 2,
     "candidates_tickers": [
       "BBCA",
       "BBRI"
     ],
-    "candidates_status": "both PRE-BLOCKED under crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 31 CLOSE carry maintained Wk 32 Day 1-5 \u2014 universal mechanical SKIP continues",
-    "top_risk": "Prabowo 70%-of-mining-profit Day-9 absorption + BRPT+BRMS passive outflow Dec 1 effective T+4 + Dec 2026 BI meeting potential +25bp HIKE policy-uncertainty-overhang + IHSG 5-day reconciliation backlog persists + Weekly-review Wk 32 filing TODAY 3-of-4 toward formal RE-REMOVAL",
-    "updated": "2026-11-27T07:00:00+07:00"
+    "candidates_status": "both PRE-BLOCKED under crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 32 CLOSE carry maintained Wk 33 Day 1 OPEN \u2014 universal mechanical SKIP continues",
+    "top_risk": "BRPT+BRMS passive outflow Dec 1 effective Day T-1 TODAY close cutoff Rp ~980B Mirae recalc + Prabowo 70%-of-mining-profit Day-12 absorption + Dec 15-16 BI meeting potential +25bp HIKE policy-uncertainty-overhang T-15/16 + IHSG 6-day reconciliation backlog persists + Wk 33 Fri Dec 4 weekly-review formal RE-REMOVAL clearance target",
+    "updated": "2026-11-30T07:00:00+07:00"
   },
   "activity": [
     {
