@@ -42895,6 +42895,104 @@
         null,
         null
       ]
+    },
+    {
+      "ticker": "BBCA",
+      "action": "SKIP",
+      "date": "2026-11-30",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "Indonesia's largest private bank; Q3 2026 NIM +30bp; TP Rp 6,775 Kontan Nov 19 (+19.9%); pre-blocked by crisis-track engagement gate.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "HIKE-NIM-compression Day T+12 countersignal; Nov 19 post-RDG BBCA top foreign net-SELL Rp 321.28B"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED + IDR Stage-5 Day-31 (18,244-18,275) + MSCI STANDALONE Day T+46 + BI HIKE 25bp Day T+12 + Destry-HAWKISH-PIVOT Day-12"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track gate FURTHER-ESCALATED 0.50-1.75/5; gap 3.25-4.50/5 STILL BINDING vs 5.00/5 DE-ACTIVATION"
+        },
+        {
+          "type": "sizing",
+          "label": "0% \u2014 universal SKIP; 100% cash maintained"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-199 yfinance+GoAPI blocked \u2014 cluster saturation not achievable"
+        }
+      ],
+      "reasoning": "Hard Rule 2026-07-17 CRISIS-TRACK ENGAGEMENT GATE forbids all new BUY entries until ALL 5 re-entry criteria concurrent. Mechanical SKIP regardless of fundamentals.",
+      "gate_results": [
+        null,
+        null,
+        null,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "ticker": "BBRI",
+      "action": "SKIP",
+      "date": "2026-11-30",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "Q3 Rp 48.2T absolute profit leader; micro-credit structural moat; TP Rp 3,360 Kontan (+8.7%); pre-blocked by crisis-track engagement gate.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Thu Nov 19 contrarian big-4 outlier +1.64%; Wk 31 foreign-flow top net-BUY Rp 380.49B"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED + IDR Stage-5 Day-31 + BI HIKE Day T+12 + Destry-HAWKISH-PIVOT Day-12"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track gate FURTHER-ESCALATED 0.50-1.75/5; gap 3.25-4.50/5 STILL BINDING"
+        },
+        {
+          "type": "sizing",
+          "label": "0% \u2014 universal SKIP; 100% cash maintained"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-199 yfinance+GoAPI blocked \u2014 cluster saturation not achievable"
+        }
+      ],
+      "reasoning": "Hard Rule 2026-07-17 pre-blocks all BUY entries regardless of fundamentals until ALL 5 re-entry criteria concurrent; mechanical SKIP same as BBCA.",
+      "gate_results": [
+        null,
+        null,
+        null,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        null,
+        null,
+        null
+      ]
     }
   ],
   "stats": {
@@ -42951,37 +43049,6 @@
     "updated": "2026-11-26"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-09-23T00:10:14Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Scanned 50 tickers. 12 candidates scored \u22656 (ICBP[7], BBCA/BBRI/BMRI/BBNI/PTBA/MEDC/PGAS/MDKA/UNVR/INDF/ASII/TLKM all 6). ALL pre-blocked: crisis-track gate ACTIVATED + DQG-Day-137 FAIL + overlays. Regime DEFENSIVE-INTENSIFIED Wk23 Day3 BI-RDG-DECISION-ANNOUNCEMENT-DAY (13:30-14:30 WIB). IDR 17,872 Day-3 BROKEN DEEPER. Brent SNAP-BACK 8 = COGS relief but MEDC/PGAS attenuation. IHSG Tue RECONCILED 6,277 (-1.69%) deeper vs provisional -1.01%.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned via WebSearch multi-source (DQG-Day-137 outage)"
-        },
-        {
-          "type": "research",
-          "detail": "12 candidates scored \u22656, all SKIP per crisis-track gate + DQG structural FAIL"
-        },
-        {
-          "type": "research",
-          "ticker": "ICBP",
-          "detail": "score 7/10 \u2014 Brent SNAP-BACK $98 COGS-relief material + Q2 core beat carryover"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 6/10 \u2014 Q2 BEAT H1 NI +17.5% but LQ45 top loser Tue -1.52%, post-buyback-expiry Day-10"
-        },
-        {
-          "type": "research",
-          "ticker": "MDKA",
-          "detail": "score 6/10 \u2014 earnings Sep 25 T-2 approach; T-2 pre-earnings avoid"
-        }
-      ]
-    },
     {
       "timestamp": "2026-09-23T02:18:13Z",
       "routine": "market-open",
@@ -47407,6 +47474,40 @@
         {
           "type": "risk",
           "detail": "BRPT+BRMS passive outflow Dec 1 effective Day T-1 TODAY close cutoff Rp ~980B Mirae"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T02:18:08Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed (33rd consecutive zero-trade week Day 1 OPEN). Universal SKIP all 50 watchlist tickers per crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 32 close carry maintained Wk 33 Day 1 OPEN. BBCA/BBRI score 6 both mechanical SKIP. 100% cash / 0 positions. DQG-Day-199 outage persists.",
+      "actions": [
+        {
+          "type": "skip",
+          "ticker": "BBCA",
+          "detail": "score 6 \u2014 crisis-track gate pre-block"
+        },
+        {
+          "type": "skip",
+          "ticker": "BBRI",
+          "detail": "score 6 \u2014 crisis-track gate pre-block"
+        },
+        {
+          "type": "warning",
+          "detail": "DQG-Day-199 yfinance+GoAPI outage; WebSearch carry basis only"
+        },
+        {
+          "type": "warning",
+          "detail": "Telegram notification channel BLOCKED Day 68+ structural proxy-403; stdout fallback"
+        },
+        {
+          "type": "info",
+          "detail": "Hard Rule 2026-07-17 CRISIS-TRACK ENGAGEMENT GATE binding; gap 3.25-4.50/5 STILL BINDING vs 5.00/5 DE-ACTIVATION"
+        },
+        {
+          "type": "info",
+          "detail": "BRPT+BRMS Dec 1 passive outflow T-1 close cutoff today; ADHI+PTPP merger end-Nov cutoff today EOD binary"
         }
       ]
     }
