@@ -43050,57 +43050,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-09-23T02:18:13Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed Wk23 Day3 BI-RDG-DECISION-DAY-2 announcement day. 13 candidates \u22656/10 (ICBP[7] + 12 at 6) all SKIP per crisis-track engagement gate ACTIVATED 0.65-0.85/5 (4.15-4.35 gap BINDING WIDER via IDR 17,872 Day-3 BROKEN DEEPER + Big-4 foreign net-sell + IHSG Tue reconciled -1.69%) + DQG-137 structural FAIL + individual overlays (coal exit PTBA; T-2 pre-earnings MDKA; Q2 MISS ASII; FADE-ON-BEAT TLKM). 23rd consecutive zero-trade week candidate Day-3.",
-      "actions": [
-        {
-          "type": "skip",
-          "ticker": "ICBP",
-          "detail": "Score 7; R:R 1.35:1 fails; crisis-track+DQG"
-        },
-        {
-          "type": "skip",
-          "ticker": "MEDC",
-          "detail": "Brent SNAP-BACK upstream ATTENUATION; R:R 1.77:1 fails"
-        },
-        {
-          "type": "skip",
-          "ticker": "PGAS",
-          "detail": "R:R 2.05:1 marginal but DQG+crisis-track override"
-        },
-        {
-          "type": "skip",
-          "ticker": "BBCA-BBRI-BMRI-BBNI",
-          "detail": "Big-4 BI-RDG-decision-day binary; net-sell continuation"
-        },
-        {
-          "type": "skip",
-          "ticker": "PTBA",
-          "detail": "Coal 2-strike sector-exit binds"
-        },
-        {
-          "type": "skip",
-          "ticker": "MDKA",
-          "detail": "T-2 pre-earnings avoid Sep 25 Fri"
-        },
-        {
-          "type": "skip",
-          "ticker": "UNVR-INDF-ASII-TLKM",
-          "detail": "All crisis-track ACTIVATED override"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG-Day-137 outage persists (yfinance+GoAPI blocked 137 sessions); per-ticker cluster narrowing unavailable"
-        },
-        {
-          "type": "warning",
-          "detail": "Crisis-track engagement gate ACTIVATED 4.15-4.35/5 gap BINDING WIDER"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-09-23T04:43:18Z",
       "routine": "midday",
       "status": "success",
@@ -47510,6 +47459,12 @@
           "detail": "BRPT+BRMS Dec 1 passive outflow T-1 close cutoff today; ADHI+PTPP merger end-Nov cutoff today EOD binary"
         }
       ]
+    },
+    {
+      "timestamp": "2026-11-30T04:34:59Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "Zero open positions. No cuts, no stop tightens, no thesis exits. Mechanically vacuous scan."
     }
   ],
   "exposure": {
