@@ -17847,3 +17847,44 @@ _(none — book fully de-risked Day 120 since Mon Jul 6 KLBF hard-cut; 100% cash
 - **RISK-STATE.json updated per STEP 5b:** daily_pnl_pct 0.0 / weekly_pnl_pct 0.0 / current_equity 9,716,207,500 / peak_equity 10,026,617,500 (unchanged) / drawdown_from_peak_pct -3.10 / trading_halted false / halt_reason null / updated 2026-11-30.
 - **Notification path:** scripts/notify.sh EOD summary dispatched per scheduler-mandated format; TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID exported inline per scheduler prompt.
 - **Next scheduled touchpoint:** Tue Dec 1 07:00 WIB pre-market research (Wk 33 Day 2).
+
+### 2026-12-01 EOD (Day 169, Tue — Wk 33 Day 2 CLOSE — Q4-2026-WEEK-10-DAY-2 — POST-CABINET-RESHUFFLE-Day-58 — DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY-132 — MSCI-STANDALONE-OVERLAY-Day-T+47 (through Apr 30 2027) — MSCI-NOV-11-BINARY-RESOLVED-STATUS-QUO-Day-T+20 — POST-BI-RDG-NOV-17-18-DAY-T+13-ABSORPTION-HIKE-25bp-to-6%-first-hike-under-Destry — DESTRY-HAWKISH-PIVOT-Day-13 — 33RD CONSECUTIVE ZERO-TRADE WEEK Day 2 CLOSE — Day 132 since KLBF hard-cut Jul 6 — HSC-EXCLUSION-METHODOLOGY-SHIFT-Day-28 — BEI-NEW-SUSPENSION-UMA-RULES-Nov-2026-Day-26 — IDR-STAGE-5-PIERCED-Day-32-band-18,244-18,275 — OJK-Rp-2.1T-fines-DSSA/BREN/CUAN-structural-overhang-carry — IHSG-WED-NOV-18-RECONCILED-5,247.88-CNBC+Bisnis+Kumparan-TRIPLE-SOURCE-FRESHEST-anchor-Day-13-carry — IHSG-THU-NOV-19-5,181.14-journalarta-single-source-partial-Day-5-carry — IHSG-Fri-Nov-20-+-Mon-Nov-23-+-Tue-Nov-24-+-Wed-Nov-25-+-Thu-Nov-26-+-Fri-Nov-27-+-Mon-Nov-30-+-Tue-Dec-1-PENDING-multi-source-8-day-backlog — DQG-Day-200-outage-persists — FOREIGN-FLOW-Wk-31-weekly-net-BUY-Rp-462B-Katadata-reconcile-vs-YTD-net-SELL-~-Rp-97.6-98T-overhang + Wk-32-Mon-Fri-+-Wk-33-Mon-Tue-PENDING-7-session-reconcile — Brent-crash-Day-23-COGS-RELIEF-~$91-92-band-sustained — LQ45/IDX80-rebalance-effective-Nov-18-Day-T+13-absorption — BRPT-BRMS-passive-outflow-Dec-1-EFFECTIVE-TODAY-T0-close-cutoff-Mirae-~Rp-2.77T — ADHI+PTPP-MERGER-push-end-Nov-DAY-AFTER-cutoff — JSMR-EGM-Wed-Nov-25-outcome-T+4-PENDING — Prabowo-70%-mining-profit-directive-Day-13-absorption — FOMC-Dec-8-9-T-7/8-upcoming — Dec-15-16-BI-RDG-T-14/15-policy-uncertainty-overhang — 118 CONSECUTIVE ZERO DAILY P&L SESSIONS)
+
+- Total equity: IDR 9,716,207,500
+- Daily P&L: IDR 0 (0.00%)
+- IHSG daily: PENDING (Tue Dec 1 sesi II close not surfaced at 15:15 WIB fire; DQG-Day-200 sesi II lag pattern; 8-day backlog Fri Nov 20 + Mon-Fri Nov 23-27 + Mon Nov 30 + Tue Dec 1)
+- Daily alpha: PENDING (contingent on Tue Dec 1 IHSG reconcile)
+- Cash: IDR 9,716,207,500 (100.0% of equity)
+- Trades today: 0
+- Trades this week: 0/3 (Wk 33 Day 2 CLOSE — 33RD CONSECUTIVE ZERO-TRADE WEEK Day 2 CLOSE confirmed)
+- Phase-to-date P&L: IDR -283,792,500 (-2.84%)
+- Peak equity: IDR 10,026,617,500 (Day 3, Apr 22) — drawdown -3.10% from peak (deeply within -15% cap)
+- Weekly P&L (Wk 33 Day 2 CLOSE): 0.00% (zero-trade day-2 carry; well within -5% cap)
+
+#### Open Positions
+
+| Ticker | Shares | Avg Cost (IDR) | Last (IDR) | Unrealized P&L | Days Held |
+|--------|--------|----------------|------------|----------------|-----------|
+| (none) | — | — | — | — | — |
+
+#### Notes
+
+- **Broker reconcile:** `broker.sh portfolio` → mode=paper / equity 9,716,207,500 / cash 9,716,207,500 / buying_power 9,716,207,500 / realised -294,172,500 / unrealised 0 / positions []. `broker.sh positions` → count=0. Reconciled OK with Tue Dec 1 09:15 WIB market-open + 11:30 WIB midday scan snapshots (0 positions all three sides). No discrepancy.
+- **No trades today (Wk 33 Day 2 CLOSE — Day 132 since KLBF hard-cut Jul 6 — 33RD CONSECUTIVE ZERO-TRADE WEEK Day 2 CLOSE).** Market-open 09:15 universal SKIP all watchlist per crisis-track engagement gate FURTHER-ESCALATED; BBCA/BBRI both 6/10 SKIP gate per pre-market. Midday + EOD mechanically vacuous (n=0 positions; no mark-to-market or stop-adjustment work required).
+- **IHSG multi-source — NO NEW RECONCILE at 15:15 WIB fire.** Wed Nov 18 CNBC+Bisnis+Kumparan triple-source 5,247.88 REMAINS FRESHEST reconciled anchor Day-13 carry. Thu Nov 19 journalarta single-source 5,181.14 Day-5 partial (Bisnis dual-source 5,194 conflict unreconciled). Fri Nov 20 + Mon Nov 23 + Tue Nov 24 + Wed Nov 25 + Thu Nov 26 + Fri Nov 27 + Mon Nov 30 + Tue Dec 1 all PENDING multi-source — 8-day backlog persists. DQG-Day-200 sesi II lag 74th+ cumulative; typical 15:00-17:00 WIB publication window still live at 15:15 WIB fire. Full backlog reconciliation deferred to Wed Dec 2 pre-market.
+- **DQG-Day-200 outage persists:** yfinance + GoAPI blocked 200 consecutive sessions since Apr 21 (bicentennial milestone); WebSearch multi-source override operational — Wed Nov 18 triple-source FRESHEST Day-13 carry; 8-day cluster not saturated at EOD fire; per-ticker fresh-mark cluster narrowing NOT achievable → Data Quality Gate structural FAIL for all buy-side gate checks (mechanically vacuous regardless; no positions to mark).
+- **Alpha carry:** Wed Nov 18 5,247.88 FRESHEST basis Day-13 → IHSG cumulative from 7,634 (Apr 20 start) = **-31.26%**; portfolio cumulative -2.84%; **cumulative alpha ≈ +28.42pp** Wed Nov 18 reconciled basis Day-13 FRESHEST (unchanged; Nov 19 partial single-source not elevated to FRESHEST pending multi-source triangulation).
+- **IDR Stage 5 >18,100 trigger PIERCED Day-32 band 18,244-18,275:** Tue Dec 1 Jisdor fresh print not surfaced at EOD fire; Thu Nov 19 Databoks spot 18,275 + Nov 17 Databoks Jisdor 18,248.4 Stage 5 Day-32 band anchor carry. Sub-17,750 criterion-a 3-of-3 reversal structurally impossible under current trajectory; BI-RDG HIKE 25bp outcome + Destry-HAWKISH-PIVOT-Day-13 reinforces IDR defense signal → Stage 5 persistence likely extended indefinitely under hawkish pivot. Stage 5 pierce bars any new entry.
+- **Foreign flow:** Wk 31 weekly aggregate net-BUY Rp 462B per Katadata reconcile Fri Nov 20 partial-counter to YTD net-SELL ~Rp 97.6-98T Bisnis Nov 14 anchor; Wk 32 Mon-Fri + Wk 33 Mon-Tue seven-session cluster reconcile pending (deferred to Wed Dec 2 pre-market).
+- **Brent crash Day-23 ~$91-92 band sustained COGS RELIEF unchanged.** No new aviation/petrochem buy-side activation under crisis-track gate.
+- **MSCI** — Nov 11 index review binary RESOLVED status-quo Day T+20 (BRPT, BRMS removed; 7 small-caps removed; no LQ45 removal). STANDALONE consultation overlay Day T+47 persists through Apr 30 2027. BRPT + BRMS passive outflow Dec 1 EFFECTIVE TODAY T0 close cutoff (Mirae ~Rp 2.77T combined) — absorption window begins Wed Dec 2.
+- **BI-RDG HIKE 25bp absorption Day T+13:** Destry-HAWKISH-PIVOT Day-13; NIM-compression transmission window continues on big-4 banks (BBCA/BBRI/BMRI/BBNI; does NOT override crisis-track gate per Hard Rule 2026-07-17). Dec 15-16 BI-RDG T-14/15 potential +25bp HIKE policy-uncertainty-overhang.
+- **Prabowo-70%-of-mining-profit directive Day-13 absorption:** sector-policy overhang persists (ANTM/INCO/MDKA/NCKL/MBMA/TINS carry -2.85 to -4.81% Nov 17 shock).
+- **JSMR EGM Wed Nov 25 outcome Day T+4:** LMJ+TOL→JTT merger binary + AoA amendment + board changes outcome PENDING multi-source reconcile (n=0 positions → mechanically vacuous).
+- **ADHI+PTPP merger push end-Nov cutoff:** day-after end-Nov EOD binary; structural-policy carry (n=0 positions → mechanically vacuous; both tickers mechanical SKIP under gate anyway).
+- **FOMC-Dec-8-9-T-7/8 upcoming:** overnight-signal volatility risk window; crisis-track gate baseline already accounts for US-macro transmission. Dec-15-16 BI-RDG T-14/15 potential +25bp follow-on.
+- **Risk alerts:** none triggered. Daily P&L 0.00% (>-2% cap OK). Weekly P&L 0.00% (>-5% cap OK). DD -3.10% from peak (>-12% alert threshold OK; deeply within -15% max drawdown cap). No positions → no -6% warnings, no -7% hard-cut triggers. No halt flags.
+- **dashboard/data.json updated:** 2026-12-01 EOD entry appended (ihsg_close null — Tue Dec 1 PENDING; Wed Nov 18 FRESHEST 5,247.88 Day-13 carry; portfolio_value 9,716,207,500; cumulative_pnl_pct -2.84; ihsg_cumulative_pct -31.26; alpha_pct +28.42pp Wed Nov 18 reconciled basis Day-13 unchanged).
+- **RISK-STATE.json updated per STEP 5b:** daily_pnl_pct 0.0 / weekly_pnl_pct 0.0 / current_equity 9,716,207,500 / peak_equity 10,026,617,500 (unchanged) / drawdown_from_peak_pct -3.10 / trading_halted false / halt_reason null / updated 2026-12-01.
+- **Notification path:** scripts/notify.sh EOD summary dispatched per scheduler-mandated format; TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID exported inline per scheduler prompt.
+- **Next scheduled touchpoint:** Wed Dec 2 07:00 WIB pre-market research (Wk 33 Day 3).
