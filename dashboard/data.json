@@ -43271,73 +43271,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-09-24T02:18:35Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed Wk23 Day4. All 11 score-6 candidates (BBCA/BBRI/BMRI/MEDC/PGAS/UNVR/ICBP/INDF/BSDE/CTRA/ASII) SKIP per Crisis-track engagement gate ACTIVATED (~1.10-1.35/5; 3.65-3.90/5 gap BINDING) + DQG-Day-138 structural FAIL. 23rd consecutive zero-trade week.",
-      "actions": [
-        {
-          "type": "skip",
-          "ticker": "BBCA",
-          "detail": "crisis-track + DQG FAIL"
-        },
-        {
-          "type": "skip",
-          "ticker": "BBRI",
-          "detail": "post-buyback Day-11 + crisis-track"
-        },
-        {
-          "type": "skip",
-          "ticker": "BMRI",
-          "detail": "ex-div T+6 + crisis-track"
-        },
-        {
-          "type": "skip",
-          "ticker": "MEDC",
-          "detail": "Brent tailwind but R:R 1.77:1 fails + crisis-track"
-        },
-        {
-          "type": "skip",
-          "ticker": "PGAS",
-          "detail": "Brent tailwind + crisis-track blocks"
-        },
-        {
-          "type": "skip",
-          "ticker": "UNVR",
-          "detail": "IDR firming vs Brent COGS + crisis-track"
-        },
-        {
-          "type": "skip",
-          "ticker": "ICBP",
-          "detail": "Q2 core +50.6% + crisis-track"
-        },
-        {
-          "type": "skip",
-          "ticker": "INDF",
-          "detail": "sole net-inflow YTD + crisis-track"
-        },
-        {
-          "type": "skip",
-          "ticker": "BSDE",
-          "detail": "BI-HOLD property + crisis-track"
-        },
-        {
-          "type": "skip",
-          "ticker": "CTRA",
-          "detail": "BI-HOLD property + crisis-track"
-        },
-        {
-          "type": "skip",
-          "ticker": "ASII",
-          "detail": "IDR 2T buyback Day-22 + crisis-track"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG-Day-138 outage persists yfinance+GoAPI blocked 138 sessions"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-09-24T04:43:35Z",
       "routine": "midday",
       "status": "success",
@@ -47717,6 +47650,12 @@
           "detail": "IDR Jisdor RECORD LOW 18,392 Mon Nov 30 \u2014 Stage 5 Day-32 PIERCED, sub-17,750 criterion-a 3-of-3 reversal structurally impossible under HIKE-reinforced defense"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-01T04:35:07Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "No open positions (100% cash since 2026-07-06). No cuts, no stop tightens, no thesis exits. Silent routine; no file writes."
     }
   ],
   "exposure": {
