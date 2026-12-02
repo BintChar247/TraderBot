@@ -43393,59 +43393,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-09-25T02:17:51Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed. 9 candidates (score\u22655) all SKIP: BBRI/BBCA/BMRI/BBNI (banking) + PGAS + MDKA + ICBP/INDF (consumer) + TLKM (telco). All pre-blocked by crisis-track engagement gate ACTIVATED (~0.90-1.15/5, 3.85-4.10/5 gap binding) + DQG-Day-139 structural FAIL. 23rd consecutive zero-trade week (Day-5 CLOSE).",
-      "actions": [
-        {
-          "type": "skip",
-          "ticker": "BBRI",
-          "detail": "crisis-track gate + DQG FAIL"
-        },
-        {
-          "type": "skip",
-          "ticker": "BBCA",
-          "detail": "crisis-track gate + DQG FAIL"
-        },
-        {
-          "type": "skip",
-          "ticker": "BMRI",
-          "detail": "crisis-track gate + DQG FAIL; R:R 1.62:1 <2:1"
-        },
-        {
-          "type": "skip",
-          "ticker": "BBNI",
-          "detail": "crisis-track gate + DQG FAIL"
-        },
-        {
-          "type": "skip",
-          "ticker": "PGAS",
-          "detail": "crisis-track gate + DQG FAIL; Abadi LNG 22wk stale"
-        },
-        {
-          "type": "skip",
-          "ticker": "MDKA",
-          "detail": "crisis-track gate + DQG FAIL; Q3 earnings direct-catalyst pre-blocked"
-        },
-        {
-          "type": "skip",
-          "ticker": "ICBP",
-          "detail": "crisis-track gate + DQG FAIL; Brent-$107 COGS drag"
-        },
-        {
-          "type": "skip",
-          "ticker": "INDF",
-          "detail": "crisis-track gate + DQG FAIL; Brent-$107 COGS drag + IDR reversal"
-        },
-        {
-          "type": "skip",
-          "ticker": "TLKM",
-          "detail": "crisis-track gate + DQG FAIL; TLKM-FADE pattern MEDIUM"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-09-25T04:43:16Z",
       "routine": "midday",
       "status": "success",
@@ -47799,6 +47746,12 @@
           "detail": "DQG-Day-201 outage persists (yfinance+GoAPI 403 blocked 201 consecutive sessions)"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-02T04:35:29Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "Midday scan 2026-12-02: n=0 positions; all steps vacuously satisfied. No cuts, no stop-tightens, no thesis exits."
     }
   ],
   "exposure": {
