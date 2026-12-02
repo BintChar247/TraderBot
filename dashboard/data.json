@@ -43237,6 +43237,104 @@
         null,
         null
       ]
+    },
+    {
+      "ticker": "BBCA",
+      "action": "SKIP",
+      "date": "2026-12-02",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "Q3 BEAT +9% NIM +30bp; Dec 1 fresh asing-TOP-BUY on IHSG +1.51% rally; TP Rp 6,775 Kontan (+19.9% implied); pre-blocked crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 33 Day 3 OPEN.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Dec 1 BBCA asing-TOP-BUY (+Rp 618.89B all-market net-BUY reversal signal); Dec 15-16 BI-RDG T-13/14 overhang; FOMC Dec 8-9 T-6/7"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE-DAY133 + IDR Jisdor Nov 30 RECORD LOW 18,392 Stage 5 Day-33 + BI HIKE Day T+14 + Destry-HAWKISH-PIVOT Day-14 + MSCI STANDALONE Day T+48"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 (gap 3.25-4.50/5 STILL BINDING); Hard Rule 2026-07-17 forbids new BUY entries"
+        },
+        {
+          "type": "sizing",
+          "label": "0% of equity \u2014 universal mechanical SKIP"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-201 structural FAIL (yfinance+GoAPI blocked 201 sessions since Apr 21); per-ticker fresh-mark cluster narrowing not achievable"
+        }
+      ],
+      "reasoning": "Mechanical SKIP per CLAUDE.md 2026-07-17 Hard Rule \u2014 crisis-track engagement gate binds regardless of fundamentals or fresh bullish tape; requires concurrent 5 re-entry criteria (none yet met). IDR Stage 5 pierce sub-17,750 reversal structurally impossible under HIKE-reinforced defense trajectory.",
+      "gate_results": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "ticker": "BBRI",
+      "action": "SKIP",
+      "date": "2026-12-02",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "Q3 Rp 48.2T absolute profit leader; Dec 1 fresh asing-TOP-BUY (+Wk 31 anchor Rp 380.49B); TP Rp 3,360 Kontan (+8.7%); pre-blocked crisis-track engagement gate.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Dec 1 BBRI asing-TOP-BUY signal (+Wk 31 Rp 380.49B top net-BUY anchor = 2 asing-bullish-tape observations over 11 sessions); Dec 15-16 BI-RDG T-13/14; FOMC Dec 8-9 T-6/7"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE-DAY133 + IDR Stage 5 Day-33 + BI HIKE Day T+14 + Destry-HAWKISH-PIVOT Day-14 + MSCI STANDALONE Day T+48"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 (gap 3.25-4.50/5 STILL BINDING); Hard Rule 2026-07-17 forbids new BUY entries"
+        },
+        {
+          "type": "sizing",
+          "label": "0% of equity \u2014 universal mechanical SKIP"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-201 structural FAIL (yfinance+GoAPI blocked 201 sessions since Apr 21); per-ticker fresh-mark cluster narrowing not achievable"
+        }
+      ],
+      "reasoning": "Mechanical SKIP per CLAUDE.md 2026-07-17 Hard Rule \u2014 crisis-track engagement gate binds regardless of fundamentals. Post-Q3-print digestion phase + HIKE-NIM compression countersignal Day T+14 under Destry-HAWKISH-PIVOT. 5 re-entry criteria concurrent not met.",
+      "gate_results": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        false,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
     }
   ],
   "stats": {
@@ -43294,31 +43392,6 @@
     "updated": "2026-12-01"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-09-25T00:06:41Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Wk 23 Day 5 CLOSE + Weekly Review Fri. 50-ticker scan complete. 11 tickers score \u22655, 1 \u22657 (BBRI Q2 BEAT). ALL SKIP-CRISIS-TRACK. Brent $107 DEEP AMPLIFICATION + IDR 17,865 Day-1 reversal + UST 5.12% Day-2 breakout + foreign net-sell -Rp987bn Thu heavy. Gate ~0.90-1.15/5. DQG-Day-139 structural FAIL.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned"
-        },
-        {
-          "type": "research",
-          "detail": "11 tickers score \u22655, 0 promoted CANDIDATE"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 7/10 \u2014 Q2 BEAT H1 NI +17.5% post-buyback-expiry Day-12 SKIP-CRISIS-TRACK"
-        },
-        {
-          "type": "risk",
-          "detail": "Brent $107 DEEP AMPLIFICATION Day-1 from $101 Thu; IDR 17,865 Fri Day-1 reversal; UST 5.12% Day-2 breakout; foreign net-sell -Rp987bn Thu heavy"
-        }
-      ]
-    },
     {
       "timestamp": "2026-09-25T02:17:51Z",
       "routine": "market-open",
@@ -47702,6 +47775,28 @@
           "type": "research",
           "ticker": "BBRI",
           "detail": "score 6/10 \u2014 Q3 Rp 48.2T leader + Dec 1 asing-TOP-BUY (SKIP gate)"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-02T02:17:14Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed. Universal SKIP per crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 33 Day 3 OPEN (gap 3.25-4.50/5 binding). BBCA+BBRI Dec 1 asing-TOP-BUY signal does not lift gate per Hard Rule 2026-07-17. 0 positions / equity IDR 9,716,207,500 / 100% cash. 33rd consecutive zero-trade week.",
+      "actions": [
+        {
+          "type": "skip",
+          "ticker": "BBCA",
+          "detail": "crisis-track gate universal SKIP"
+        },
+        {
+          "type": "skip",
+          "ticker": "BBRI",
+          "detail": "crisis-track gate universal SKIP"
+        },
+        {
+          "type": "warning",
+          "detail": "DQG-Day-201 outage persists (yfinance+GoAPI 403 blocked 201 consecutive sessions)"
         }
       ]
     }
