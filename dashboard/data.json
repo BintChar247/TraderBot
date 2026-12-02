@@ -2685,6 +2685,30 @@
       "weekly_pnl_pct": 0.0,
       "halted": false,
       "halt_reason": null
+    },
+    {
+      "date": "2026-12-02",
+      "day_label": "Day 170 \u2014 Wk 33 Day 3 CLOSE \u2014 Q4-2026-Week-10-Day-3 \u2014 33RD CONSECUTIVE ZERO-TRADE WEEK Day 3 CLOSE \u2014 Day 133 since KLBF hard-cut Jul 6 \u2014 119 consecutive sessions 0.00% daily P&L \u2014 Destry-HAWKISH-PIVOT-Day-14 \u2014 IDR-Stage-5-pierced-Day-33-band-18,244-18,392 \u2014 MSCI-STANDALONE-Day-T+48 \u2014 BRPT+BRMS-passive-outflow-Dec-1-EFFECTIVE-Day-T+1-ABSORBED \u2014 DQG-Day-201",
+      "phase": "EOD",
+      "portfolio_value": 9716207500,
+      "cash": 9716207500,
+      "daily_pnl_idr": 0,
+      "daily_pnl_pct": 0.0,
+      "cumulative_pnl_pct": -2.84,
+      "ihsg_close": null,
+      "ihsg_close_note": "Wed Dec 2 close PENDING multi-source (DQG-Day-201 sesi II lag); 7-day historical backlog Fri Nov 20 + Mon-Fri Nov 23-27 + Mon Nov 30 still pending; Tue Dec 1 FRESHEST 5,476.17 +1.51% 7-source Day-1 carry",
+      "ihsg_cumulative_pct": -28.26,
+      "ihsg_cumulative_basis": "Tue Dec 1 5,476.17 7-source FRESHEST Day-1 carry (basis from 7,634 Apr 20 start)",
+      "alpha_pct": 25.42,
+      "alpha_pct_basis": "Tue Dec 1 FRESHEST Day-1 carry; alpha stepped DOWN from +28.42pp Nov 18 basis (IHSG 4-day Nov 28-Dec 1 rally compressed gap ~3.00pp; portfolio zero-carry)",
+      "positions_count": 0,
+      "trades_today": 0,
+      "trades_this_week": 0,
+      "peak_equity": 10026617500,
+      "drawdown_from_peak_pct": -3.1,
+      "weekly_pnl_pct": 0.0,
+      "halted": false,
+      "halt_reason": null
     }
   ],
   "positions": [],
@@ -43338,7 +43362,7 @@
     }
   ],
   "stats": {
-    "trial_days_elapsed": 166,
+    "trial_days_elapsed": 170,
     "trial_window": "April 20 - May 2, 2026 (extended; current Day 162 Wk 31 Day 5 CLOSE WEEK-CLOSE 31st-consecutive-zero-trade-week-CONFIRMED-CLOSE post-cabinet-reshuffle Day-47 Post-BI-RDG-NOV-17-18-Day-T+2-RATE-DECISION-RECONCILED-HIKE-25bp-to-6%-first-hike-under-Destry MSCI-STANDALONE-overlay-Day-T+36 MSCI-Nov-11-binary-RESOLVED-status-quo-BRPT-BRMS-removed-no-LQ45-removal HSC-exclusion-methodology-shift-Day-17 BEI-new-suspension-UMA-rules-Nov-2026-Day-15 IDR-Stage-5-pierced-Day-23-carry foreign-flow-YTD-~Rp-98-127T+Fri-Nov-6+Mon-Nov-9+Thu-Nov-12-net-BUY-3-consec-provisional Brent-crash-Day-12-COGS-RELIEF-~$90-93-band-sustained 111-consecutive-zero-P&L-sessions)",
     "starting_capital_idr": 10000000000,
     "current_equity_idr": 9716207500,
@@ -43348,8 +43372,8 @@
     "unrealised_pnl_idr": 0,
     "future_dividend_receivable_idr": 0,
     "dividends_received_idr": 10380000,
-    "ihsg_cumulative_pct": -31.26,
-    "cumulative_alpha_pct": 28.42,
+    "ihsg_cumulative_pct": -28.26,
+    "cumulative_alpha_pct": 25.42,
     "trades_this_week": 0,
     "trades_total": 5,
     "wins": 0,
@@ -43360,21 +43384,21 @@
     "cash_pct": 100.0,
     "positions_count": 0,
     "drawdown_from_peak_pct": -3.1,
-    "updated": "2026-11-26T08:17:56Z",
+    "updated": "2026-12-02T08:18:56Z",
     "portfolio_value": 9716207500,
-    "alpha_pct": 28.42,
+    "alpha_pct": 25.42,
     "daily_pnl_pct": 0.0,
-    "cumulative_alpha_pp": 28.42,
+    "cumulative_alpha_pp": 25.42,
     "positions_open": 0,
     "max_trades_week": 3,
-    "day_number": 166,
-    "last_updated": "2026-11-26T08:17:56Z",
+    "day_number": 170,
+    "last_updated": "2026-12-02T08:18:56Z",
     "open_positions": 0,
-    "days_in_trial": 166,
-    "week_number": 32,
-    "day_label": "Day 166 \u2014 Wk 32 Day 4 CLOSE EOD \u2014 32ND CONSECUTIVE ZERO-TRADE WEEK Day 4 CLOSE",
+    "days_in_trial": 170,
+    "week_number": 33,
+    "day_label": "Day 170 \u2014 Wk 33 Day 3 CLOSE EOD \u2014 33RD CONSECUTIVE ZERO-TRADE WEEK Day 3 CLOSE",
     "peak_equity": 10026617500,
-    "last_update_date": "2026-11-30"
+    "last_update_date": "2026-12-02"
   },
   "risk": {
     "current_equity": 9716207500,
@@ -43389,27 +43413,9 @@
     "max_positions": 6,
     "trades_this_week": 0,
     "max_new_trades_week": 3,
-    "updated": "2026-12-01"
+    "updated": "2026-12-02"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-09-25T04:43:16Z",
-      "routine": "midday",
-      "status": "success",
-      "summary": "0 positions; 100% cash; no action; regime DEFENSIVE-INTENSIFIED Wk23 Day5 CLOSE post-BI-HOLD-transmission Day-3"
-    },
-    {
-      "timestamp": "2026-09-25T08:20:33Z",
-      "routine": "daily-summary",
-      "status": "success",
-      "summary": "EOD Day 115 (Wk 23 CLOSE Fri): IDR 9,716,207,500 (0.00%; 68 consecutive zero-P&L). Alpha +16.85pp provisional Fri headline (+2.20pp Day-2 expansion dashboard basis). 0 positions 100% cash. IHSG Fri 6,130.58 (-0.89% headline) MATERIAL -1.78pp gap vs Thu 6,298.60 pending Mon reconciliation. 23rd CONSECUTIVE ZERO-TRADE WEEK CONFIRMED.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "Day 115 EOD snapshot committed; IHSG Fri provisional 6,130.58 single-source with material gap flagged"
-        }
-      ]
-    },
     {
       "timestamp": "2026-09-28T00:09:16Z",
       "routine": "pre-market",
@@ -47752,6 +47758,24 @@
       "routine": "midday",
       "status": "success",
       "summary": "Midday scan 2026-12-02: n=0 positions; all steps vacuously satisfied. No cuts, no stop-tightens, no thesis exits."
+    },
+    {
+      "timestamp": "2026-12-02T08:18:56Z",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD Day 170 Wk33 Day3 CLOSE: IDR 9,716,207,500 (0.00%). Alpha +25.42pp (Tue Dec 1 FRESHEST Day-1 carry; stepped down from +28.42pp Nov 18 basis). 0 positions. Trades this week: 0/3. 33rd consecutive zero-trade week Day 3 CLOSE. 119 consecutive zero daily P&L sessions. DQG-Day-201 outage persists; Wed Dec 2 IHSG close PENDING sesi II lag."
+    },
+    {
+      "timestamp": "2026-12-02T08:19:02Z",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD Day 170 Wk33 Day3 CLOSE: IDR 9,716,207,500 (0.00%). Alpha +25.42pp (Tue Dec 1 FRESHEST Day-1 carry; stepped down from +28.42pp Nov 18 basis). 0 positions. Trades this week: 0/3. 33rd consecutive zero-trade week Day 3 CLOSE. 119 consecutive zero daily P&L sessions. DQG-Day-201 outage persists; Wed Dec 2 IHSG close PENDING sesi II lag.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 170 EOD snapshot committed; TRADE-LOG + RISK-STATE + dashboard updated"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -47813,7 +47837,7 @@
     ],
     "updated": "2026-12-02T07:00:00+07:00"
   },
-  "last_updated": "2026-12-02T07:00:00+07:00",
+  "last_updated": "2026-12-02T08:18:56+07:00",
   "market": {
     "ihsg_close": 5394.3,
     "ihsg_close_basis": "Mon Nov 30 2026 CLOSE quintuple-source reconciled FRESHEST ANCHOR supersedes Wed Nov 18 5,247.88 Day-13 carry",
@@ -47842,12 +47866,6 @@
     "updated": "2026-12-02T07:00:00+07:00"
   },
   "activity": [
-    {
-      "timestamp": "2026-09-25T08:20:11Z",
-      "routine": "daily-summary",
-      "status": "success",
-      "summary": "EOD Day 115 (Wk 23 CLOSE Fri): equity IDR 9,716,207,500 unchanged; day P&L 0.00% (68 consecutive zero-P&L sessions); 0 positions 100% cash; IHSG Fri provisional 6,130.58 (-0.89% headline; MATERIAL -1.78pp secondary reconciliation gap vs Thu recorded 6,298.60 pending Mon); alpha +16.85pp provisional Fri headline (+2.20pp Day-2 expansion dashboard basis); 23rd CONSECUTIVE ZERO-TRADE WEEK CONFIRMED; Weekly Review 16:00 WIB gating scheduled; no risk alerts"
-    },
     {
       "timestamp": "2026-10-07T08:15:00Z",
       "routine": "daily-summary",
@@ -48100,6 +48118,18 @@
         {
           "type": "process",
           "detail": "Weekly-review Wk 33 Fri Dec 4 = 4-of-4 formal RE-REMOVAL clearance target per Wk 23 directive (Wk 30+31+32+33 required)"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-02T08:18:56Z",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD Day 170 Wk33 Day3 CLOSE: IDR 9,716,207,500 (0.00%). Alpha +25.42pp (Tue Dec 1 FRESHEST Day-1 carry; stepped down from +28.42pp Nov 18 basis). 0 positions. Trades this week: 0/3. 33rd consecutive zero-trade week Day 3 CLOSE. 119 consecutive zero daily P&L sessions. DQG-Day-201 outage persists; Wed Dec 2 IHSG close PENDING sesi II lag.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 170 EOD snapshot committed; TRADE-LOG + RISK-STATE + dashboard updated"
         }
       ]
     }
