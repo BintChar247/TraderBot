@@ -43417,27 +43417,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-09-28T00:09:16Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Mon Sep 28 Wk 24 Day 1 OPEN: 50-ticker scan complete. IHSG Fri RECONCILED 6,241.89 supersedes provisional 6,130.58 (+1.77pp upward). UST-10Y 5.23% Day-3 breakout FURTHER +11bp vs Fri 5.12%. IDR 17,885 Day-2 deterioration. Brent $105 SNAP-BACK. 9 candidates \u22655/10 all pre-blocked (crisis-track ACTIVATED + DQG-Day-140 FAIL). Top BBRI 7/10 SKIP-CRISIS-TRACK. 24th consecutive zero-trade week Day-1 OPEN.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned"
-        },
-        {
-          "type": "research",
-          "detail": "9 candidates scored \u22655"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 7/10 \u2014 Q2 BEAT NI +17.5% + post-buyback-expiry Day-13; SKIP crisis-track"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-09-28T02:19:41Z",
       "routine": "market-open",
       "status": "warning",
@@ -47776,6 +47755,36 @@
           "detail": "Day 170 EOD snapshot committed; TRADE-LOG + RISK-STATE + dashboard updated"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-03T00:07:58Z",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "Scanned 50 watchlist tickers Wk 33 Day 4 OPEN. IHSG Dec 2 reconciled 5,434.58 -0.76% NEW FRESHEST ANCHOR (4-day rally snapped). 2 CANDIDATEs scored \u22656 (BBCA+BBRI) both pre-blocked crisis-track gate FURTHER-ESCALATED 0.50-1.75/5. BBCA ex-div pasar-tunai Dec 2 absorbed. Universal SKIP binding; 100% cash maintained.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned, 2 scored \u22656"
+        },
+        {
+          "type": "research",
+          "ticker": "BBCA",
+          "detail": "score 6/10 \u2014 Q3 BEAT NIM+30bp + ex-div pasar-tunai Rp 35 Dec 2 absorbed + Dec 1 asing-TOP-BUY carry"
+        },
+        {
+          "type": "research",
+          "ticker": "BBRI",
+          "detail": "score 6/10 \u2014 Q3 Rp 48.2T leader + Dec 1 asing-TOP-BUY Day-2 continuation watch"
+        },
+        {
+          "type": "research",
+          "detail": "IHSG Dec 2 5,434.58 -0.76% 7-source reconciled; 4-day rally streak snapped"
+        },
+        {
+          "type": "regime",
+          "detail": "DEFENSIVE-INTENSIFIED-Day134; crisis-track gate FURTHER-ESCALATED 0.50-1.75/5 gap 3.25-4.50 still binding"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -47837,7 +47846,7 @@
     ],
     "updated": "2026-12-02T07:00:00+07:00"
   },
-  "last_updated": "2026-12-02T08:18:56+07:00",
+  "last_updated": "2026-12-03T07:07:49+07:00",
   "market": {
     "ihsg_close": 5394.3,
     "ihsg_close_basis": "Mon Nov 30 2026 CLOSE quintuple-source reconciled FRESHEST ANCHOR supersedes Wed Nov 18 5,247.88 Day-13 carry",
@@ -47847,23 +47856,23 @@
     "ihsg_source": "CNBC Indonesia + Sindonews + Infobanknews + ANTARA + Mediakompeten"
   },
   "pre_market": {
-    "date": "2026-12-02",
-    "day_label": "Wk 33 Day 3 OPEN \u2014 Q4-2026-Week-10-Day-3 \u2014 Wed Dec 2 \u2014 Day 172 trial / Day 133 since KLBF hard-cut \u2014 33RD CONSECUTIVE ZERO-TRADE WEEK Day 3 OPEN target \u2014 Post-BI-RDG-Nov-17-18-Day-T+14-HIKE-25bp-to-6%-first-hike-under-Destry \u2014 Destry-HAWKISH-PIVOT-Day-14 \u2014 MSCI-STANDALONE-Day-T+48 (through Apr 30 2027) \u2014 DQG-Day-201 \u2014 IDR-Jisdor-Nov-30-RECORD-LOW-18,392-carry \u2014 IHSG-NEW-FRESHEST-ANCHOR-Tue-Dec-1-5,476.17-+1.51%-7-source \u2014 Foreign-flow-Dec-1-net-BUY-Rp-618.89B-REVERSES-Mon-Nov-30-net-SELL-Rp-823.90B-new-sequence-counter-restart \u2014 BRPT+BRMS-passive-outflow-Dec-1-EFFECTIVE-T+1-ABSORBED \u2014 JSMR-EGM-Nov-25-outcome-Day-T+5-PENDING \u2014 Wk-33-Fri-Dec-4-formal-RE-REMOVAL-clearance-T-2 \u2014 Crisis-track-gate-0.50-1.75/5-maintained-gap-3.25-4.50-STILL-BINDING",
-    "regime_label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day133-Wk33-Day-3-OPEN-33RD-CONSECUTIVE-ZERO-TRADE-WEEK-Day-3-target-Post-BI-RDG-Nov-17-18-Day-T+14-HIKE-25bp-to-6%-Destry-HAWKISH-PIVOT-Day-14-MSCI-STANDALONE-Day-T+48-DQG-Day-201-IDR-Jisdor-Nov-30-RECORD-LOW-18,392-carry-IHSG-NEW-FRESHEST-ANCHOR-Tue-Dec-1-5,476.17-+1.51%-7-source-Foreign-flow-Dec-1-net-BUY-Rp-618.89B-REVERSES-Mon-Nov-30-net-SELL-new-sequence-counter-restart-BRPT+BRMS-Dec-1-T+1-ABSORBED-JSMR-EGM-Day-T+5-PENDING-Wk-33-Fri-Dec-4-formal-RE-REMOVAL-clearance-T-2-Crisis-track-gate-0.50-1.75/5-gap-3.25-4.50-STILL-BINDING",
-    "ihsg_last_reconciled": 5476.17,
-    "ihsg_last_reconciled_basis": "Tue Dec 1 2026 CLOSE 7-source reconciled (Infobanknews + TIMES + Mediakompeten + Koranmanado + Suaragarut + Databoks + Aktualita) +1.51% from prior close 5,394.30 Mon Nov 30; 4-day rally continuation; JournalArta single-source 5,469.45 +1.39% slight-conflict (intraday snapshot, not close)",
+    "date": "2026-12-03",
+    "day_label": "Day 171 \u2014 Wk 33 Day 4 OPEN \u2014 Q4-2026-Week-10-Day-4 \u2014 33RD CONSECUTIVE ZERO-TRADE WEEK Day 4 OPEN \u2014 Day 134 since KLBF hard-cut Jul 6 \u2014 120 consecutive sessions 0.00% daily P&L target \u2014 Destry-HAWKISH-PIVOT-Day-15 \u2014 IDR-Stage-5-pierced-Day-34 \u2014 MSCI-STANDALONE-Day-T+49 \u2014 DQG-Day-202",
+    "regime_label": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day134 \u2014 crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 33 Day 4 OPEN continuation",
+    "ihsg_last_reconciled": 5434.58,
+    "ihsg_last_reconciled_basis": "Wed Dec 2 2026 CLOSE -0.76% (-41.59 pts) NEW FRESHEST ANCHOR Day-0; 7-source reconciled Pasardana + Infobanknews + Viva + RRI + FinansialInsight + KoranManado + MediaAsuransi; supersedes Tue Dec 1 5,476.17 Day-0; 4-day rally streak Nov 26-Dec 1 snapped",
     "idr_last": 18392,
-    "idr_last_basis": "Jisdor Mon Nov 30 2026 NEW RECORD LOW carry Day-33 band; Tue Dec 1 Jisdor fresh print PENDING at fire; JournalArta notes rupiah weakened Dec 1",
-    "brent_last": 90.44,
-    "brent_last_basis": "Feb front-month $90.44 WSJ Nov 30 anchor; November full-month -18% biggest monthly loss since Mar 2020; COGS-RELIEF Day-24 sustained",
+    "idr_last_basis": "Mon Nov 30 Jisdor Rp 18,392 RECORD LOW Day-34 band anchor carry (Dec 2 Jisdor fresh print PENDING at fire; Dec 2 IHSG tape multi-source cites continued rupiah pelemahan as driver)",
+    "brent_last": 91.64,
+    "brent_last_basis": "Feb front-month Nov 17 $91.64 Investing Day-15 carry; WSJ Nov 30 $90.44 Day-2 carry; November full-month -18% biggest monthly loss since Mar 2020; COGS-RELIEF Day-25 sustained",
     "candidates_scored_6plus": 2,
     "candidates_tickers": [
       "BBCA",
       "BBRI"
     ],
-    "candidates_status": "both PRE-BLOCKED under crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 33 Day 1+2 CLOSE carry maintained Wk 33 Day 3 OPEN; Dec 1 fresh asing-TOP-BUY on BBCA+BBRI = 2nd bullish tape observation (Wk 31 Rp 380.49B anchor + Dec 1 Rp 618.89B) but HARD RULE 2026-07-17 forbids re-entry regardless of fresh bullish tape; universal mechanical SKIP continues; mechanically vacuous (n=0 positions)",
-    "top_risk": "IDR Jisdor Dec 1 fresh print PENDING + Dec 15-16 BI RDG T-13/14 potential +25bp HIKE to 6.25% + FOMC Dec 8-9 T-6/7 + Dec 1 foreign net-BUY Rp 618.89B interpretability window (MSCI BRPT/BRMS absorption cross-trade mechanics vs genuine accumulation separation requires 2-3 session follow-through) + Wk 33 Fri Dec 4 formal RE-REMOVAL clearance T-2 + JSMR EGM T+5 PENDING",
-    "updated": "2026-12-02T07:00:00+07:00"
+    "candidates_status": "CANDIDATE (pre-blocked crisis-track gate universal SKIP); BBCA ex-dividen pasar-tunai Rp 35/share Dec 2 TODAY absorbed mechanical; BBRI Dec 1 asing-TOP-BUY Day-2 continuation watch PENDING multi-source reconcile",
+    "top_risk": "IDR Jisdor Dec 2 PENDING multi-source + Dec 15-16 BI-RDG T-12/13 potential +25bp HIKE to 6.25% + FOMC Dec 9-10 T-6/7; crisis-track gate FURTHER-ESCALATED 0.50-1.75/5 STILL binding; gap 3.25-4.50/5 to re-entry threshold",
+    "updated": "2026-12-03T07:07:49+07:00"
   },
   "activity": [
     {
