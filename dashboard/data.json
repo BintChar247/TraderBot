@@ -43359,6 +43359,104 @@
         null,
         null
       ]
+    },
+    {
+      "ticker": "BBCA",
+      "action": "SKIP",
+      "date": "2026-12-03",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "Q3 BEAT NIM +30bp + Dec 2 ex-div Rp 35 pasar-tunai absorbed + Dec 1 asing-TOP-BUY Day-2; mechanical dip not thesis shift",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Dec 2 ex-dividen pasar-tunai Rp 35/share absorbed; Dec 16 pembayaran"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-Day134 + IDR Stage-5 Day-34 + BI-HIKE-Day-T+15"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5; gap 3.25-4.50/5 binding"
+        },
+        {
+          "type": "sizing",
+          "label": "0% deployed (gate-blocked)"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-202 outage: per-ticker fresh-mark not achievable"
+        }
+      ],
+      "reasoning": "Mechanical SKIP per CLAUDE.md 2026-07-17 Hard Rule \u2014 crisis-track engagement gate forbids all new BUY entries regardless of fundamentals or tape direction; Dec 2 -0.76% IHSG fade is 4-day-rally-digestion not gate-lift signal.",
+      "gate_results": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        null,
+        true,
+        null,
+        false,
+        true,
+        true,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "ticker": "BBRI",
+      "action": "SKIP",
+      "date": "2026-12-03",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "Q3 Rp 48.2T absolute leader + Dec 1 asing-TOP-BUY Day-2 continuation watch + micro-credit franchise moat",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Dec 1 asing-TOP-BUY Day-2 continuation + Wk 31 foreign top net-BUY Rp 380.49B anchor"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-Day134 + BI-HIKE-NIM compression Day T+15 + Destry-HAWKISH-PIVOT-Day-15"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5; gap 3.25-4.50/5 binding"
+        },
+        {
+          "type": "sizing",
+          "label": "0% deployed (gate-blocked)"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-202 outage: per-ticker fresh-mark not achievable"
+        }
+      ],
+      "reasoning": "Mechanical SKIP per CLAUDE.md 2026-07-17 Hard Rule \u2014 crisis-track engagement gate forbids re-entry regardless of tape direction; FOMC Dec 9-10 T-6/7 + BI-RDG Dec 15-16 T-12/13 policy-uncertainty-overhang reinforces hold.",
+      "gate_results": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        null,
+        true,
+        null,
+        false,
+        true,
+        true,
+        null,
+        null,
+        null
+      ]
     }
   ],
   "stats": {
@@ -43416,67 +43514,6 @@
     "updated": "2026-12-02"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-09-28T02:19:41Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed. 9 candidates \u22655/10 (BBRI 7, BBCA/BMRI 6, BBNI/PGAS/MDKA/ICBP/INDF/TLKM 5) all pre-blocked per crisis-track engagement gate ACTIVATED (~0.90-1.15/5, 3.85-4.10/5 gap BINDING WIDER) + DQG-Day-140 structural FAIL. Wk 24 Day 1 OPEN = 24th consecutive zero-trade week continuation.",
-      "actions": [
-        {
-          "type": "skip",
-          "ticker": "BBRI",
-          "detail": "crisis-track + DQG FAIL; foreign 5-consec net-sell"
-        },
-        {
-          "type": "skip",
-          "ticker": "BBCA",
-          "detail": "crisis-track + DQG FAIL"
-        },
-        {
-          "type": "skip",
-          "ticker": "BMRI",
-          "detail": "crisis-track + DQG FAIL; ex-div T+8"
-        },
-        {
-          "type": "skip",
-          "ticker": "BBNI",
-          "detail": "crisis-track + DQG FAIL"
-        },
-        {
-          "type": "skip",
-          "ticker": "PGAS",
-          "detail": "crisis-track + DQG FAIL; Brent snap-back attenuates gas-spread"
-        },
-        {
-          "type": "skip",
-          "ticker": "MDKA",
-          "detail": "crisis-track + DQG FAIL; Q3 deferred; nickel headwind deeper"
-        },
-        {
-          "type": "skip",
-          "ticker": "ICBP",
-          "detail": "crisis-track + DQG FAIL; IDR Day-2 offsets Brent relief"
-        },
-        {
-          "type": "skip",
-          "ticker": "INDF",
-          "detail": "crisis-track + DQG FAIL; IDR Day-2 offsets Brent relief"
-        },
-        {
-          "type": "skip",
-          "ticker": "TLKM",
-          "detail": "crisis-track + DQG FAIL; EGM Sep 30 T-2 fiber-spin-off imminent"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG-Day-140: yfinance + GoAPI blocked 140 consecutive sessions since Apr 21"
-        },
-        {
-          "type": "warning",
-          "detail": "Crisis-track engagement gate ACTIVATED \u2014 0% new entries permitted"
-        }
-      ]
-    },
     {
       "timestamp": "2026-09-28T04:44:29Z",
       "routine": "midday",
@@ -47783,6 +47820,32 @@
         {
           "type": "regime",
           "detail": "DEFENSIVE-INTENSIFIED-Day134; crisis-track gate FURTHER-ESCALATED 0.50-1.75/5 gap 3.25-4.50 still binding"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-03T02:17:05Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed. Universal mechanical SKIP all 50 watchlist (BBCA/BBRI CANDIDATES + 48 WATCH) per crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 33 Day 4 OPEN; gap 3.25-4.50/5 binding. 33rd consecutive zero-trade week Day 4 continuation. 100% cash / 0 positions / equity 9,716,207,500.",
+      "actions": [
+        {
+          "type": "skip",
+          "ticker": "BBCA",
+          "detail": "crisis-track engagement gate FURTHER-ESCALATED binding (6/10 CANDIDATE score)"
+        },
+        {
+          "type": "skip",
+          "ticker": "BBRI",
+          "detail": "crisis-track engagement gate FURTHER-ESCALATED binding (6/10 CANDIDATE score)"
+        },
+        {
+          "type": "warning",
+          "detail": "DQG-Day-202 outage persists: yfinance+GoAPI 403-blocked 202 consecutive sessions"
+        },
+        {
+          "type": "warning",
+          "detail": "IDR Stage-5 pierce Day-34 band 18,244-18,392; sub-17,750 criterion-a reversal structurally impossible under HIKE-reinforced defense"
         }
       ]
     }
