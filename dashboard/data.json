@@ -43535,34 +43535,14 @@
     "max_positions": 6,
     "trades_this_week": 0,
     "max_new_trades_week": 3,
-    "updated": "2026-12-03"
+    "updated": "2026-12-04",
+    "crisis_track_gate_active": true,
+    "crisis_track_score": "0.50-1.75/5",
+    "crisis_track_required": "5.00/5",
+    "crisis_track_gap": "3.25-4.50/5 STILL BINDING",
+    "crisis_track_note": "FURTHER-ESCALATED Wk 33 Day 5 OPEN continuation \u2014 Nov CPI 3.01% DOVISH does NOT lift IDR-anchored gate; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-09-29T00:08:04Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Pre-market Day 117 Wk 24 Day 2 OPEN: IHSG Mon RECONCILED 6,181.43 (-0.97% Mon / -1.87% wk cum); IDR 17,945 Day-3 deterioration; UST 5.21-5.24% Day-4 breakout persists; Brent $106.89 Day-2 sustain; 50-ticker scan complete: 3 candidates \u22656/10 (BBRI 7, BBCA 6, BMRI 6) all pre-blocked (crisis-track ACTIVATED + DQG-Day-141 structural FAIL); 24th consecutive zero-trade week Day-2; 0 entries permitted",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned"
-        },
-        {
-          "type": "research",
-          "detail": "3 candidates scored \u22656 (BBRI 7, BBCA 6, BMRI 6)"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 7/10 \u2014 selective foreign dip-buy Mon +Rp 14.63B potential inflection precursor; SKIP per crisis-track ACTIVATED + DQG-Day-141"
-        },
-        {
-          "type": "skip",
-          "detail": "Wk 24 Day 2 OPEN \u2014 24th consecutive zero-trade week continuation; 0 entries permitted per crisis-track ACTIVATED persists"
-        }
-      ]
-    },
     {
       "timestamp": "2026-09-29T02:17:53Z",
       "routine": "market-open",
@@ -47872,6 +47852,44 @@
           "detail": "Day 171 EOD snapshot committed; 0 positions; cumulative -2.84%; alpha +25.97pp Wed Dec 2 basis Day-2"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-04T00:08:25Z",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "Scanned 50 tickers Wk 33 Day 5 OPEN (weekly-review day). Top ideas BBCA 6/10 + BBRI 6/10, both SKIP (gate). NEW Nov CPI 3.01% DOVISH + MoM deflation 0.04% (Dec 1 BPS) softens Dec 15-16 BI-RDG hike base case but IDR-anchored crisis-track gate NOT lifted. JSMR EGM Nov 25 merger RESOLVED Day T+7. Universal SKIP binding.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned"
+        },
+        {
+          "type": "research",
+          "detail": "2 candidates scored \u22656 (BBCA+BBRI both gate-SKIP)"
+        },
+        {
+          "type": "research",
+          "ticker": "BBCA",
+          "detail": "score 6/10 \u2014 Q3 BEAT + Dec 1 asing-TOP-BUY Day-3 + Nov CPI DOVISH softens Dec RDG; SKIP (gate)"
+        },
+        {
+          "type": "research",
+          "ticker": "BBRI",
+          "detail": "score 6/10 \u2014 9M +17% Rp 47.7T + micro-credit DOVISH-CPI tailwind; SKIP (gate)"
+        },
+        {
+          "type": "research",
+          "detail": "Nov CPI 3.01% YoY DOVISH surprise Dec 1 BPS"
+        },
+        {
+          "type": "research",
+          "detail": "JSMR EGM Nov 25 merger APPROVED Day T+7"
+        },
+        {
+          "type": "risk",
+          "detail": "Crisis-track gate FURTHER-ESCALATED 0.50-1.75/5 Wk 33 Day 5 OPEN; gap 3.25-4.50/5 STILL BINDING"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -47884,36 +47902,51 @@
     "equity_pct": 0.0
   },
   "macro": {
-    "ihsg_level": 5476.17,
-    "ihsg_change_pct": 1.51,
-    "ihsg_date": "2026-12-01",
-    "ihsg_source": "Infobanknews + TIMES Indonesia + Mediakompeten + Koranmanado + Suaragarut + Databoks + Aktualita 7-source reconciled FRESHEST ANCHOR; supersedes Mon Nov 30 5,394.30",
+    "ihsg_level": 5434.58,
+    "ihsg_change_pct": -0.76,
+    "ihsg_date": "2026-12-02",
+    "ihsg_source": "Pasardana + Infobanknews + Viva + RRI + FinansialInsight + KoranManado + MediaAsuransi 7-source reconciled FRESHEST ANCHOR Day-3 carry Fri Dec 4 fire; Thu Dec 3 close PENDING multi-source",
     "idr_usd_jisdor": 18392,
     "idr_usd_date": "2026-11-30",
-    "idr_usd_source": "Kontan + Koran Manado dual-source \u2014 RECORD LOW Jisdor series; Dec 1 Jisdor fresh print PENDING multi-source at fire",
-    "idr_stage": "Stage 5 pierced Day-33 (>18,100 trigger structurally extended under HIKE-reinforced defense; sub-17,750 3-of-3 reversal path structurally impossible)",
-    "cpi_mom_pct": 0.22,
-    "cpi_yoy_pct": 3.23,
-    "cpi_core_yoy_pct": 2.56,
-    "cpi_date": "2026-10 (BPS release Nov 2; Nov CPI release early Dec pending at fire)",
-    "regime": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day133 (unchanged from Wk 32 close carry; Wk 33 Day 3 OPEN continuation)",
-    "foreign_net_dec1_idrB": 618.89,
-    "foreign_net_dec1_note": "Tue Dec 1 all markets per Kontan via BEI/RTI; BBCA+BBRI+ASII top-bought; BRPT+BMRI+MDKA top-sold (MSCI BRPT/BRMS absorption spillover); REVERSES Mon Nov 30 net-SELL Rp 823.90B; new sequence counter restart Day-1",
-    "foreign_net_sell_ytd_idrT": -97.0,
-    "crisis_track_gate_score": "0.50-1.75/5 FURTHER-ESCALATED (gap 3.25-4.50/5 STILL BINDING vs 5.00/5 required DE-ACTIVATION)",
-    "msci_next_event": "BRPT+BRMS passive outflow Dec 1 EFFECTIVE Day T+1 ABSORBED (Rp ~980B Mirae; IHSG +1.51% net rally despite BRPT/BRMS asing-top-SELL tape); STANDALONE consultation overlay persists through Apr 30 2027",
-    "bi_rdg_next": "Dec 15-16 2026 T-13/14 \u2014 potential +25bp HIKE to 6.25% per one economist (Inquirer.net); Destry-HAWKISH-PIVOT Day-14",
-    "fomc_next": "Dec 8-9 2026 T-6/7",
-    "updated": "2026-12-02T07:00:00+07:00"
+    "idr_usd_source": "Nov 30 RECORD LOW Jisdor carry Day-4; Dec 1 Kontan Jisdor unchanged 18,392; Dec 2+Dec 3+Dec 4 fresh prints PENDING multi-source at fire",
+    "idr_stage": "Stage 5 pierced Day-35 band 18,370-18,392 \u2014 sustained close \u2265 18,050 criterion holds \u2014 sub-17,750 criterion (a) 3-of-3 reversal structurally impossible under HIKE-reinforced defense trajectory + Destry-HAWKISH-PIVOT Day-16",
+    "us_10y_yield_pct": 5.24,
+    "us_10y_note": "Day-55+ breakout-persistence carry; no snap-back below 5.00% observed",
+    "us_markets_dec1": {
+      "sp500": 7404.2,
+      "nasdaq": 24800.05,
+      "dow": 50935.33,
+      "sp500_change_pct": 0.8,
+      "nasdaq_change_pct": 1.3,
+      "dow_change_pct": 0.2
+    },
+    "brent_usd": "86-91 band Day-26 crash (sources conflict)",
+    "newcastle_coal_usd": "~138 Argus Nov 9 carry stale ~Day-25",
+    "lme_nickel_usd": "~15,300 Oct 15 carry stale ~Day-50",
+    "cpo_myr": "4,600 Oct 29 carry stale ~Day-36",
+    "indonesia_cpi_nov2026_yoy_pct": 3.01,
+    "indonesia_cpi_nov2026_mom_pct": -0.04,
+    "indonesia_cpi_source": "BPS Dec 1 release \u2014 Nov 2026 inflation eased from 3.23% Oct YoY to 3.01%; MoM deflation 0.04% driven by chicken/eggs/chili prices; Bisnis + Katadata + Databoks + Fortune IDN + InvestorTrust + RCTI Plus + Metro TV multi-source \u2014 DOVISH surprise",
+    "foreign_flow_dec1_idr_b": 618.89,
+    "foreign_flow_dec1_label": "Tue Dec 1 2026 net-BUY Rp 618.89B \u2014 BBCA/BBRI/ASII top-bought; BRPT/BMRI/MDKA top-sold (BRPT/BRMS passive outflow Dec 1 EFFECTIVE Day T+3 absorbed); Dec 2+Dec 3 PENDING multi-source",
+    "msci_standalone_day_tplus": 50,
+    "msci_nov_binary_day_tplus": 23,
+    "bi_hike_day_tplus": 16,
+    "prabowo_mining_directive_day_tplus": 16,
+    "fomc_t_minus": "5-6 (Dec 9-10)",
+    "bi_rdg_t_minus": "11-12 (Dec 15-16)",
+    "dqg_outage_day": 203,
+    "zero_trade_week_consecutive": 33,
+    "zero_trade_week_day": 5
   },
   "research": {
-    "date": "2026-12-02",
+    "date": "2026-12-04",
     "holiday": false,
-    "as_of_date": "2026-12-02",
+    "as_of_date": "2026-12-04",
     "as_of_time": "07:00 WIB",
-    "as_of_label": "Wed Dec 2 2026 07:00 WIB pre-market fire \u2014 Wk 33 Day 3 OPEN",
-    "ihsg_last": 5476.17,
-    "ihsg_last_label": "Tue Dec 1 2026 CLOSE +1.51% 5,476.17 7-source FRESHEST ANCHOR; supersedes Mon Nov 30 5,394.30",
+    "as_of_label": "Fri Dec 4 2026 07:00 WIB pre-market fire \u2014 Wk 33 Day 5 OPEN \u2014 WEEKLY-REVIEW DAY",
+    "ihsg_last": 5434.58,
+    "ihsg_last_label": "Wed Dec 2 2026 CLOSE -0.76% 5,434.58 7-source FRESHEST ANCHOR Day-3 carry; Thu Dec 3 close PENDING multi-source at fire",
     "candidates_scored_ge_6": 2,
     "top_candidates": [
       {
@@ -47921,19 +47954,18 @@
         "score": 6,
         "sector": "Banking",
         "status": "CANDIDATE \u2192 SKIP (gate)",
-        "catalyst": "Q3 BEAT +9% NIM +30bp + Dec 1 asing-TOP-BUY signal on IHSG +1.51% rally (fresh accumulation tape) + HIKE-NIM compression countersignal Day T+14; TP Rp 6,775 Kontan (+19.9% implied upside)"
+        "catalyst": "Q3 BEAT narrative + 9M BBRI-adjacency + Dec 1 asing-TOP-BUY Day-3 + Nov CPI 3.01% DOVISH softens Dec 15-16 BI-RDG hike base case; Dec 2 ex-div Rp 35 absorbed; TP Nafan Rp 6,775 / Elandry Rp 6,750 / IPOT Rp 6,100"
       },
       {
         "ticker": "BBRI",
         "score": 6,
         "sector": "Banking",
         "status": "CANDIDATE \u2192 SKIP (gate)",
-        "catalyst": "Q3 Rp 48.2T absolute profit leader + Dec 1 asing-TOP-BUY signal + Wk 31 foreign top net-BUY Rp 380.49B anchor = 2-observation bullish tape; TP Rp 3,360 Kontan (+8.7%)"
+        "catalyst": "9M Rp 47.7T +17% YoY + Q3 Rp 48.2T absolute profit leader + Dec 1 asing-TOP-BUY Day-3 + Nov CPI DOVISH \u2192 micro-credit demand tailwind partial; TP Nafan Rp 3,360 / Elandry Rp 4,000"
       }
-    ],
-    "updated": "2026-12-02T07:00:00+07:00"
+    ]
   },
-  "last_updated": "2026-12-03T08:19:17+07:00",
+  "last_updated": "2026-12-04T07:00:00+07:00",
   "market": {
     "ihsg_close": 5394.3,
     "ihsg_close_basis": "Mon Nov 30 2026 CLOSE quintuple-source reconciled FRESHEST ANCHOR supersedes Wed Nov 18 5,247.88 Day-13 carry",
@@ -47943,23 +47975,15 @@
     "ihsg_source": "CNBC Indonesia + Sindonews + Infobanknews + ANTARA + Mediakompeten"
   },
   "pre_market": {
-    "date": "2026-12-03",
-    "day_label": "Day 171 \u2014 Wk 33 Day 4 OPEN \u2014 Q4-2026-Week-10-Day-4 \u2014 33RD CONSECUTIVE ZERO-TRADE WEEK Day 4 OPEN \u2014 Day 134 since KLBF hard-cut Jul 6 \u2014 120 consecutive sessions 0.00% daily P&L target \u2014 Destry-HAWKISH-PIVOT-Day-15 \u2014 IDR-Stage-5-pierced-Day-34 \u2014 MSCI-STANDALONE-Day-T+49 \u2014 DQG-Day-202",
-    "regime_label": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day134 \u2014 crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 33 Day 4 OPEN continuation",
-    "ihsg_last_reconciled": 5434.58,
-    "ihsg_last_reconciled_basis": "Wed Dec 2 2026 CLOSE -0.76% (-41.59 pts) NEW FRESHEST ANCHOR Day-0; 7-source reconciled Pasardana + Infobanknews + Viva + RRI + FinansialInsight + KoranManado + MediaAsuransi; supersedes Tue Dec 1 5,476.17 Day-0; 4-day rally streak Nov 26-Dec 1 snapped",
-    "idr_last": 18392,
-    "idr_last_basis": "Mon Nov 30 Jisdor Rp 18,392 RECORD LOW Day-34 band anchor carry (Dec 2 Jisdor fresh print PENDING at fire; Dec 2 IHSG tape multi-source cites continued rupiah pelemahan as driver)",
-    "brent_last": 91.64,
-    "brent_last_basis": "Feb front-month Nov 17 $91.64 Investing Day-15 carry; WSJ Nov 30 $90.44 Day-2 carry; November full-month -18% biggest monthly loss since Mar 2020; COGS-RELIEF Day-25 sustained",
-    "candidates_scored_6plus": 2,
-    "candidates_tickers": [
-      "BBCA",
-      "BBRI"
-    ],
-    "candidates_status": "CANDIDATE (pre-blocked crisis-track gate universal SKIP); BBCA ex-dividen pasar-tunai Rp 35/share Dec 2 TODAY absorbed mechanical; BBRI Dec 1 asing-TOP-BUY Day-2 continuation watch PENDING multi-source reconcile",
-    "top_risk": "IDR Jisdor Dec 2 PENDING multi-source + Dec 15-16 BI-RDG T-12/13 potential +25bp HIKE to 6.25% + FOMC Dec 9-10 T-6/7; crisis-track gate FURTHER-ESCALATED 0.50-1.75/5 STILL binding; gap 3.25-4.50/5 to re-entry threshold",
-    "updated": "2026-12-03T07:07:49+07:00"
+    "date": "2026-12-04",
+    "day_label": "Day 172 \u2014 Wk 33 Day 5 OPEN \u2014 Q4-2026-Week-10-Day-5 \u2014 WEEKLY-REVIEW DAY \u2014 33RD CONSECUTIVE ZERO-TRADE WEEK Day 5 OPEN (final day) \u2014 Day 135 since KLBF hard-cut Jul 6 \u2014 121 consecutive sessions 0.00% daily P&L target \u2014 Destry-HAWKISH-PIVOT-Day-16 \u2014 IDR-Stage-5-pierced-Day-35 \u2014 MSCI-STANDALONE-Day-T+50 \u2014 DQG-Day-203 \u2014 NEW Nov CPI 3.01% DOVISH surprise Dec 1 (\u219322bp from 3.23% Oct + MoM deflation 0.04%)",
+    "regime_label": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day135 \u2014 crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 33 Day 5 OPEN continuation \u2014 gap 3.25-4.50/5 STILL BINDING vs 5.00/5 required DE-ACTIVATION \u2014 Nov CPI 3.01% DOVISH does NOT lift gate (IDR-anchored not CPI-anchored)",
+    "universal_skip": true,
+    "universal_skip_reason": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 33 Day 5 OPEN continuation \u2014 Hard Rule 2026-07-17 forbids all new BUY entries; Nov CPI 3.01% DOVISH softens hike base-case for Dec 15-16 BI-RDG but does not lift IDR-anchored gate",
+    "tickers_scanned": 50,
+    "candidates_ge_6": 2,
+    "top_candidates_snippet": "BBCA 6/10 SKIP(gate) | BBRI 6/10 SKIP(gate)",
+    "notes": "Thu Dec 3 IHSG EOD close NOT surfaced at Fri 07:00 WIB pre-market fire \u2014 DQG-Day-203 sesi II lag pattern + 2025-year contamination dominant. Wed Dec 2 5,434.58 -0.76% 7-source FRESHEST anchor Day-3 carry. JSMR EGM Nov 25 outcome RESOLVED Day T+7 (LMJ+TOL\u2192JTT merger APPROVED; 65% JSMR stake in JTT preserved; KabarBursa Nov 26 single-source). Nov CPI 3.01% YoY Dec 1 BPS release = DOVISH surprise + MoM deflation 0.04% chicken/eggs/chili drivers."
   },
   "activity": [
     {
