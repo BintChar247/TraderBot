@@ -43603,6 +43603,104 @@
         true,
         true
       ]
+    },
+    {
+      "ticker": "BBCA",
+      "action": "SKIP",
+      "date": "2026-12-07",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "Fri Dec 4 LQ45 top-gainer +2.52% + sesi-I asing-top-BUY Rp 187.62B + Q3 BEAT NIM +30bp + Nov CPI DOVISH softens Dec 15-16 BI hike-base; gate-blocked crisis-track.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Fri Dec 4 LQ45-top-gainer +2.52% + sesi-I asing-top-BUY Rp 187.62B + BBCA Dec 16 interim dividen Rp 35 payment"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE Day-136; IDR Stage 5 pierce Day-38; BI-HIKE 25bp Day T+19; FOMC T-2/T-3 + BI-RDG T-8/T-9 dual-binary cluster"
+        },
+        {
+          "type": "risk",
+          "label": "Gate 1 FAIL \u2014 crisis-track gate FURTHER-ESCALATED 0.50-1.75/5; Hard Rule 2026-07-17 binding"
+        },
+        {
+          "type": "sizing",
+          "label": "0% \u2014 mechanical SKIP"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-204 outage persists"
+        }
+      ],
+      "reasoning": "SKIP: crisis-track engagement gate FURTHER-ESCALATED binding Wk 34 Day 1 OPEN. LQ45-top-gainer banking-halo rotation + CPI DOVISH do NOT lift IDR-anchored gate. Mechanical SKIP per Hard Rule 2026-07-17.",
+      "gate_results": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "ticker": "BBRI",
+      "action": "SKIP",
+      "date": "2026-12-07",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "Fri Dec 4 banking-green-zone + 9M26 Rp 47.7T +17% YoY + CPI DOVISH micro-credit tailwind; gate-blocked crisis-track.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Fri Dec 4 BBCA+BBRI zona-hijau + 9M26 Rp 47.7T +17% + Q3 absolute profit leader + Nov CPI 3.01% DOVISH Day-6"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE Day-136; IDR Stage 5 pierce Day-38; BI-HIKE 25bp Day T+19; FOMC T-2/T-3 + BI-RDG T-8/T-9 dual-binary cluster"
+        },
+        {
+          "type": "risk",
+          "label": "Gate 1 FAIL \u2014 crisis-track gate FURTHER-ESCALATED 0.50-1.75/5; Hard Rule 2026-07-17 binding"
+        },
+        {
+          "type": "sizing",
+          "label": "0% \u2014 mechanical SKIP"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-204 outage persists"
+        }
+      ],
+      "reasoning": "SKIP: crisis-track engagement gate FURTHER-ESCALATED binding Wk 34 Day 1 OPEN. Banking-halo rotation + CPI DOVISH do NOT lift IDR-anchored gate. Mechanical SKIP per Hard Rule 2026-07-17.",
+      "gate_results": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
     }
   ],
   "stats": {
@@ -43665,37 +43763,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 33 Day 5 OPEN continuation \u2014 Nov CPI 3.01% DOVISH does NOT lift IDR-anchored gate; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-09-30T02:19:02Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed. 3 candidates (BBRI 7, BBCA 6, BMRI 6) all pre-blocked per CRISIS-TRACK-ENGAGEMENT-GATE ACTIVATED persists (~0.80-1.05/5 partial-fade FURTHER-DOWNGRADE; 3.95-4.20/5 gap BINDING WIDER AGAIN) + DQG-Day-142 structural FAIL (yfinance+GoAPI blocked 142 sessions). 24th consecutive zero-trade week Day-3 OPEN. IDR 17,993 Day-4 deterioration; US-10Y 5.24% Day-5 breakout; TLKM EGM binary event day.",
-      "actions": [
-        {
-          "type": "skip",
-          "ticker": "BBRI",
-          "detail": "7/10; crisis-track + DQG FAIL"
-        },
-        {
-          "type": "skip",
-          "ticker": "BBCA",
-          "detail": "6/10; crisis-track + DQG FAIL"
-        },
-        {
-          "type": "skip",
-          "ticker": "BMRI",
-          "detail": "6/10; crisis-track + DQG FAIL"
-        },
-        {
-          "type": "warning",
-          "detail": "CRISIS-TRACK-ENGAGEMENT-GATE ACTIVATED persists ~0.80-1.05/5 partial-fade FURTHER-DOWNGRADE"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG-Day-142 structural FAIL: yfinance+GoAPI blocked 142 consecutive sessions since Apr 21"
-        }
-      ]
-    },
     {
       "timestamp": "2026-09-30T04:42:54Z",
       "routine": "midday",
@@ -48006,6 +48073,32 @@
           "type": "research",
           "ticker": "BBRI",
           "detail": "score 6/10 \u2014 Fri banking-green-zone; 9M Rp 47.7T +17% YoY"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T02:17:44Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed. 2 candidates (BBCA/BBRI) evaluated; universal SKIP all 50 watchlist under crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 (gap 3.25-4.50/5 STILL BINDING vs 5.00/5 required). Wk 34 Day 1 OPEN; 34th consecutive zero-trade week opens. Fri Dec 4 LQ45-top-gainer banking-halo rotation + Nov CPI 3.01% DOVISH do NOT lift IDR-anchored gate.",
+      "actions": [
+        {
+          "type": "skip",
+          "ticker": "BBCA",
+          "detail": "Gate 1 FAIL \u2014 crisis-track gate binding; LQ45 top-gainer Dec 4 +2.52%"
+        },
+        {
+          "type": "skip",
+          "ticker": "BBRI",
+          "detail": "Gate 1 FAIL \u2014 crisis-track gate binding; Dec 4 banking green-zone"
+        },
+        {
+          "type": "warning",
+          "detail": "DQG-Day-204 outage persists (yfinance + GoAPI blocked 204 sessions)"
+        },
+        {
+          "type": "warning",
+          "detail": "IDR Stage 5 pierce Day-38 continuation (Jisdor 18,417)"
         }
       ]
     }
