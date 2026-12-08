@@ -43788,41 +43788,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-01T00:11:09Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Scanned 50 tickers. 6 candidates \u22656: BBRI(7), BBCA(6), BMRI(6), UNVR(6\u2191), ICBP(6\u2191), INDF(6\u2191). Consumer upgrade: Brent 7 Day-4 -9.17% from peak + IDR 17,899.6 Day-1 reversal partial-firming. All SKIP: crisis-track ACTIVATED + DQG-Day-143. TLKM EGM APPROVED Wed as expected. IHSG Wed reconciled 6,138 (+0.26%). Foreign flow Wed -Rp677.4B 8-consec DEEPER. 24th consec zero-trade week Day-4; Q4 first-session; Sept PMI release today.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned (DQG-Day-143 outage \u2014 WebSearch only)"
-        },
-        {
-          "type": "research",
-          "detail": "6 candidates scored \u22656 (3 Banking + 3 Consumer upgrade)"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 7/10 \u2014 Q3 earnings Oct 28 T-27 primary near-term catalyst"
-        },
-        {
-          "type": "research",
-          "ticker": "UNVR",
-          "detail": "score 6/10 (\u2191) \u2014 Brent Day-4 MATERIAL fade $97 (-9.17%) = COGS relief MATERIAL + IDR Day-1 reversal"
-        },
-        {
-          "type": "research",
-          "ticker": "TLKM",
-          "detail": "EGM APPROVED Wed fiber Phase 2 Rp 49.858T InfraNexia; FADE-ON-BEAT MEDIUM pattern Thu Day-1"
-        },
-        {
-          "type": "skip",
-          "detail": "Crisis-track gate ACTIVATED persists ~0.80-1.10/5; 24th consecutive zero-trade week Day-4 OPEN"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-01T02:18:56Z",
       "routine": "market-open",
       "status": "warning",
@@ -48125,6 +48090,44 @@
           "detail": "Day 173 EOD snapshot committed; 34th consecutive zero-trade week Day 1 CLOSE; crisis-track gate FURTHER-ESCALATED binding; IHSG Mon Dec 7 PENDING multi-source (DQG-Day-204 sesi II lag)"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-08T00:09:16Z",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "50-ticker scan Wk 34 Day 2 OPEN Tue Dec 8. 2 CANDIDATE (BBCA 6/10 + BBRI 6/10) \u2014 both SKIP under crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 (gap 3.25-4.50/5 STILL BINDING vs 5.00 DE-ACTIVATION). Regime DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-Day137. IDR Stage 5 Day-39. DQG-Day-205 outage. ADRO interim Rp 223 cum-date TODAY. FOMC Dec 9-10 T-1/T-2 + BI-RDG Dec 15-16 T-7/T-8 dual-central-bank-binary cluster. Zero positions. 34th consecutive zero-trade week.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned"
+        },
+        {
+          "type": "research",
+          "detail": "2 candidates scored \u22656 (BBCA + BBRI); both gate-SKIP"
+        },
+        {
+          "type": "research",
+          "ticker": "BBCA",
+          "detail": "score 6/10 \u2014 Fri Dec 4 LQ45-top-gainer +2.52% + sesi-I asing-top-BUY Rp 187.62B + Q3 BEAT NIM +30bp + CPI DOVISH softens Dec-RDG hike-base"
+        },
+        {
+          "type": "research",
+          "ticker": "BBRI",
+          "detail": "score 6/10 \u2014 Fri Dec 4 banking-green-zone + 9M26 Rp 47.7T +17% YoY + 10M26 bank-only NP +8% YoY + micro-credit CPI DOVISH tailwind"
+        },
+        {
+          "type": "research",
+          "detail": "ADRO interim dividen Rp 223.30/share cum date Tue Dec 8 (today); ex-Wed Dec 9; payment Dec 17; $350M \u2014 coal-sector-EXITED SKIP"
+        },
+        {
+          "type": "research",
+          "detail": "FOMC Dec 9-10 T-1/T-2 immediate overnight-binary + BI-RDG Dec 15-16 T-7/T-8 dual-central-bank-binary cluster"
+        },
+        {
+          "type": "research",
+          "detail": "Regime DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-Day137; crisis-track gate FURTHER-ESCALATED binding"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -48140,39 +48143,53 @@
     "ihsg_level": 5410.69,
     "ihsg_change_pct": -0.05,
     "ihsg_date": "2026-12-04",
-    "ihsg_source": "7-source multi-cluster (Databoks + Bisnis + Katadata + Kontan + Pasardana + KabarBursa + Bloomberg Technoz) RECONCILED FRESHEST Day-0 carry Mon Dec 7 pre-market",
+    "ihsg_source": "7-source multi-cluster (Databoks + Bisnis + Katadata + Kontan + Pasardana + KabarBursa + Bloomberg Technoz) RECONCILED FRESHEST Day-1 carry Tue Dec 8 pre-market (Mon Dec 7 close + Tue Dec 8 open PENDING)",
     "idr_usd_jisdor": 18417,
     "idr_usd_date": "2026-12-04",
-    "idr_usd_source": "Kontan Fri Dec 4 (+Rp 14 vs Dec 3 Jisdor RECORD LOW 18,431); Databoks spot 18,420.6",
-    "idr_stage": "STAGE 5 PIERCED Day-38 \u2014 band 18,244-18,431 \u2014 sub-17,750 criterion (a) 3-of-3 reversal structurally impossible under Destry-HAWKISH-PIVOT Day-20",
+    "idr_usd_source": "Kontan Fri Dec 4 (+Rp 14 vs Dec 3 Jisdor RECORD LOW 18,431); Databoks spot 18,420.6; Mon Dec 7 + Tue Dec 8 pub 10:00 WIB window",
+    "idr_stage": "STAGE 5 PIERCED Day-39 \u2014 band 18,244-18,431 \u2014 sub-17,750 criterion (a) 3-of-3 reversal structurally impossible under Destry-HAWKISH-PIVOT Day-20 + Nov 17-18 BI HIKE Day T+20",
     "us_10y_yield_pct": 5.05,
-    "us_10y_note": "Early Dec ~5.00-5.07%; Dec 2 >5% CNBC; breakout-persistence Day-55+; FOMC Dec 9-10 pivot"
+    "us_10y_note": "Dec 1 Treasuries fell >5%; Dec 2 >5%; Dec 3 5.08 table; breakout-persistence Day-56+; FOMC Dec 9-10 T-1/T-2 pivot",
+    "indo_10y_yield_pct": 7.832,
+    "indo_10y_note": "Wed Dec 2 (ADB Asian Bonds Online); +3.5bp Dec 2 / +163.7bp YTD; 4-year-high trajectory under BI HIKE Day T+20; Indo-US spread ~278bp",
+    "brent_usd_bbl": null,
+    "brent_note": "Crash Day-30 carry ~$91-93 band narrative (Dec 2026 fresh print not surfaced); COGS-RELIEF UNVR/ICBP/INDF/MYOR Nataru window",
+    "coal_newcastle_usd_t": null,
+    "coal_newcastle_note": "No fresh Dec 2026 Newcastle print; IEA Aug $136; TE Nov 12 ~$145; Treasury Dec $140 target (date-ambiguous)",
+    "cpo_myr_t_ref_dec": 4206.38,
+    "cpo_note": "Malaysia Dec 2026 ref price MYR 4,206.38 (\u2193 from Nov 4,262.23); MPOC floor RM4,100 forecast; 10% max export duty retained; Feb-contract MYR 4,372 Dec 2",
+    "nickel_lme_usd_t": null,
+    "nickel_note": "Mid-Oct carry ~$15,300-$15,400; -20% YTD; S&P-CERA 2026 avg $17,311 forecast; range $15,000-$17,000 Jakarta-dependent",
+    "vix_level": 18.46,
+    "vix_note": "Thu Dec 3 close (below 50-day avg 19.79); Dec 2 18.36; pre-FOMC cooling; Dec 9-10 T-1/T-2"
   },
   "research": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "holiday": false,
-    "as_of_date": "2026-12-07",
+    "as_of_date": "2026-12-08",
     "as_of_time": "07:00",
-    "as_of_label": "Mon Dec 7 pre-market fire 07:00 WIB",
+    "as_of_label": "Tue Dec 8 pre-market fire 07:00 WIB",
     "ihsg_last": 5410.69,
-    "ihsg_last_label": "Fri Dec 4 RECONCILED 7-source FRESHEST Day-0",
+    "ihsg_last_label": "Fri Dec 4 RECONCILED 7-source FRESHEST Day-1 carry (Mon Dec 7 + Tue Dec 8 PENDING)",
     "candidates_scored_ge_6": 2,
     "top_candidates": [
       {
         "ticker": "BBCA",
         "score": 6,
         "status": "SKIP(gate)",
-        "catalyst": "Fri Dec 4 LQ45-top-gainer +2.52%; Q3 BEAT +9% NIM +30bp; asing-top-BUY sesi I Rp 187.62B; Nov CPI DOVISH softens Dec 15-16 BI-RDG hike-base-case"
+        "catalyst": "Fri Dec 4 LQ45-top-gainer +2.52%; sesi-I asing-top-BUY Rp 187.62B; Q3 BEAT NIM +30bp; Nov CPI DOVISH softens Dec 15-16 BI-RDG hike-base-case; banking-halo rotation signal Day-1",
+        "url": "https://katadata.co.id/finansial/bursa/6b12922435e3d/ihsg-akhir-pekan-turun-ke-5410-saham-bbca-dan-bbri-justru-parkir-di-zona-hijau"
       },
       {
         "ticker": "BBRI",
         "score": 6,
         "status": "SKIP(gate)",
-        "catalyst": "Fri Dec 4 banking-green-zone; 9M26 Rp 47.7T +17% YoY; micro-credit + CPI DOVISH chicken/eggs deflation consumer-purchasing-power tailwind"
+        "catalyst": "Fri Dec 4 banking-green-zone; 9M26 Rp 47.7T +17% YoY; 10M26 bank-only NP +8% YoY; micro-credit + CPI DOVISH chicken/eggs deflation consumer-purchasing-power tailwind",
+        "url": "https://snips.stockbit.com/snips-terbaru/-laba-bersih-bank-only-bbri-bbni-tumbuh-8-yoy-selama-10m26"
       }
     ]
   },
-  "last_updated": "2026-12-07T15:15:00+07:00",
+  "last_updated": "2026-12-08T07:00:00+07:00",
   "market": {
     "ihsg_close": 5394.3,
     "ihsg_close_basis": "Mon Nov 30 2026 CLOSE quintuple-source reconciled FRESHEST ANCHOR supersedes Wed Nov 18 5,247.88 Day-13 carry",
@@ -48182,15 +48199,15 @@
     "ihsg_source": "CNBC Indonesia + Sindonews + Infobanknews + ANTARA + Mediakompeten"
   },
   "pre_market": {
-    "date": "2026-12-07",
-    "day_label": "Day 173 \u2014 Wk 34 Day 1 OPEN \u2014 Q4-2026-Week-11-Day-1 \u2014 34TH CONSECUTIVE ZERO-TRADE WEEK Day 1 OPEN target \u2014 Day 136 since KLBF hard-cut Jul 6 \u2014 122 consecutive sessions 0.00% daily P&L target \u2014 Destry-HAWKISH-PIVOT-Day-20 \u2014 IDR-Stage-5-pierced-Day-38 \u2014 MSCI-STANDALONE-Day-T+53 \u2014 DQG-Day-204 \u2014 Nov CPI 3.01% DOVISH Day-6 carry \u2014 Fri Dec 4 formal RE-REMOVAL EARNED (4-of-4 Wk 30-33 on-time filing cleared)",
-    "regime_label": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day136 \u2014 crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 34 Day 1 OPEN continuation \u2014 gap 3.25-4.50/5 STILL BINDING vs 5.00/5 required DE-ACTIVATION \u2014 FOMC Dec 9-10 T-2/T-3 + BI-RDG Dec 15-16 T-8/T-9 dual-central-bank-binary cluster forward-window",
+    "date": "2026-12-08",
+    "day_label": "Day 174 \u2014 Wk 34 Day 2 OPEN \u2014 Q4-2026-Week-11-Day-2 \u2014 34TH CONSECUTIVE ZERO-TRADE WEEK Day 2 OPEN target \u2014 Day 137 since KLBF hard-cut Jul 6 \u2014 123 consecutive sessions 0.00% daily P&L target \u2014 Destry-HAWKISH-PIVOT-Day-20 \u2014 IDR-Stage-5-pierced-Day-39 \u2014 MSCI-STANDALONE-Day-T+54 \u2014 DQG-Day-205 \u2014 Nov CPI 3.01% DOVISH Day-7 carry \u2014 FOMC-Dec-9-10-T-1/T-2-immediate-overnight \u2014 BI-RDG-Dec-15-16-T-7/T-8 \u2014 ADRO-INTERIM-Rp-223-CUM-DATE-TODAY-ex-Wed",
+    "regime_label": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day137 \u2014 crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 34 Day 2 OPEN continuation \u2014 gap 3.25-4.50/5 STILL BINDING vs 5.00/5 required DE-ACTIVATION \u2014 FOMC Dec 9-10 T-1/T-2 immediate + BI-RDG Dec 15-16 T-7/T-8 dual-central-bank-binary cluster",
     "universal_skip": true,
-    "universal_skip_reason": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 34 Day 1 OPEN continuation \u2014 Hard Rule 2026-07-17 forbids all new BUY entries; Nov CPI 3.01% DOVISH + Fri Dec 4 banking-halo-top-gainer BBCA/ASII/GGRM/BBRI green-zone do NOT lift IDR-anchored gate; FOMC + BI-RDG dual-binary cluster does not override",
+    "universal_skip_reason": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 34 Day 2 OPEN continuation \u2014 Hard Rule 2026-07-17 forbids all new BUY entries; Nov CPI 3.01% DOVISH Day-7 + ADRO cum-dividen Tue Dec 8 + banking-halo Dec 4 restart do NOT lift IDR-anchored gate; FOMC T-1/T-2 overnight + BI-RDG T-7/T-8 dual-binary cluster does not override",
     "tickers_scanned": 50,
     "candidates_ge_6": 2,
     "top_candidates_snippet": "BBCA 6/10 SKIP(gate) | BBRI 6/10 SKIP(gate)",
-    "notes": "IHSG Fri Dec 4 RECONCILED 5,410.69 -0.05% 7-source FRESHEST anchor Day-0 (Databoks + Bisnis + Katadata + Kontan + Pasardana + KabarBursa + Bloomberg Technoz). IDR Jisdor Fri Dec 4 18,417 (+Rp 14 vs Dec 3 RECORD LOW 18,431); spot 18,420.6. Foreign flow Fri Dec 4 EOD +Rp 56.58B small net-BUY whole market (sequence Day-1 restart after Dec 2 net-SELL Rp 734.38B INTERRUPT). Fri Dec 4 LQ45-top-gainers BBCA +2.52% / ASII +2.24% / GGRM +2.16%; BBRI parkir-zona-hijau; Technology sector-worst (US AI-sell-off Nvidia transmission). US Fri Dec 4: S&P -1.5% / Nasdaq -2.4% / Dow -0.8% AI-concern-wave. VIX ~18.46 Dec 3-4 pre-FOMC calm. Brent crash Day-29 ~$91-93. CPO MYR 4,206 Dec reference. LME nickel ~$15,300. Weekly-review RE-REMOVAL EARNED Fri Dec 4 formal clearance (Wk 30+31+32+33 4-of-4 on-time)."
+    "notes": "IHSG Fri Dec 4 RECONCILED 5,410.69 -0.05% 7-source FRESHEST anchor Day-1 carry (Mon Dec 7 + Tue Dec 8 PENDING at 07:00 fire). IDR Jisdor Fri Dec 4 18,417 (+Rp 14 vs Dec 3 RECORD LOW 18,431); spot 18,420.6. Foreign flow Fri Dec 4 EOD +Rp 56.58B small net-BUY whole market (sequence Day-1 restart after Dec 2 net-SELL Rp 525-734B INTERRUPT). Fri Dec 4 LQ45-top-gainers BBCA +2.52% / ASII +2.24% / GGRM +2.16%; BBRI parkir-zona-hijau; Technology sector-worst (US AI-sell-off Nvidia transmission Day T+4). US Fri Dec 4: S&P -1.5% / Nasdaq -2.4% / Dow -0.8% AI-concern-wave. VIX ~18.46 Dec 3-4 pre-FOMC calm. Brent crash Day-30 ~$91-93 band. CPO MYR 4,206 Dec reference (MPOC floor RM4,100). LME nickel ~$15,300 range-bound. Indo 10Y SUN 7.832% Wed Dec 2; US 10Y ~5.05-5.08% Dec 1-3; spread ~278bp. ADRO interim dividen Rp 223.30/share cum date pasar-reguler+nego Tue Dec 8 TODAY; ex-Wed Dec 9; payment Dec 17; $350M total \u2014 coal-sector-EXITED mechanical SKIP regardless. UNVR ex-div Dec 14 Rp 60/share T-6 incoming. TLKM top-of-Dec analyst radar (Bisnis Dec 1). Weekly-review RE-REMOVAL EARNED Fri Dec 4 formal clearance Day T+1."
   },
   "activity": [
     {
