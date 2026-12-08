@@ -2781,6 +2781,30 @@
       "weekly_pnl_pct": 0.0,
       "halted": false,
       "halt_reason": null
+    },
+    {
+      "date": "2026-12-08",
+      "day_label": "Day 174 \u2014 Wk 34 Day 2 CLOSE \u2014 Q4-2026-Week-11-Day-2 \u2014 34TH CONSECUTIVE ZERO-TRADE WEEK Day 2 CLOSE \u2014 Day 137 since KLBF hard-cut Jul 6 \u2014 123 consecutive sessions 0.00% daily P&L \u2014 Destry-HAWKISH-PIVOT-Day-20 \u2014 IDR-Stage-5-pierced-Day-39-band-18,417-18,431 \u2014 MSCI-STANDALONE-Day-T+54 \u2014 DQG-Day-205 \u2014 NEW-SIGNAL-NOV-CPI-3.01%-DOVISH-Day-T+7 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+4 \u2014 FOMC-Dec-9-10-T-1/2-IMMEDIATE \u2014 Dec-15-16-BI-RDG-T-7/8-DUAL-CENTRAL-BANK-BINARY-CLUSTER-TIGHTENING-WINDOW",
+      "phase": "EOD",
+      "portfolio_value": 9716207500,
+      "cash": 9716207500,
+      "daily_pnl_idr": 0,
+      "daily_pnl_pct": 0.0,
+      "cumulative_pnl_pct": -2.84,
+      "ihsg_close": null,
+      "ihsg_close_note": "Tue Dec 8 close PENDING multi-source (DQG-Day-205 sesi II lag; 2025 date-contamination dominant: Dec 8 2025 IHSG 8,710.69 ATH records crowd out 'Dec 8 2026' indexing; BCA-Sekuritas sesi-II headlines carry 2025 dates); Fri Dec 4 FRESHEST reconciled 5,410.69 7-source Day-2 carry (-0.05% / -2.44 pts). Mon Dec 7 + Tue Dec 8 2-day backlog pending reconcile Wed Dec 9 07:00 pre-market",
+      "ihsg_cumulative_pct": -29.12,
+      "ihsg_cumulative_basis": "Fri Dec 4 5,410.69 7-source FRESHEST Day-2 carry (basis from 7,634 Apr 20 start)",
+      "alpha_pct": 26.28,
+      "alpha_pct_basis": "Fri Dec 4 FRESHEST Day-2 carry; portfolio zero-carry three consecutive sessions",
+      "positions_count": 0,
+      "trades_today": 0,
+      "trades_this_week": 0,
+      "peak_equity": 10026617500,
+      "drawdown_from_peak_pct": -3.1,
+      "weekly_pnl_pct": 0.0,
+      "halted": false,
+      "halt_reason": null
     }
   ],
   "positions": [],
@@ -43886,30 +43910,6 @@
   },
   "activity_log": [
     {
-      "ts": "2026-10-01T15:15:00+07:00",
-      "routine": "daily-summary",
-      "status": "success",
-      "summary": "EOD Day 119 Wk 24 Day 4 CLOSE: IDR 9,716,207,500 (0.00% day). IHSG close 5,980.07 (-1.50%). Daily alpha +1.50pp via zero-exposure immunity on cabinet-reshuffle-shock sesi-II selloff. Cumulative alpha +18.83pp reconciled chain-basis (MATERIAL +2.09pp vs Wed reported). 0 positions. Trades this week 0/3. 24th consecutive zero-trade week Day-4. No risk alerts. Wed close reconciled 6,071.14 vs TRADE-LOG provisional ~6,138 documented.",
-      "actions": [
-        {
-          "type": "snapshot",
-          "detail": "Day 119 EOD snapshot committed; TRADE-LOG + RISK-STATE + dashboard updated"
-        },
-        {
-          "type": "reconciliation",
-          "detail": "Wed Sep 30 close reconciled 6,071.14 vs prior provisional ~6,138 (overstated ~67pt / ~1.10%); cumulative alpha corrected +18.83pp Thu vs Wed reported +16.74pp"
-        },
-        {
-          "type": "event",
-          "detail": "Cabinet reshuffle Prabowo intraday 14:30 WIB trigger sesi II selloff anjlok 1%+ to close -1.50%; zero exposure immunity"
-        },
-        {
-          "type": "event",
-          "detail": "TLKM EGM T+1 Thu Oct 1 \u2014 Phase 2 fiber-spin-off InfraNexia Rp 49.858T deed executed Wed; T+2 formal report Fri Oct 2"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-01T08:22:51Z",
       "routine": "daily-summary",
       "status": "success",
@@ -48202,6 +48202,18 @@
       "routine": "midday",
       "status": "success",
       "summary": "n=0 positions; mechanically vacuous. 123rd consecutive zero daily P&L session in progress. Wk 34 Day 2 midday."
+    },
+    {
+      "timestamp": "2026-12-08T08:18:25Z",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD Day 174 Wk34 Day2 CLOSE: IDR 9,716,207,500 (0.00%). Alpha +26.28pp vs IHSG (Fri Dec 4 FRESHEST Day-2 carry). 0 positions. Trades this week: 0/3. 34th consecutive zero-trade week Day 2 CLOSE. 123 consecutive zero daily P&L sessions. DQG-Day-205 outage persists. FOMC Dec 9-10 T-1/2 IMMEDIATE + BI-RDG Dec 15-16 T-7/8 dual-binary tightening cluster active.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 174 EOD snapshot committed; TRADE-LOG + RISK-STATE + dashboard updated"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -48263,7 +48275,7 @@
       }
     ]
   },
-  "last_updated": "2026-12-08T07:00:00+07:00",
+  "last_updated": "2026-12-08T08:18:20.234170+00:00",
   "market": {
     "ihsg_close": 5394.3,
     "ihsg_close_basis": "Mon Nov 30 2026 CLOSE quintuple-source reconciled FRESHEST ANCHOR supersedes Wed Nov 18 5,247.88 Day-13 carry",
@@ -48548,6 +48560,18 @@
         {
           "type": "research",
           "detail": "Day 170 EOD snapshot committed; TRADE-LOG + RISK-STATE + dashboard updated"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-08T08:18:20.234186+00:00",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD Day 174 Wk34 Day2 CLOSE: IDR 9,716,207,500 (0.00%). Alpha +26.28pp (Fri Dec 4 FRESHEST Day-2 carry 5,410.69). 0 positions. Trades this week: 0/3. 34th consecutive zero-trade week Day 2 CLOSE. 123 consecutive zero daily P&L sessions. DQG-Day-205 outage persists; Mon Dec 7 + Tue Dec 8 IHSG close PENDING sesi II lag 2-day backlog. FOMC Dec 9-10 T-1/2 IMMEDIATE + Dec 15-16 BI-RDG T-7/8 dual-central-bank-binary-cluster tightening window active.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 174 EOD snapshot committed; TRADE-LOG + RISK-STATE + dashboard updated"
         }
       ]
     }
