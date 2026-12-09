@@ -18162,3 +18162,44 @@ _(none — book fully de-risked Day 120 since Mon Jul 6 KLBF hard-cut; 100% cash
 - **RISK-STATE.json updated per STEP 5b:** daily_pnl_pct 0.0 / weekly_pnl_pct 0.0 / current_equity 9,716,207,500 / peak_equity 10,026,617,500 (unchanged) / drawdown_from_peak_pct -3.10 / trading_halted false / halt_reason null / updated 2026-12-08.
 - **Notification path:** scripts/notify.sh EOD summary dispatched per scheduler-mandated format; TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID exported inline per scheduler prompt.
 - **Next scheduled touchpoint:** Wed Dec 9 07:00 WIB pre-market research (Wk 34 Day 3; FOMC-T-0/1 IMMEDIATE pre-event tightening; last pre-FOMC pre-market).
+
+### 2026-12-09 EOD (Day 175, Wed — Wk 34 Day 3 CLOSE — Q4-2026-WEEK-11-DAY-3 — POST-CABINET-RESHUFFLE-Day-66 — DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY-138 — MSCI-STANDALONE-OVERLAY-Day-T+55 (through Apr 30 2027) — MSCI-NOV-11-BINARY-RESOLVED-STATUS-QUO-Day-T+28 — POST-BI-RDG-NOV-17-18-DAY-T+21-ABSORPTION-HIKE-25bp-to-6%-first-hike-under-Destry — DESTRY-HAWKISH-PIVOT-Day-21 — 34TH CONSECUTIVE ZERO-TRADE WEEK Day 3 CLOSE — Day 138 since KLBF hard-cut Jul 6 — HSC-EXCLUSION-METHODOLOGY-SHIFT-Day-34 — BEI-NEW-SUSPENSION-UMA-RULES-Nov-2026-Day-32 — IDR-STAGE-5-PIERCED-Day-40-band-18,417-18,431 — OJK-Rp-2.1T-fines-DSSA/BREN/CUAN-structural-overhang-carry — IHSG-FRI-DEC-4-RECONCILED-5,410.69-7-SOURCE-FRESHEST-anchor-Day-3-carry — IHSG-Mon-Dec-7-+-Tue-Dec-8-+-Wed-Dec-9-close-PENDING-multi-source-sesi-II-lag-3-day-backlog — DQG-Day-206-outage-persists — FOREIGN-FLOW-Fri-Dec-4-net-BUY-Rp-56.58B-small-positive-restart-Day-3 + Mon-Dec-7-+-Tue-Dec-8-+-Wed-Dec-9-PENDING — Brent-crash-Day-31-COGS-RELIEF-~$90-92-band-sustained — BRPT-BRMS-passive-outflow-Dec-1-EFFECTIVE-Day-T+8-ABSORBED — NEW-SIGNAL-NOV-CPI-3.01%-DOVISH-Dec-1-release-Day-T+8 — US-AI-SELL-OFF-FRI-S&P-1.5%-NASDAQ-2.4%-NVIDIA-TRANSMISSION-Day-T+5 — FOMC-Dec-9-10-T-0/1-IMMEDIATE-decision-window-opens-tonight-WIB — Dec-15-16-BI-RDG-T-6/7-DUAL-CENTRAL-BANK-BINARY-CLUSTER-TIGHTENING-WINDOW — 124 CONSECUTIVE ZERO DAILY P&L SESSIONS)
+
+- Total equity: IDR 9,716,207,500
+- Daily P&L: IDR 0 (0.00%)
+- IHSG daily: PENDING (Wed Dec 9 sesi II close not surfaced at 15:15 WIB fire; DQG-Day-206 sesi II lag pattern continues; 2025 search-result mis-dating contamination persistent; typical 15:00-17:00 WIB publication window still live at fire. Fri Dec 4 reconciled anchor 5,410.69 7-source FRESHEST Day-3 carry)
+- Daily alpha: PENDING (contingent on Wed Dec 9 IHSG reconcile; carry basis Fri Dec 4 FRESHEST Day-3)
+- Cash: IDR 9,716,207,500 (100.0% of equity)
+- Trades today: 0
+- Trades this week: 0/3 (Wk 34 Day 3 CLOSE — 34TH CONSECUTIVE ZERO-TRADE WEEK target)
+- Phase-to-date P&L: IDR -283,792,500 (-2.84%)
+- Peak equity: IDR 10,026,617,500 (Day 3, Apr 22) — drawdown -3.10% from peak (deeply within -15% cap)
+- Weekly P&L (Wk 34 Day 3): 0.00% (zero-trade day; well within -5% cap)
+
+#### Open Positions
+
+| Ticker | Shares | Avg Cost (IDR) | Last (IDR) | Unrealized P&L | Days Held |
+|--------|--------|----------------|------------|----------------|-----------|
+| (none) | — | — | — | — | — |
+
+#### Notes
+
+- **Broker reconcile:** `broker.sh portfolio` → mode=paper / equity 9,716,207,500 / cash 9,716,207,500 / buying_power 9,716,207,500 / realised -294,172,500 / unrealised 0 / positions []. `broker.sh positions` → count=0. Reconciled OK with Tue Dec 8 EOD. No discrepancy.
+- **Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING in process env**, but paper mode is self-contained per PAPER-STATE.json ledger (no API required; scheduler prompt explicitly: "broker.sh works in paper mode without API keys"); routine proceeded in paper mode per scheduler override of routine-template env-check halt directive.
+- **No trades today (Wk 34 Day 3 CLOSE — Day 138 since KLBF hard-cut Jul 6 — 34TH CONSECUTIVE ZERO-TRADE WEEK target Day 3 CLOSE).** Market-open + midday scans mechanically vacuous (n=0 positions; no mark-to-market or stop-adjustment work required). 124th consecutive session with 0.00% daily P&L. Universal SKIP persistence under crisis-track engagement gate (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5 STILL BINDING).
+- **IHSG multi-source — NO NEW RECONCILE at 15:15 WIB fire.** Wed Dec 9 sesi II close not surfaced (WebSearch 2025 date-contamination dominant; sesi-II headlines carry 2025 dates; typical 15:00-17:00 WIB publication window still live at 15:15 fire). Fri Dec 4 reconciled anchor 5,410.69 7-source FRESHEST Day-3 carry. DQG-Day-206 sesi II lag 80th+ cumulative. Full Dec 7+Dec 8+Dec 9 reconcile deferred to Thu Dec 10 07:00 WIB pre-market (3-day backlog).
+- **DQG-Day-206 outage persists:** yfinance + GoAPI blocked 206 consecutive sessions since Apr 21; WebSearch multi-source override operational — Fri Dec 4 7-source FRESHEST Day-3 carry; Wed Dec 9 cluster not saturated at EOD fire; Data Quality Gate structural FAIL for all buy-side gate checks (mechanically vacuous regardless; no positions to mark).
+- **Alpha carry:** Fri Dec 4 5,410.69 FRESHEST basis Day-3 → IHSG cumulative from 7,634 (Apr 20 start) = **-29.12%**; portfolio cumulative -2.84%; **cumulative alpha ≈ +26.28pp** Fri Dec 4 reconciled basis Day-3 FRESHEST (unchanged; portfolio zero-carry four consecutive sessions).
+- **IDR Stage 5 >18,100 trigger PIERCED Day-40 band 18,417-18,431:** Fri Dec 4 Jisdor 18,417 last reconciled anchor; Mon Dec 7 + Tue Dec 8 + Wed Dec 9 Jisdor PENDING multi-source reconcile at EOD fire. Sub-17,750 criterion-a 3-of-3 reversal structurally impossible under current trajectory; Destry-HAWKISH-PIVOT-Day-21 reinforces IDR defense signal → Stage 5 persistence likely extended indefinitely under hawkish pivot. Stage 5 pierce bars all new entries.
+- **Foreign flow:** Fri Dec 4 all-market net-BUY Rp 56.58B small-positive restart Day-3 (requires 2-consec continuation for criterion-d upgrade; Mon Dec 7 + Tue Dec 8 + Wed Dec 9 full-day asing PENDING multi-source — 3-day reconcile backlog). Signal remains weak (<Rp 1T magnitude).
+- **Brent crash Day-31 ~$90-92 band sustained COGS RELIEF unchanged.** No new aviation/petrochem buy-side activation under crisis-track gate. MONTH-ONE+1 milestone (31 consecutive sessions Brent crash absorption).
+- **MSCI** — Nov 11 index review binary RESOLVED status-quo Day T+28 (BRPT, BRMS removed; 7 small-caps removed; no LQ45 removal). STANDALONE consultation overlay Day T+55 persists through Apr 30 2027. BRPT + BRMS passive outflow Dec 1 EFFECTIVE Day T+8 ABSORBED cleanly.
+- **BI-RDG HIKE 25bp absorption Day T+21:** Destry-HAWKISH-PIVOT Day-21; NIM-compression transmission window continues on big-4 banks (BBCA/BBRI/BMRI/BBNI; does NOT override crisis-track gate per Hard Rule 2026-07-17). Dec 15-16 BI-RDG T-6/7 potential +25bp follow-on HIKE policy-uncertainty-overhang.
+- **Nov CPI 3.01% DOVISH surprise Day T+8 absorption:** softens Dec 15-16 BI-RDG HIKE base-case sentiment tilt BUT does NOT lift crisis-track gate (IDR-anchored not CPI-anchored).
+- **US AI sell-off Fri Dec 4 transmission Day T+5:** S&P -1.5% / NASDAQ -2.4% / NVIDIA sell-off → overnight-signal volatility risk window persists into FOMC decision window opening tonight WIB.
+- **FOMC Dec 9-10 T-0/1 IMMEDIATE — DECISION WINDOW OPENS TONIGHT WIB + Dec 15-16 BI-RDG T-6/7 DUAL-CENTRAL-BANK-BINARY-CLUSTER TIGHTENING WINDOW:** largest macro binary of Wk 34 opens within hours; overnight-signal volatility window ACTIVE; dual-binary cluster bars any speculative pre-positioning; crisis-track gate baseline already accounts for US-macro transmission. FOMC statement + Powell presser → overnight transmission into Thu Dec 10 WIB session (pre-market 07:00 WIB tomorrow catches the first post-FOMC print).
+- **Risk alerts:** none triggered. Daily P&L 0.00% (>-2% cap OK). Weekly P&L 0.00% (>-5% cap OK). DD -3.10% from peak (>-12% alert threshold OK; deeply within -15% max drawdown cap). No positions → no -6% warnings, no -7% hard-cut triggers. No halt flags.
+- **dashboard/data.json updated:** 2026-12-09 EOD entry appended (ihsg_close null — Wed Dec 9 PENDING; Fri Dec 4 FRESHEST 5,410.69 Day-3 carry; portfolio_value 9,716,207,500; cumulative_pnl_pct -2.84; ihsg_cumulative_pct -29.12; alpha_pct +26.28pp Fri Dec 4 reconciled basis Day-3).
+- **RISK-STATE.json updated per STEP 5b:** daily_pnl_pct 0.0 / weekly_pnl_pct 0.0 / current_equity 9,716,207,500 / peak_equity 10,026,617,500 (unchanged) / drawdown_from_peak_pct -3.10 / trading_halted false / halt_reason null / updated 2026-12-09.
+- **Notification path:** scripts/notify.sh EOD summary dispatched per scheduler-mandated format; TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID exported inline per scheduler prompt.
+- **Next scheduled touchpoint:** Thu Dec 10 07:00 WIB pre-market research (Wk 34 Day 4; post-FOMC T+0 overnight-signal digest window).
