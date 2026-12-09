@@ -44008,56 +44008,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-02T02:18:29Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed Fri Oct 2 Wk 24 Day 5 FINAL. 6 candidates (BBRI 7; BBCA/BMRI/UNVR/ICBP/INDF 6) all pre-blocked per CRISIS-TRACK engagement gate ACTIVATED (~0.80-1.10/5; 3.90-4.20/5 gap WIDER-STILL) + DQG-Day-144 structural FAIL + Brent-Hormuz Day-5 Consumer-thesis-partial-fade. 24th consecutive zero-trade week complete. 100% cash; equity IDR 9,716,207,500.",
-      "actions": [
-        {
-          "type": "skip",
-          "ticker": "BBRI",
-          "detail": "score 7/10; crisis-track pre-block"
-        },
-        {
-          "type": "skip",
-          "ticker": "BBCA",
-          "detail": "score 6/10; crisis-track pre-block"
-        },
-        {
-          "type": "skip",
-          "ticker": "BMRI",
-          "detail": "score 6/10; crisis-track pre-block"
-        },
-        {
-          "type": "skip",
-          "ticker": "UNVR",
-          "detail": "score 6/10; crisis-track pre-block"
-        },
-        {
-          "type": "skip",
-          "ticker": "ICBP",
-          "detail": "score 6/10; crisis-track pre-block"
-        },
-        {
-          "type": "skip",
-          "ticker": "INDF",
-          "detail": "score 6/10; crisis-track pre-block"
-        },
-        {
-          "type": "warning",
-          "detail": "CRISIS-TRACK engagement gate ACTIVATED binding; 0% new entries permitted"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG-Day-144 outage structural FAIL (yfinance+GoAPI blocked 144 consec since Apr 21)"
-        },
-        {
-          "type": "warning",
-          "detail": "Telegram notify path 403 at agent-proxy; stdout fallback"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-02T04:44:21Z",
       "routine": "midday",
       "status": "success",
@@ -48314,6 +48264,12 @@
           "detail": "FOMC Dec 9-10 T-0 overnight binary + BI-RDG Dec 15-16 T-6/7 dual-central-bank cluster; largest macro binary Wk 34"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-09T04:34:12Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "No open positions. No cuts, tightens, or thesis exits triggered. Portfolio 100% cash."
     }
   ],
   "exposure": {
