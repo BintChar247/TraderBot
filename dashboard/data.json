@@ -43847,6 +43847,104 @@
         true,
         true
       ]
+    },
+    {
+      "ticker": "BBCA",
+      "action": "SKIP",
+      "date": "2026-12-09",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "LQ45 top-gainer +2.52% Fri Dec 4 + asing-top-BUY Rp 187.68B + 9M26 Rp 45.2T +4.2% + Dec 16 interim Rp 35; gate-blocked crisis-track.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Fri Dec 4 LQ45-top-gainer +2.52% + asing-top-BUY Rp 187.68B + Dec 16 interim Rp 35/share T+7"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE Day-138; IDR Stage 5 pierced Day-40 (Jisdor 18,417 Fri Dec 4 anchor); BI-HIKE Day T+21 Destry-HAWKISH-PIVOT Day-21; FOMC Dec 9-10 T-0/1 overnight binary; MSCI-STANDALONE Day T+55"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5 STILL BINDING; all 5 criteria FAIL/PARTIAL (a-FAIL IDR / b-FAIL cluster / c-PARTIAL MSCI / d-FAIL foreign-flow / e-FAIL R:R contingent)"
+        },
+        {
+          "type": "sizing",
+          "label": "Position size 0 / mechanical SKIP (0% of equity; 100% cash carry)"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-206 outage (yfinance+GoAPI blocked 206 sessions since Apr 21 2026); multi-source cluster \u22653-source \u22644% relaxed still FAIL"
+        }
+      ],
+      "reasoning": "Crisis-track engagement gate FURTHER-ESCALATED binding (Hard Rule 2026-07-17) forbids all new BUY entries regardless of fundamentals until all 5 re-entry criteria concurrent. Candidate screens attractive but universal mechanical SKIP applies.",
+      "gate_results": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        null,
+        true,
+        null,
+        true,
+        true,
+        true,
+        true,
+        null,
+        false
+      ]
+    },
+    {
+      "ticker": "BBRI",
+      "action": "SKIP",
+      "date": "2026-12-09",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "9M26 Rp 47.7T +17% absolute leader + 10M26 bank-only NP +8% + CPI DOVISH Day T+8 micro-credit tailwind; gate-blocked crisis-track.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "9M26 Rp 47.7T +17% YoY absolute leader + 10M26 bank-only NP +8% + Nov CPI 3.01% DOVISH Day T+8"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE Day-138; IDR Stage 5 pierced Day-40 (Jisdor 18,417 Fri Dec 4 anchor); BI-HIKE Day T+21 Destry-HAWKISH-PIVOT Day-21; FOMC Dec 9-10 T-0/1 overnight binary; MSCI-STANDALONE Day T+55"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5 STILL BINDING; all 5 criteria FAIL/PARTIAL (a-FAIL IDR / b-FAIL cluster / c-PARTIAL MSCI / d-FAIL foreign-flow / e-FAIL R:R contingent)"
+        },
+        {
+          "type": "sizing",
+          "label": "Position size 0 / mechanical SKIP (0% of equity; 100% cash carry)"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-206 outage (yfinance+GoAPI blocked 206 sessions since Apr 21 2026); multi-source cluster \u22653-source \u22644% relaxed still FAIL"
+        }
+      ],
+      "reasoning": "Crisis-track engagement gate FURTHER-ESCALATED binding (Hard Rule 2026-07-17) forbids all new BUY entries regardless of fundamentals until all 5 re-entry criteria concurrent. Candidate screens attractive but universal mechanical SKIP applies.",
+      "gate_results": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        null,
+        true,
+        null,
+        true,
+        true,
+        true,
+        true,
+        null,
+        false
+      ]
     }
   ],
   "stats": {
@@ -43909,44 +44007,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 34 Day 1 CLOSE continuation \u2014 Nov CPI 3.01% DOVISH does NOT lift IDR-anchored gate; FOMC Dec 9-10 + BI-RDG Dec 15-16 dual-central-bank-binary cluster adds overnight-signal volatility overhang; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-02T00:10:54Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Scanned 50 watchlist tickers; 6 candidates scored \u22656/10 (BBRI 7; BBCA/BMRI/UNVR/ICBP/INDF 6 each). ALL SKIP per crisis-track engagement gate ACTIVATED (~0.80-1.10/5; 3.90-4.20/5 gap binding wider still) + DQG Day-144 structural FAIL. 24th consecutive zero-trade week Day-5 FINAL. Fresh positive Sept PMI 52.4 expansion-recovery; fresh negative Brent $97\u2192$102 Hormuz re-escalation Day-5 Consumer-fade. IHSG Thu reconciled 6,009.50 (-1.02%) vs TRADE-LOG provisional 5,980.07 overstated. Weekly Review 16:00 WIB today.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 watchlist tickers scanned (Tier 1-6)"
-        },
-        {
-          "type": "research",
-          "detail": "6 candidates scored \u22656: BBRI 7, BBCA/BMRI/UNVR/ICBP/INDF 6 each \u2014 all mechanically SKIP"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 7/10 \u2014 H1 +17.5% YoY + post-buyback-clean-absorption Day-18"
-        },
-        {
-          "type": "research",
-          "ticker": "BBCA",
-          "detail": "score 6/10 \u2014 Haji-Isam/Jhonlin acquisition rumor NEW idiosyncratic"
-        },
-        {
-          "type": "research",
-          "detail": "Sept PMI 52.4 EXPANSION recovery vs Aug 49.8 contraction"
-        },
-        {
-          "type": "research",
-          "detail": "Brent $97\u2192$102 Hormuz re-escalation Day-5 Consumer-thesis-fade"
-        },
-        {
-          "type": "research",
-          "detail": "IHSG Thu RECONCILED 6,009.50 (-1.02%) vs TRADE-LOG provisional 5,980.07 overstated"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-02T02:18:29Z",
       "routine": "market-open",
@@ -48222,6 +48282,36 @@
           "type": "research",
           "ticker": "BBRI",
           "detail": "score 6/10 \u2014 9M26 absolute leader; SKIP (gate)"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-09T02:17:03Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed Wed Dec 9 09:15 WIB. Universal mechanical SKIP all 50 watchlist under crisis-track engagement gate FURTHER-ESCALATED (0.50-1.75/5 vs 5.00/5 required DE-ACTIVATION; gap 3.25-4.50/5 STILL BINDING). BBCA & BBRI only \u22656/10 \u2014 both gate-blocked. 34th consecutive zero-trade week Day 3.",
+      "actions": [
+        {
+          "type": "skip",
+          "ticker": "BBCA",
+          "detail": "score 6/10 catalyst-track; gate-blocked crisis-track gate FURTHER-ESCALATED 0.50-1.75/5"
+        },
+        {
+          "type": "skip",
+          "ticker": "BBRI",
+          "detail": "score 6/10 catalyst-track; gate-blocked crisis-track gate FURTHER-ESCALATED 0.50-1.75/5"
+        },
+        {
+          "type": "warning",
+          "detail": "DQG-Day-206 outage persists; yfinance+GoAPI blocked 206 consecutive sessions since Apr 21 2026"
+        },
+        {
+          "type": "warning",
+          "detail": "Telegram notify HTTP 403 proxy-block \u2014 13+ consecutive week structural pattern; stdout fallback used"
+        },
+        {
+          "type": "info",
+          "detail": "FOMC Dec 9-10 T-0 overnight binary + BI-RDG Dec 15-16 T-6/7 dual-central-bank cluster; largest macro binary Wk 34"
         }
       ]
     }
