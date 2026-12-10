@@ -38715,3 +38715,206 @@ None — zero positions. Portfolio 100% cash IDR 9,716,207,500 since KLBF hard-c
 
 ---
 
+
+## 2026-12-10 (Thursday) — Pre-market (Wk 34 Day 4 OPEN — 34TH CONSECUTIVE ZERO-TRADE WEEK target Day 4 OPEN — Day 139 since KLBF hard-cut Jul 6 — 125th consecutive 0.00% daily P&L session target — DESTRY-HAWKISH-PIVOT-Day-22 — IDR-STAGE-5-PIERCED-Day-41 — MSCI-STANDALONE-Day-T+56 — DQG-Day-207 — NOV-CPI-3.01%-DOVISH-Day-T+9 — **FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-TO-4.00-4.25%-CONFIRMED-Day-T+0-IMMEDIATE-ABSORPTION** — BI-RDG-Dec-15-16-T-5/T-6 — ADRO-EX-DIVIDEN-Day-T+1 — US-AI-SELL-OFF-FRI-TRANSMISSION-Day-T+6)
+
+### Global Overnight
+
+| Market | Close | Change | Note |
+|--------|-------|--------|------|
+| S&P 500 | PENDING Wed Dec 9 close | — | WebSearch cluster crawler-latency — FOMC-Day post-decision reaction PENDING; expected hawkish-hike absorption fade |
+| Nasdaq | PENDING Wed Dec 9 close | — | Same; NVIDIA/AI-sell-off continuation potential Day T+6 |
+| Shanghai Composite | PENDING | — | |
+| Hang Seng | PENDING | — | |
+| Nikkei 225 | PENDING | — | |
+| VIX | PENDING | — | Expected spike Wed on FOMC-hawkish-surprise |
+
+**FOMC DEC 9 2026 — HAWKISH HIKE CONFIRMED (BREAKING, OVERNIGHT T+0):**
+- **Decision:** Federal funds target range RAISED 25bp to 4.00–4.25% on 12-0 unanimous vote (no dissent).
+- **Chair:** Kevin Warsh (confirmed Chair). Statement: "Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal."
+- **Dot plot:** Median benchmark rate projected 4.6% by end-2027 = restrictive path extended.
+- **Context:** 2nd hike of 2026 (after Oct hold, prior hike history). CBS: "despite White House pressure to lower borrowing costs."
+- **IORB:** 4.15% effective Dec 10. Primary credit: 4.25%.
+- **Interpretation:** CONFIRMED HAWKISH; prior pre-market base-case range (HOLD vs small cut) materially MISSED; this is a direct analogue to the Wk 31 Nov 18 BI-RDG surprise-hike (per PATTERNS.md CENTRAL-BANK-SURPRISE-HAWKISH-HIKE-ADVERSE-REACTION candidate at 1 observation Wk 31 — Wk 34 Thu Dec 10 open = 2nd-observation candidate if IHSG prints adverse-reaction session).
+
+### Macro Snapshot
+
+| Indicator | Value | Change | Note |
+|-----------|-------|--------|------|
+| IHSG | Fri Dec 4 reconciled 5,410.69 (freshest 7-source anchor Day-4 carry); Mon Dec 7 5,357.99 (-0.97%); Tue-Wed PENDING 3-day DQG backlog | — | FOMC-hike T+0 Thu Dec 10 open = adverse-reaction-session expected per Wk 31 BI-RDG surprise-hike analogue |
+| IDR/USD | Dec 3 record close 18,433 / Jisdor 18,431; Dec 4 spot ~18,420; Dec 7 proj 18,300-18,550 | — | Stage 5 PIERCED Day 41; FOMC-hike-T+0 expected additional pressure → 18,500+ band breach risk |
+| Indo 10Y SUN yield | PENDING current cluster | — | 4-year high maintained per prior entries; FOMC-hike-T+0 widens US-Indo spread adversely |
+| US 10Y yield | PENDING Dec 9 EOD | — | Prior Day-45 5.24% carry; FOMC-hike expected to anchor/push higher |
+| Indo-US spread | narrowing | — | Rate-differential-compression intensifying under Fed-hike + BI already at 6.00% |
+| Newcastle coal (USD/ton) | PENDING; prior Sep rally to 2-yr high; Nov report ~$130+ region | — | Indonesia 2026 output <700mt (ESDM Dec 1 statement) — supply-side tight |
+| CPO palm oil | PENDING | — | |
+| LME nickel (USD/ton) | Oct 23 carry $15,900; expected Dec softer | — | Prabowo-70% overhang Day-22+ sustained |
+| Brent crude (USD/bbl) | ~$91-92 band Dec 3-4 carry; prior Nov 2 Trading Economics -5% to $107.76 shock | — | Brent-crash Day-32 COGS-relief sustained |
+
+### Flow & Positioning
+
+| Metric | Value | Note |
+|--------|-------|------|
+| Foreign net buy/sell (IDX) | Mon Dec 7 net sell Rp 71.24B; Thu Dec 3 Rp 734B net sell; 2026 YTD Rp 101.26T net sell | Foreign-flow structural net-sell continues; criterion (d) of crisis-track re-entry NOT met |
+| Foreign flow streak | Net-sell dominant 3-of-5 recent sessions; Fri Dec 4 some net-buy on big-banks | — |
+| Top buying brokers | PENDING | — |
+| Top selling brokers | AADI top net-sell Rp 122B on Mon Dec 7 | — |
+
+### Sector Momentum
+
+| Sector | Trend | Key Driver | Watchlist Ticker |
+|--------|-------|------------|------------------|
+| Banking | NEUTRAL-to-NEGATIVE | FOMC-hike-T+0 narrows Indo-US spread; BI-RDG Dec 15-16 potential +25bp follow-on hike compresses NIM; cheap PB vs 2015-2016 lows | BBCA/BBRI/BMRI/BBNI |
+| Coal / Energy | MIXED | Supply-tight (Indonesia <700mt 2026); Prabowo-70% overhang; USD-strength on FOMC-hike | ADRO (ex-div T+1), ITMG, PTBA |
+| Nickel / Mining | NEGATIVE | Prabowo-70% Day-22; LME nickel softening; USD-strength adverse for USD-cost IDR-cost balance | ANTM/INCO/MDKA/NCKL/MBMA |
+| CPO / Agri | NEUTRAL | | AALI/LSIP |
+| Property | NEGATIVE | FOMC-hike-T+0 + potential BI-hike follow-on = rates headwind | BSDE/CTRA/SMRA/PWON |
+| Consumer | NEUTRAL | IDR Stage 5 Day 41 = COGS pressure; Brent-crash offset partial | ICBP/INDF/UNVR/MYOR/SIDO |
+| Telco | NEUTRAL-POSITIVE on valuation | EXCL -60% YTD / ISAT/TLKM -38% YTD = cheapest post-MSCI-sell-off; Kontan Nov 29 broker buys | TLKM/ISAT/EXCL |
+| Infrastructure | NEGATIVE | Rates headwind | JSMR/WSKT/PTPP/ADHI |
+| Healthcare | DEFENSIVE | KLBF HIGH-confidence PATTERNS.md defensive-lag pattern; post-KLBF-hard-cut carries lingering sector-caution tag | KLBF/MIKA |
+
+### Corporate Calendar Today
+
+| Event | Ticker | Time | Expected Impact |
+|-------|--------|------|-----------------|
+| FOMC Dec 9 outcome absorption | ALL | Thu Dec 10 open 09:00 WIB | HAWKISH-HIKE T+0 open-reaction; adverse-reaction-session base case |
+| ADRO ex-dividen interim Rp 223.30 | ADRO | ex-date Day T+1 | Mechanical price adjustment Day-2 (sector-EXITED, SKIP) |
+| Nov motor+car sales release | Industrial | Dec 10-11 | Minor data point |
+| BI RDG Dec 15-16 | ALL | T-5/T-6 | Dual-central-bank-binary 2nd leg; post-FOMC-hike bias toward BI follow-on hike |
+
+### Watchlist Scan — All 50 Tickers
+
+Score each ticker 1–10. **Reference: CLAUDE.md Hard Rule 2026-07-17 CRISIS-TRACK ENGAGEMENT GATE = ALL NEW BUY ENTRIES FORBIDDEN while IDR Stage 5 Day 41 sustained ≥18,050 (currently 18,420s band); 5 re-entry criteria concurrent NOT met (0.50-1.75/5; gap 3.25-4.50/5 still binding).** Every candidate → mechanical SKIP regardless of score.
+
+| # | Ticker | Sector | Last-Mark | Score | Key Catalyst / Note | Status |
+|---|--------|--------|-----------|-------|---------------------|--------|
+| 1 | BBCA | Banking | ~5,900-7,500 band (prior-cluster) | 6 | LQ45-top-weight; ex-interim-Rp-35 pay Dec 16; FOMC-hike narrows NIM; still cheapest-vs-5Y-PB-avg; asing-net-buy Fri Dec 4 | SKIP (gate) |
+| 2 | BBRI | Banking | prior 9M26 NP Rp 47.7T +17% | 6 | Absolute-NP leader; PB near 2015-2016 lows; broker PT Rp 3,500-4,560; FOMC-hike-NIM-compression risk | SKIP (gate) |
+| 3 | BMRI | Banking | prior | 5 | Top-pick RHB (PT 5,420); FOMC-hike-NIM-compression risk | SKIP (gate) |
+| 4 | BBNI | Banking | prior | 5 | Mirae PT 4,360; FOMC-hike-NIM-compression | SKIP (gate) |
+| 5 | BNGA | Banking | prior | 3 | Mid-tier, thin flow | SKIP (gate) |
+| 6 | NISP | Banking | prior | 2 | Thin flow | SKIP (gate) |
+| 7 | BBTN | Banking | prior | 3 | Rate-sensitive; FOMC-hike adverse | SKIP (gate) |
+| 8 | ADRO | Coal | prior | 2 | SECTOR-EXITED (2 consec sector losses rule); ex-div T+1 mechanical | SKIP (sector-exited + gate) |
+| 9 | ITMG | Coal | prior | 2 | SECTOR-EXITED | SKIP (sector-exited + gate) |
+| 10 | PTBA | Coal | 1H26 NP Rp 2.65T | 4 | Newcastle 25% YoY uplift; sector-exited rule mechanical | SKIP (sector-exited + gate) |
+| 11 | BUMI | Coal | prior | 2 | High-vol, BRPT-complex overhang | SKIP (sector-exited + gate) |
+| 12 | HRUM | Coal | prior | 3 | Nickel-pivoting; policy overhang | SKIP (sector-exited + gate) |
+| 13 | MEDC | Energy | prior | 3 | Brent $91-92 COGS-neutral | SKIP (gate) |
+| 14 | PGAS | Gas | prior | 3 | Defensive-utility watch pending DQG resolution | SKIP (gate) |
+| 15 | ANTM | Nickel | prior | 2 | Prabowo-70% Day-22 overhang | SKIP (gate + policy) |
+| 16 | INCO | Nickel | prior | 2 | Same | SKIP (gate + policy) |
+| 17 | MDKA | Nickel | prior | 2 | Same + gold pivot limited | SKIP (gate + policy) |
+| 18 | NCKL | Nickel | prior | 2 | Same | SKIP (gate + policy) |
+| 19 | MBMA | Nickel | prior | 2 | Same | SKIP (gate + policy) |
+| 20 | TINS | Tin | prior | 3 | Policy-sensitive | SKIP (gate) |
+| 21 | UNVR | Consumer | prior | 3 | SELL rating legacy; IDR-Stage-5 COGS adverse | SKIP (gate) |
+| 22 | ICBP | Consumer | prior | 4 | BUY broker consensus; CPO price support partial; IDR headwind | SKIP (gate) |
+| 23 | INDF | Consumer | prior | 4 | CPO tailwind + FMCG; IDR headwind | SKIP (gate) |
+| 24 | MYOR | Consumer | prior | 3 | | SKIP (gate) |
+| 25 | SIDO | Consumer-HC | prior | 4 | Mid-2024 top-pecking SIDO>ICBP; defensive herbal | SKIP (gate) |
+| 26 | TLKM | Telco | prior | 5 | -38% YTD; broker PT 2,130-2,900; ex-FOMC-hike-rate-defensive-income-stock partial | SKIP (gate) |
+| 27 | EXCL | Telco | prior | 5 | -60% YTD cheapest; broker PT 1,800-2,850; valuation floor | SKIP (gate) |
+| 28 | ISAT | Telco | prior | 5 | -38% YTD; Zankore AI catalyst; broker PT 1,470-2,250; JPM core-under-valued | SKIP (gate) |
+| 29 | MTEL | Tower | prior | 3 | | SKIP (gate) |
+| 30 | TOWR | Tower | prior | 3 | | SKIP (gate) |
+| 31 | BSDE | Property | prior | 2 | Rate-headwind FOMC+BI | SKIP (gate) |
+| 32 | CTRA | Property | prior | 2 | Same | SKIP (gate) |
+| 33 | SMRA | Property | prior | 2 | Same | SKIP (gate) |
+| 34 | PWON | Property | prior | 2 | Same | SKIP (gate) |
+| 35 | GOTO | Tech | prior | 4 | BRIDS Dec-2026 top pick; cash-burn vs CPO/Banking preferred | SKIP (gate) |
+| 36 | BUKA | Tech | prior | 2 | Illiquid micro-cap-ish | SKIP (gate) |
+| 37 | EMTK | Tech-media | prior | 2 | | SKIP (gate) |
+| 38 | ASII | Auto/Industrial | prior | 5 | BRIDS Dec-2026 top pick PT 6,950; Bengalon-in-house Q3 EBITDA margin 32.8%; Nov motor/car sales release | SKIP (gate) |
+| 39 | UNTR | Heavy Eq | prior | 4 | FTSE retained; coal-services | SKIP (gate) |
+| 40 | AKRA | Distribution | prior | 3 | | SKIP (gate) |
+| 41 | AALI | CPO | prior | 3 | CPO-support | SKIP (gate) |
+| 42 | LSIP | CPO | prior | 3 | CPO-support | SKIP (gate) |
+| 43 | JSMR | Infra | prior | 3 | EGM absorption continues; rate-headwind | SKIP (gate) |
+| 44 | WSKT | Construction | prior | 2 | Debt-overhang | SKIP (gate) |
+| 45 | PTPP | Construction | prior | 2 | | SKIP (gate) |
+| 46 | ADHI | Construction | prior | 2 | | SKIP (gate) |
+| 47 | KLBF | Healthcare | prior | 3 | Legacy hard-cut; HIGH-confidence defensive pattern but burn-mark lingers | SKIP (gate) |
+| 48 | MIKA | Healthcare | prior | 4 | Defensive hospital operator; low-beta | SKIP (gate) |
+| 49 | SMGR | Cement | prior | 2 | | SKIP (gate) |
+| 50 | INTP | Cement | prior | 2 | | SKIP (gate) |
+
+### Top Candidates (score ≥ 6, deep-dive required)
+
+#### 1. BBCA — Largest-cap banking anchor; valuation floor + domestic-defensive bid; gate-SKIP
+
+**Fundamental case:**
+- Thesis: Market-cap king; lowest NPL; deepest deposit franchise; most defensive bank print under rate-hike cycle historically.
+- Thesis: Trades below 5Y PB average per Kontan broker consensus (Dec 2026); cheapest defensive big-bank absolute mark.
+- Valuation: PB depressed vs historical 5Y avg per multiple broker reports (precise multiple not stated in Dec cluster); PE depressed.
+- Catalyst: Ex-interim-Rp-35 pay Dec 16; typical year-end domestic-pension-flow bid; year-end-rotation into 2027 index rebalance thesis.
+- Analyst view: PT range 6,750-9,000 per Infovesta/RHB/Mirae; Mirae PT 8,125 BUY.
+- Insider activity: — (not surfaced this session).
+
+**Technical context:**
+- Price: cluster indicates ~5,900-7,500 wide band depending on source; last reconciled Fri Dec 4 asing-top-BUY Rp 187.68B signal
+- Trend: -38% YTD roughly in big-bank cohort per Ajaib Nov 9 reference; post-MSCI-sell-off floor-testing
+
+**Trade plan (hypothetical only — gate blocks execution):**
+- Entry: n/a (crisis-track gate FORBIDS)
+- Stop: n/a
+- Target: n/a
+- Position size: n/a
+- Conviction: NO ENTRY AUTHORIZED — mechanical SKIP per CLAUDE.md Hard Rule 2026-07-17
+- ADV: N/A at this session
+
+#### 2. BBRI — 9M26 NP absolute-leader; cheap PB; gate-SKIP
+
+**Fundamental case:**
+- Thesis: 9M26 NP Rp 47.7T +17% YoY (prior cluster); micro-finance sector leader; high dividend yield historically.
+- Thesis: PB near 2015-2016 lows per Infovesta Dec 2026; broker PT 3,470-4,560 wide range.
+- Valuation: PB structurally depressed; PE depressed.
+- Catalyst: Nov CPI 3.01% DOVISH Day T+9 = micro-credit demand-floor tailwind (dis-inflation benign for consumer-credit-book); FOMC-hike T+0 negative offset (NIM compression).
+- Analyst view: PT consensus bullish into 2027; Mirae 3,470 / RHB 4,000 / Kontan 4,250.
+
+**Trade plan:**
+- Entry: n/a (crisis-track gate FORBIDS)
+- Conviction: NO ENTRY AUTHORIZED
+
+_(No other ticker scored ≥6; remainder scored 1-5 all WATCH → SKIP under triple-stack binding: crisis-track engagement gate + DQG-Day-207 + sector-exited rule on coal/nickel. TLKM/EXCL/ISAT 5/10 close-watch for 6+ promotion if telco-sector leadership confirms post-FOMC-hike-digestion over the next 1-2 sessions; still gate-SKIP.)_
+
+### Held Position Updates
+
+No open positions (34th consecutive zero-trade week target Day 4 OPEN). 100% cash. Expected 125th consecutive 0.00% daily P&L session on close. Cash balance IDR 9,716,207,500. Realized PnL cumulative IDR -294,172,500. Equity IDR 9,716,207,500. Peak-equity drawdown -3.1%.
+
+### Macro Regime Assessment
+
+**Regime: DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY-139-WK-34-DAY-4-POST-FOMC-HIKE-T+0-ABSORPTION**
+- Reasoning: FOMC Dec 9 Warsh HAWKISH HIKE 25bp to 4.00-4.25% unanimously = fresh hawkish-surprise shock T+0 on top of pre-existing stack (IDR Stage 5 Day 41 PIERCED 18,420s / foreign-flow structural net-sell / Prabowo-70% mining overhang Day-22 / MSCI STANDALONE Day T+56 / DQG-Day-207 outage / Destry-HAWKISH-PIVOT Day-22). Crisis-track engagement gate FURTHER-ESCALATED binding tightens: criterion (a) IDR sub-17,750 was already unreachable; FOMC-hike-T+0 widens the gap. Criterion (d) foreign-flow inflection re-arm 2+ consec net-BUY also unreachable through Mon Dec 7 observed net-sell. BI-RDG Dec 15-16 T-5/T-6 looms as 2nd leg of dual-central-bank-binary — FOMC-hawkish-hike biases BI toward follow-on hike or defensive-hold-with-DF-raise.
+- Position sizing adjustment: n/a (0 positions; no sizing applicable). Per RISK-STATE.json max_position_pct 0.05 (5% ceiling under regime-adaptive cap).
+
+### Flagged Risks
+- **IDR Stage 5 Day 41 PIERCED under FOMC-hike-T+0 absorption** — potential 18,500+ band breach Thu Dec 10 open; cascade-kill-switch 18,033 breach sustained 125+ sessions = deepest-structural IDR distress of trial.
+- **BI-RDG Dec 15-16 T-5/T-6 follow-on hike risk** — post-FOMC-hike-hawkish-surprise analogue to Wk 31 BI SURPRISE HIKE 25bp (per PATTERNS.md candidate 1-observation); market may pre-position for BI hike scenario this week.
+- **IHSG adverse-reaction session base case Thu Dec 10 open** — FOMC-hike-T+0 transmission + banking NIM-compression + property/infra rate-headwind; defensive-posture 100% cash expected to deliver ~1:1 positive-alpha-vindication per BROAD-BASED-RISK-OFF-VINDICATION HIGH-confidence pattern (15+ observations).
+- **BRIDS end-2026 JCI target 6,000** = +11% from Fri Dec 4 5,410.69 anchor; implies broker-level view of year-end rally thesis NOT YET realized; gate-binding override.
+- **AADI foreign top net-sell Mon Dec 7 Rp 122B** — structural sell-pressure in coal/energy complex continues; sector-exited rule binding independent of flow.
+
+### Plan for /market-open
+- [ ] **HOLD — no trades today.** Rationale: Crisis-track engagement gate FURTHER-ESCALATED binding under FOMC-hike-T+0 absorption; IDR Stage 5 Day 41 PIERCED; 0.50-1.75/5 criteria met (gap 3.25-4.50); no override authorized per CLAUDE.md Hard Rule 2026-07-17.
+- [ ] Multi-source cluster saturation scan at open 09:00 WIB WIB — IHSG Tue Dec 8 + Wed Dec 9 + Thu Dec 10 sesi I 3-day DQG-outage backlog reconciliation.
+- [ ] IDR Jisdor publication 15:15 WIB — Stage 5 persistence vs partial de-arm watch.
+- [ ] Monitor TLKM/EXCL/ISAT post-FOMC-hike-digestion — defensive-income-stock partial bid potential may lift from 5/10 → 6/10 CLOSE-WATCH (still gate-SKIP).
+- [ ] 125th consecutive 0.00% daily P&L session target on close.
+- [ ] Pre-mortem for Fri Dec 11: Any criterion-concurrent satisfaction event pathway would require (a) IDR-flash-de-arm sub-17,750 3-of-3 (NOT CREDIBLE under FOMC-hike-T+0), (b) multi-source cluster narrowing to ≤4% relaxed PASS at single candidate (NOT CREDIBLE under DQG-Day-207 structural outage), (c) MSCI STANDALONE overhang absorption (Day T+56 no-trigger), (d) foreign-flow inflection 2+ consec (Mon Dec 7 Rp -71B observed — NOT MET), (e) R:R ≥2:1 at fresh cluster mark (N/A under DQG). → Zero-trade continuation confirmed through EOW.
+
+### Sources
+- **FOMC Dec 9 outcome:** [Fed press release](https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf) · [Warsh press conf transcript](https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf) · [Advisor Perspectives](https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026?topic=real-estate) · [CBS News](https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/) · [MAS Economics 4.25%](https://maseconomics.com/fed-interest-rate-decision-december-2026/)
+- **IHSG Dec 7:** [Kontan 5,358](https://investasi.kontan.co.id/news/ihsg-ditutup-turun-097-ke-5358-saham-tpia-tlkm-hingga-byan-terjungkal) · [CNBC 5,358](https://cnbcindonesia.com/market/20261207154750-17-791730/ihsg-ditutup-melemah-097-ke-level-5358) · [Bisnis TPIA TLKM BYAN](https://market.bisnis.com/read/20261207/7/2027486/ihsg-ditutup-turun-097-saham-tpia-tlkm-hingga-byan-terjungkal)
+- **IHSG wk Dec 4 recap:** [Bisnis sepekan 1.35%](https://market.bisnis.com/read/20261205/7/2027015/ihsg-sepekan-menguat-135-nilai-transaksi-harian-naik-jadi-rp1182-triliun) · [Kontan 5,410.69](https://investasi.kontan.co.id/news/ihsg-melemah-005-ke-level-541069-simak-sentimen-penggerak-pekan-depan)
+- **IDR Jisdor:** [Kontan Dec 3 record 18,431](https://pusatdata.kontan.co.id/news/kurs-rupiah-terperosok-lagi-hari-ini-312-indeks-dolar-terkuat-20-bulan) · [Bisnis Dec 4 Rp18,420](https://market.bisnis.com/read/20261204/93/2026781/nilai-tukar-rupiah-terhadap-dolar-as-hari-ini-jumat-4-desember-2026) · [Bisnis Dec 7](https://market.bisnis.com/read/20261207/93/2027287/nilai-tukar-rupiah-terhadap-dolar-as-hari-ini-senin-7-desember-2026)
+- **BI RDG Nov 18 HIKE to 6.00%:** [BI official](https://www.bi.go.id/en/iru/highlight-news/Pages/BI-Rate-Raised-25-bps-to-6.00-percent-Strengthening-Stability,-Supporting-Economic-Growth.aspx)
+- **Banking broker calls:** [Investortrust Big-4 9M26 bullish discount](https://investortrust.id/market/120843/indonesian-banks-draw-bullish-analyst-calls-as-big-four-post-strong-nine-month-earnings-amid-steep-market-discounts)
+- **Telco Dec broker calls:** [Katadata Dec 7 TLKM ISAT EXCL strategy](https://katadata.co.id/finansial/bursa/6b1652b2b6f39/menilik-strategi-baru-emiten-telco-tlkm-isat-excl-pacu-kenaikan-pendapatan) · [Kontan ISAT TLKM EXCL rekom](https://investasi.kontan.co.id/news/intip-rekomendasi-saham-isat-tlkm-dan-excl-ekspansi-bisnis-dan-ai-jadi-penopang)
+- **Coal supply:** [Mysteel ESDM 2026 <700mt](https://www.mysteel.net/news/5151486-esdm-indonesias-2026-coal-output-seen-falling-below-700-mln-t)
+- **Nickel Oct 23:** [Databoks LME nickel $15,900](https://databoks.katadata.co.id/en/market/statistics/fb73cc493c80e11/nickel-commodity-price-for-3month-forward-contract-traded-at-us15900-ton-this-morning-friday-23-october-2026)
+- **Foreign flow:** [Kontan asing Dec 3 Rp 734B](https://investasi.kontan.co.id/news/asing-net-sell-jumbo-rp-734-miliar-cermati-saham-yang-banyak-dilepas-kamis-312) · [Kontan asing Dec 7 top-net-sell](https://investasi.kontan.co.id/news/ihsg-terkoreksi-4-hari-berturut-turut-cek-saham-net-sell-terbesar-asing-senin-712)
+- **BRIDS Dec 2026 picks:** [Bisnis 10 saham pilihan BRIDS AMMN BBCA GOTO](https://market.bisnis.com/read/20261206/7/2027162/10-saham-pilihan-brids-desember-2026-ada-ammn-bbca-hingga-goto)
+
+---

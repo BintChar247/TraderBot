@@ -44023,18 +44023,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-02T08:20:57Z",
-      "routine": "daily-summary",
-      "status": "success",
-      "summary": "EOD Fri Oct 2 Wk 24 Day 5 CLOSE (24th consecutive zero-trade week COMPLETE). Equity IDR 9,716,207,500 (0.00% day). Alpha +0.32pp provisional sesi I vs IHSG -0.32% (zero-exposure immunity). Cum return -2.84%; cum alpha ~+18.70pp. 0 positions / 100% cash. Trades this week 0/3. Weekly Review 16:00 WIB next.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "Day 120 EOD snapshot committed; 24th consecutive zero-trade week COMPLETE"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-05T00:07:22Z",
       "routine": "pre-market",
       "status": "success",
@@ -48291,6 +48279,71 @@
           "detail": "Day 175 EOD snapshot committed; no trades; dashboard+RISK-STATE updated"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-10T00:07:45Z",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "Pre-market Day 176 Wk34 Day4 OPEN (Thu Dec 10): 50 tickers scanned; 2 candidates \u22656 (BBCA 6/10 + BBRI 6/10) both SKIP under crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 (gap 3.25-4.50/5 STILL BINDING). FOMC Dec 9 Warsh HAWKISH HIKE 25bp to 4.00-4.25% CONFIRMED (12-0 unanimous); dot-plot 4.6% end-2027; T+0 adverse-reaction-session base case. IHSG Fri Dec 4 5,410.69 FRESHEST Day-4 carry; Mon-Wed 3-day backlog PENDING. IDR Jisdor Dec 3 record 18,431 Stage 5 Day-41 PIERCED. BI-RDG Dec 15-16 T-5/T-6 follow-on-hike bias. DQG-Day-207 outage persists. Telegram proxy-403 structural; notify fell back to stdout.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned"
+        },
+        {
+          "type": "research",
+          "detail": "2 candidates scored \u22656"
+        },
+        {
+          "type": "research",
+          "ticker": "BBCA",
+          "detail": "score 6/10 \u2014 ex-interim Rp 35 pay Dec 16 + cheap vs 5Y PB + Fri Dec 4 asing-top-buy; SKIP (gate)"
+        },
+        {
+          "type": "research",
+          "ticker": "BBRI",
+          "detail": "score 6/10 \u2014 9M26 NP +17% + PB near 2015-16 lows + Nov CPI 3.01% DOVISH Day T+9 micro-tailwind; SKIP (gate)"
+        },
+        {
+          "type": "macro",
+          "detail": "FOMC Dec 9 Warsh HAWKISH HIKE 25bp to 4.00-4.25% CONFIRMED 12-0 unanimous; dot-plot 4.6% end-2027"
+        },
+        {
+          "type": "macro",
+          "detail": "IHSG Fri Dec 4 5,410.69 FRESHEST Day-4 carry; Mon Dec 7 5,357.99 -0.97%"
+        },
+        {
+          "type": "macro",
+          "detail": "IDR Jisdor Dec 3 record 18,431 Stage 5 Day-41 PIERCED; Destry-HAWKISH-PIVOT Day-22"
+        },
+        {
+          "type": "event",
+          "detail": "FOMC-hike T+0 adverse-reaction-session base case for IHSG Thu Dec 10 open"
+        },
+        {
+          "type": "event",
+          "detail": "BI-RDG Dec 15-16 T-5/T-6 dual-central-bank-binary 2nd-leg; follow-on-hike bias post-Fed-hike"
+        },
+        {
+          "type": "event",
+          "ticker": "ADRO",
+          "detail": "ex-dividen Day T+1 Rp 223.30/share; coal-sector-EXITED mechanical SKIP"
+        },
+        {
+          "type": "macro",
+          "detail": "Foreign net sell Mon Dec 7 Rp 71.24B; 2026 YTD Rp 101.26T net sell; criterion (d) 2+ net-BUY NOT met"
+        },
+        {
+          "type": "process",
+          "detail": "DQG-Day-207 outage; yfinance+GoAPI blocked 207 consecutive sessions since Apr 21"
+        },
+        {
+          "type": "process",
+          "detail": "Notification channel BLOCKED 14+ consecutive week; TELEGRAM-proxy-403 structural constraint; notify fell back to stdout"
+        }
+      ],
+      "commit_hash": "891c031",
+      "commit_message": ""
     }
   ],
   "exposure": {
