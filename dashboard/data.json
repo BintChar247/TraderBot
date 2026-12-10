@@ -44121,54 +44121,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-05T02:17:57Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed Wk 25 Day 1 OPEN (25th consecutive zero-trade week). All 6 top candidates (BBRI 7; BBCA, BMRI, UNVR, ICBP, INDF 6 each) pre-blocked per crisis-track engagement gate ACTIVATED ~0.80-1.10/5 (3.90-4.20/5 gap BINDING WIDER STILL) + DQG-Day-147 structural FAIL + Brent-Hormuz Day-8 Consumer-thesis-partial-fade. 100% cash sustained (IDR 9.716B equity, Day-78 no-position).",
-      "actions": [
-        {
-          "type": "skip",
-          "ticker": "BBRI",
-          "detail": "Score 7/10 pre-blocked crisis-track gate (0.80-1.10 vs 3.90-4.20)"
-        },
-        {
-          "type": "skip",
-          "ticker": "BBCA",
-          "detail": "Score 6/10 pre-blocked crisis-track gate"
-        },
-        {
-          "type": "skip",
-          "ticker": "BMRI",
-          "detail": "Score 6/10 pre-blocked crisis-track gate"
-        },
-        {
-          "type": "skip",
-          "ticker": "UNVR",
-          "detail": "Score 6/10 pre-blocked + Brent-fade"
-        },
-        {
-          "type": "skip",
-          "ticker": "ICBP",
-          "detail": "Score 6/10 pre-blocked + Brent-fade"
-        },
-        {
-          "type": "skip",
-          "ticker": "INDF",
-          "detail": "Score 6/10 pre-blocked + Brent-fade"
-        },
-        {
-          "type": "warning",
-          "ticker": null,
-          "detail": "DQG-Day-147 outage: yfinance+GoAPI blocked 147 consecutive sessions"
-        },
-        {
-          "type": "warning",
-          "ticker": null,
-          "detail": "25th consecutive zero-trade week Day 1 OPEN; ~100+ cumulative unused candidate-day slots trial-to-date"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-05T04:45:07Z",
       "routine": "midday",
       "status": "success",
@@ -48437,6 +48389,12 @@
           "detail": "FOMC Dec 9 Warsh HAWKISH-HIKE 25bp to 4.00-4.25% T+0 immediate-absorption; CENTRAL-BANK-SURPRISE-HAWKISH-HIKE-ADVERSE-REACTION candidate 2nd-cross-cycle-observation watch"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-10T04:34:17Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "No open positions. Nothing to cut or tighten."
     }
   ],
   "exposure": {
