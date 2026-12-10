@@ -43960,6 +43960,104 @@
         null,
         false
       ]
+    },
+    {
+      "ticker": "BBCA",
+      "action": "SKIP",
+      "date": "2026-12-10",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "Market-cap king big-bank; cheapest-PB vs 5Y avg; ex-interim Rp 35 Dec 16; defensive yr-end domestic bid thesis \u2014 crisis-track gate forbids BUY.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Ex-interim Rp 35 pay Dec 16; year-end domestic pension flow; Mirae PT 8,125 BUY; asing-net-BUY Fri Dec 4 Rp 187.68B"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE Day-139; IDR Stage 5 PIERCED Day-41 (18,417-18,431 band); FOMC Dec 9 Warsh HAWKISH HIKE 25bp to 4.00-4.25% T+0 immediate-absorption; BI-RDG Dec 15-16 T-5/T-6 dual-central-bank-binary 2nd leg; Destry-HAWKISH-PIVOT Day-22; MSCI-STANDALONE Day T+56"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5 STILL BINDING; all 5 criteria FAIL/PARTIAL under FOMC-hike-T+0 (a-FAIL IDR / b-FAIL cluster / c-PARTIAL MSCI / d-FAIL foreign-flow Mon Dec 7 net-sell Rp 71B / e-FAIL R:R contingent)"
+        },
+        {
+          "type": "sizing",
+          "label": "Position size 0 / mechanical SKIP (0% of equity; 100% cash carry \u2014 125th consecutive 0.00% daily P&L session target)"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-207 outage (yfinance+GoAPI blocked 207 sessions since Apr 21 2026); multi-source cluster \u22653-source \u22644% relaxed FAIL on price anchor (5,900-7,500 wide band)"
+        }
+      ],
+      "reasoning": "Crisis-track engagement gate FURTHER-ESCALATED binding (CLAUDE.md Hard Rule 2026-07-17) forbids all new BUY entries until all 5 re-entry criteria concurrent. FOMC-Warsh-HAWKISH-HIKE T+0 widens the IDR/foreign-flow adverse gap further. Universal mechanical SKIP applies.",
+      "gate_results": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        null,
+        true,
+        null,
+        true,
+        true,
+        true,
+        true,
+        null,
+        false
+      ]
+    },
+    {
+      "ticker": "BBRI",
+      "action": "SKIP",
+      "date": "2026-12-10",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "9M26 NP absolute leader Rp 47.7T +17%; PB near 2015-2016 lows; CPI 3.01% DOVISH micro-credit tailwind \u2014 crisis-track gate forbids BUY.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "9M26 NP Rp 47.7T +17% absolute leader; PB near 2015-2016 lows; broker PT 3,470-4,560 wide range bullish 2027; Nov CPI 3.01% DOVISH Day T+9"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE Day-139; IDR Stage 5 PIERCED Day-41; FOMC Dec 9 Warsh HAWKISH HIKE 25bp to 4.00-4.25% T+0 \u2192 NIM-compression overlay on big-4; BI-RDG Dec 15-16 T-5/T-6 potential follow-on HIKE; Destry-HAWKISH-PIVOT Day-22"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5 STILL BINDING; FOMC-hike widens Indo-US spread adversely"
+        },
+        {
+          "type": "sizing",
+          "label": "Position size 0 / mechanical SKIP (0% of equity; 100% cash carry)"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-207 outage (yfinance+GoAPI blocked); multi-source cluster relaxed \u22644% FAIL"
+        }
+      ],
+      "reasoning": "Crisis-track engagement gate FURTHER-ESCALATED binding (Hard Rule 2026-07-17) forbids all new BUY entries until all 5 re-entry criteria concurrent. FOMC-Warsh-HAWKISH-HIKE T+0 is a second hawkish-surprise analogue to Wk 31 BI SURPRISE HIKE and advances the CENTRAL-BANK-SURPRISE-HAWKISH-HIKE-ADVERSE-REACTION candidate pattern toward its 2nd cross-cycle observation. Universal mechanical SKIP applies.",
+      "gate_results": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        null,
+        true,
+        null,
+        true,
+        true,
+        true,
+        true,
+        null,
+        false
+      ]
     }
   ],
   "stats": {
@@ -44022,37 +44120,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 34 Day 1 CLOSE continuation \u2014 Nov CPI 3.01% DOVISH does NOT lift IDR-anchored gate; FOMC Dec 9-10 + BI-RDG Dec 15-16 dual-central-bank-binary cluster adds overnight-signal volatility overhang; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-05T00:07:22Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Scanned 50 tickers. 6 candidates scored >=6 (BBRI 7; BBCA/BMRI/UNVR/ICBP/INDF 6). All SKIP per crisis-track engagement gate ACTIVATED 0.80-1.10/5 + DQG Day-147 structural FAIL. 25th consecutive zero-trade week Day-1 OPEN. China Golden Week mainland closed Thu-Wed. Brent 7-02 Hormuz Day-8 Consumer COGS partial fade. 100% cash maintained.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned"
-        },
-        {
-          "type": "research",
-          "detail": "6 candidates scored >=6 (all SKIP)"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 7/10 \u2014 H1 +17.5% YoY + post-buyback Day-21 clean absorption"
-        },
-        {
-          "type": "research",
-          "ticker": "BBCA",
-          "detail": "score 6/10 \u2014 Haji-Isam acquisition rumor + defensive-quality"
-        },
-        {
-          "type": "research",
-          "ticker": "BMRI",
-          "detail": "score 6/10 \u2014 Ex-div absorbed Day-19 + PBV 1.3x"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-05T02:17:57Z",
       "routine": "market-open",
@@ -48344,6 +48411,32 @@
       ],
       "commit_hash": "891c031",
       "commit_message": ""
+    },
+    {
+      "timestamp": "2026-12-10T02:17:14Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed. Crisis-track engagement gate FURTHER-ESCALATED binding under FOMC-Warsh-HAWKISH-HIKE T+0 absorption; IDR Stage 5 Day 41 PIERCED; 0.50-1.75/5 vs 5.00/5 DE-ACTIVATION (gap 3.25-4.50/5); DQG-Day-207 outage; 34th consecutive zero-trade week target Day 4 OPEN.",
+      "actions": [
+        {
+          "type": "skip",
+          "ticker": "BBCA",
+          "detail": "score 6; gate-blocked by crisis-track engagement gate"
+        },
+        {
+          "type": "skip",
+          "ticker": "BBRI",
+          "detail": "score 6; gate-blocked by crisis-track engagement gate"
+        },
+        {
+          "type": "warning",
+          "detail": "DQG-Day-207 outage (yfinance+GoAPI blocked); multi-source cluster relaxed \u22644% FAIL"
+        },
+        {
+          "type": "warning",
+          "detail": "FOMC Dec 9 Warsh HAWKISH-HIKE 25bp to 4.00-4.25% T+0 immediate-absorption; CENTRAL-BANK-SURPRISE-HAWKISH-HIKE-ADVERSE-REACTION candidate 2nd-cross-cycle-observation watch"
+        }
+      ]
     }
   ],
   "exposure": {
