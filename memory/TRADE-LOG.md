@@ -18278,3 +18278,21 @@ _(none — book fully de-risked Day 120 since Mon Jul 6 KLBF hard-cut; 100% cash
 - Broker reconcile: equity 9,716,207,500 / cash 9,716,207,500 / positions=[] / realised_pnl -294,172,500 / unrealised 0. No discrepancy vs Thu Dec 10 EOD.
 - dashboard/data.json decisions[] appended BBCA SKIP + BBRI SKIP entries (gate_results[0:6]=true portfolio-level pass; checks 7-15 N/A under crisis-track pre-block).
 - Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID MISSING in process env but paper mode self-contained per PAPER-STATE.json; routine proceeded in paper mode per scheduler override.
+
+### 2026-12-11 11:30 WIB — MIDDAY SCAN (Wk 34 Day 5 MIDDAY — LAST DAY OF WEEK — 34TH CONSECUTIVE ZERO-TRADE WEEK target Day 5 MIDDAY — Day 140 since KLBF hard-cut Jul 6 — DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY-140 — IDR-STAGE-5-PIERCED-Day-42 — FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-Day-T+2 — BI-RDG-Dec-15-16-T-4/T-5 — DQG-Day-208-outage-persists)
+
+- Side: NO ACTION (n=0 positions; mechanically vacuous)
+- Positions pre/post fire: 0 / 0 (unchanged; 100% cash carry)
+- Cash: IDR 9,716,207,500 (100.0% of equity)
+- Equity: IDR 9,716,207,500
+- Realised P&L trial-to-date: IDR -294,172,500
+- Unrealised P&L: 0 (no open positions)
+- Hard-cut scans (-7%): N/A — no positions to evaluate
+- Trailing-stop tightenings (+15% → 7%, +20% → 5%): N/A — no positions to evaluate
+- Thesis-break reviews: N/A — no positions to evaluate
+- Intraday research addenda: none required (no held names moving >3%)
+- Broker reconcile: `broker.sh positions` → count=0 / `broker.sh portfolio` → mode=paper equity 9,716,207,500 cash 9,716,207,500 positions=[] realised -294,172,500 unrealised 0. Matches Fri Dec 11 09:15 WIB market-open snapshot — no discrepancy.
+- 121st consecutive session with 0.00% daily P&L.
+- Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING in process env — paper mode self-contained per PAPER-STATE.json; routine proceeded in paper mode per scheduler override.
+- Notification: scheduler-mandated "all positions healthy, no action taken" dispatch via scripts/notify.sh.
+- Next scheduled touchpoint: Fri Dec 11 15:15 WIB EOD daily summary → 16:00 WIB weekly-review (Wk 34 letter grade; 34th consecutive zero-trade week formalization).
