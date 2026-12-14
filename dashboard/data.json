@@ -44186,6 +44186,34 @@
         null,
         null
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "routine": "pre-market",
+      "action": "SKIP",
+      "gate_results": {
+        "portfolio_level_1_6": true,
+        "crisis_track_engagement_gate_pre_block": true,
+        "checks_7_15": "N/A (universal SKIP under crisis-track pre-filter)"
+      },
+      "crisis_track_criteria_5": "a-FAIL / b-FAIL / c-PARTIAL / d-FAIL (Fri Dec 11 jumbo Rp 2.85T net-sell structural RESET) / e-FAIL (DQG contingent)",
+      "ticker": "BBCA",
+      "score": 6,
+      "reason": "Lone big-4 foreign net-buy Fri; LQ45 defensive safe-haven; BRIDS PT 8,600; universal SKIP crisis-track gate FURTHER-ESCALATED binding"
+    },
+    {
+      "date": "2026-12-14",
+      "routine": "pre-market",
+      "action": "SKIP",
+      "gate_results": {
+        "portfolio_level_1_6": true,
+        "crisis_track_engagement_gate_pre_block": true,
+        "checks_7_15": "N/A (universal SKIP under crisis-track pre-filter)"
+      },
+      "crisis_track_criteria_5": "a-FAIL / b-FAIL / c-PARTIAL / d-FAIL (Fri Dec 11 jumbo Rp 2.85T net-sell structural RESET) / e-FAIL (DQG contingent)",
+      "ticker": "BBRI",
+      "score": 6,
+      "reason": "9M26 NP absolute leader +17% YoY; PB 2015-16 lows; Fri top foreign net-sell Rp 276B; broker PT 3,470-4,560 BUY; universal SKIP crisis-track gate"
     }
   ],
   "stats": {
@@ -44248,26 +44276,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 34 Day 1 CLOSE continuation \u2014 Nov CPI 3.01% DOVISH does NOT lift IDR-anchored gate; FOMC Dec 9-10 + BI-RDG Dec 15-16 dual-central-bank-binary cluster adds overnight-signal volatility overhang; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-06T08:20:47Z",
-      "routine": "daily-summary",
-      "status": "success",
-      "summary": "EOD Day 124 Wk 25 Day 2 CLOSE: IDR 9.72B (0.00%); Alpha -1.26pp sesi I provisional (compression Day-2); Cum alpha +16.00pp reconciled; 0 positions; 25th consec zero-trade week Day-2. MATERIAL Mon Oct 5 reconciliation 6,038.989\u21926,118.86 (+79.87pt / +1.32%).",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "Day 124 EOD snapshot committed; Mon secondary reconciliation applied"
-        },
-        {
-          "type": "warning",
-          "detail": "ALPHA COMPRESSION EPISODE DAY-2 continuation ~-2.62pp 2-day cumulative"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG Day-148 outage persists \u2014 WebSearch-only indices basis"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-07T00:07:31Z",
       "routine": "pre-market",
@@ -48532,6 +48540,32 @@
           "detail": "Telegram-proxy-403 structural notification channel block persists (Wk 23-34 13+ consecutive week)"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-14T00:07:52Z",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "Scanned 50 tickers Wk 35 Day 1 OPEN. Fri Dec 11 IHSG reconciled adverse -2.22% to 5,194.49 + foreign jumbo net-sell Rp 2.85T. 2 candidates scored \u22656 (BBCA 6/10 lone-defensive-buy, BBRI 6/10 NP-leader); both SKIP under crisis-track engagement gate FURTHER-ESCALATED binding. BI-RDG Dec 15-16 T-1/T-2 IMMEDIATE this week.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned"
+        },
+        {
+          "type": "research",
+          "detail": "2 candidates scored \u22656 (BBCA, BBRI)"
+        },
+        {
+          "type": "research",
+          "ticker": "BBCA",
+          "detail": "score 6/10 \u2014 lone big-4 foreign net-buy +Rp 53.5B Fri; LQ45 defensive; SKIP(gate)"
+        },
+        {
+          "type": "research",
+          "ticker": "BBRI",
+          "detail": "score 6/10 \u2014 9M26 NP leader PB 2015-16 lows; SKIP(gate)"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -48544,56 +48578,54 @@
     "equity_pct": 0.0
   },
   "macro": {
-    "ihsg_level": 5410.69,
-    "ihsg_change_pct": -0.05,
-    "ihsg_date": "2026-12-04",
-    "ihsg_source": "7-source multi-cluster (Databoks + Bisnis + Katadata + Kontan + Pasardana + KabarBursa + Bloomberg Technoz) RECONCILED FRESHEST Day-1 carry Tue Dec 8 pre-market (Mon Dec 7 close + Tue Dec 8 open PENDING)",
-    "idr_usd_jisdor": 18417,
-    "idr_usd_date": "2026-12-04",
-    "idr_usd_source": "Kontan Fri Dec 4 (+Rp 14 vs Dec 3 Jisdor RECORD LOW 18,431); Databoks spot 18,420.6; Mon Dec 7 + Tue Dec 8 pub 10:00 WIB window",
-    "idr_stage": "STAGE 5 PIERCED Day-39 \u2014 band 18,244-18,431 \u2014 sub-17,750 criterion (a) 3-of-3 reversal structurally impossible under Destry-HAWKISH-PIVOT Day-20 + Nov 17-18 BI HIKE Day T+20",
-    "us_10y_yield_pct": 5.05,
-    "us_10y_note": "Dec 1 Treasuries fell >5%; Dec 2 >5%; Dec 3 5.08 table; breakout-persistence Day-56+; FOMC Dec 9-10 T-1/T-2 pivot",
+    "ihsg_level": 5194.49,
+    "ihsg_change_pct": -2.22,
+    "ihsg_date": "2026-12-11",
+    "ihsg_source": "6-source multi-cluster (Kontan + Investortrust + Bisnis + Pasardana + BCA Sekuritas + Metrotvnews) RECONCILED FRESHEST Day-0 Mon Dec 14 pre-market; Fri Dec 11 sesi II close (-2.22% / -117.86 pts; intraday 5,189-5,312 range)",
+    "idr_usd_jisdor": 18387.6,
+    "idr_usd_date": "2026-12-11",
+    "idr_usd_source": "Databoks Fri Dec 11 17:28 WIB spot (Jisdor official pending multi-source); Thu Dec 10 Jisdor 18,377.6; Wed Dec 9 18,378.7; Tue Dec 8 18,405.9",
+    "idr_stage": "STAGE 5 PIERCED Day-45 \u2014 band 18,377-18,431 persistent \u2014 sub-17,750 criterion (a) 3-of-3 reversal STRUCTURALLY IMPOSSIBLE under FOMC-Warsh-HAWKISH-HIKE Day T+5 + Destry-HAWKISH-PIVOT Day-26 + Nov 17-18 BI HIKE Day T+26 + Prabowo-70%-mining-profit countersignal",
+    "us_10y_yield_pct": 4.88,
+    "us_10y_note": "Dec 11 Advisor Perspectives single-source; Treasury rally paradox vs FOMC-hike reflects risk-off bid; Nov peak 5.05% faded post-hike",
     "indo_10y_yield_pct": 7.832,
-    "indo_10y_note": "Wed Dec 2 (ADB Asian Bonds Online); +3.5bp Dec 2 / +163.7bp YTD; 4-year-high trajectory under BI HIKE Day T+20; Indo-US spread ~278bp",
-    "brent_usd_bbl": null,
-    "brent_note": "Crash Day-30 carry ~$91-93 band narrative (Dec 2026 fresh print not surfaced); COGS-RELIEF UNVR/ICBP/INDF/MYOR Nataru window",
-    "coal_newcastle_usd_t": null,
-    "coal_newcastle_note": "No fresh Dec 2026 Newcastle print; IEA Aug $136; TE Nov 12 ~$145; Treasury Dec $140 target (date-ambiguous)",
+    "indo_10y_note": "Dec 2 ADB ABO carry; +163.7bp YTD; 4-year-high trajectory under BI HIKE Day T+26; Indo-US spread ~295bp wider",
+    "brent_usd_bbl": 83.8,
+    "brent_note": "Kalshi Dec 11 $83.80 (-5.7% in 24h single-source volatility); Dec 10 OilMonster $90.18; Dec 9 close $89.70; Day-33 crash band $83-92; COGS-RELIEF partial-lift candidate but macro-stability HIKE+MPR-political countersignal keeps net-criterion-b at worst bucket",
+    "coal_newcastle_usd_t": 108,
+    "coal_newcastle_note": "Carry; IEA mid-year Aug $136; late-2025 ~$108; Mysteel ESDM 2026 production <700mt supply-cut candidate; sector-EXITED mechanical SKIP",
     "cpo_myr_t_ref_dec": 4206.38,
-    "cpo_note": "Malaysia Dec 2026 ref price MYR 4,206.38 (\u2193 from Nov 4,262.23); MPOC floor RM4,100 forecast; 10% max export duty retained; Feb-contract MYR 4,372 Dec 2",
-    "nickel_lme_usd_t": null,
-    "nickel_note": "Mid-Oct carry ~$15,300-$15,400; -20% YTD; S&P-CERA 2026 avg $17,311 forecast; range $15,000-$17,000 Jakarta-dependent",
-    "vix_level": 18.46,
-    "vix_note": "Thu Dec 3 close (below 50-day avg 19.79); Dec 2 18.36; pre-FOMC cooling; Dec 9-10 T-1/T-2"
+    "cpo_note": "Dec reference RM4,206.38 (-1.3% vs Nov RM4,262.23); physical Dec 10 South RM4,020; stocks 3.7mt Nov; range RM4,000-4,260",
+    "nickel_lme_usd_t": 15460,
+    "nickel_note": "Dec 10 Kalkine; YTD -7.66%; Dec 1 $16,030 \u2192 Dec 9 $15,160 cascade; Dec-27 forward $15,885 contango; MDKA/ANTM/INCO/NCKL headwind sustained + Prabowo-70% overhang"
   },
   "research": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "holiday": false,
-    "as_of_date": "2026-12-11",
+    "as_of_date": "2026-12-14",
     "as_of_time": "07:00",
-    "as_of_label": "Fri Dec 11 pre-market fire 07:00 WIB",
-    "ihsg_last": 5262.6,
-    "ihsg_last_label": "Wed Dec 9 RECONCILED 4-source FRESHEST Day-2 carry (Thu Dec 10 sesi II PENDING; sesi I +0.48% to 5,287.65 intraday peak +1.03% to 5,317.03)",
+    "as_of_label": "Mon Dec 14 pre-market fire 07:00 WIB",
+    "ihsg_last": 5194.49,
+    "ihsg_last_label": "Fri Dec 11 sesi II RECONCILED 6-source FRESHEST Day-0 anchor (-2.22% / -117.86 pts from Thu Dec 10 5,312.35; Wall St-transmission + MPR-vote absorption)",
     "candidates_scored_ge_6": 2,
     "top_candidates": [
       {
         "ticker": "BBCA",
         "score": 6,
         "status": "SKIP(gate)",
-        "catalyst": "LQ45 top-weight; BRIDS Dec-2026 top pick PT 8,600 vs Dec-3 <6,000 mark; cheapest-vs-5Y-PB-avg; FOMC-hike-T+2 NIM-compression risk; universal SKIP crisis-track gate",
-        "url": "https://market.bisnis.com/read/20261206/7/2027162/10-saham-pilihan-brids-desember-2026-ada-ammn-bbca-hingga-goto"
+        "catalyst": "Lone big-4 foreign net-buy +Rp 53.5B Fri Dec 11 on jumbo-net-sell day; LQ45 top-weight defensive safe-haven; BRIDS Dec-2026 top-pick PT 8,600; cheapest-vs-5Y-PB-avg; FOMC-hike-T+5 NIM-compression risk; universal SKIP crisis-track gate",
+        "url": "https://investasi.kontan.co.id/news/asing-ramai-jual-saham-bmri-bbri-dan-bbni-bbca-justru-diborong"
       },
       {
         "ticker": "BBRI",
         "score": 6,
         "status": "SKIP(gate)",
-        "catalyst": "9M26 NP Rp 47.7T +17% YoY absolute-NP leader; PB near 2015-2016 lows; Dec-1 Rp 3,120 mark; Dec-8 asing top-net-sell Rp 163B; Nov CPI DOVISH offsets FOMC-hike-NIM-compression; broker PT 3,470-4,560 BUY consensus; universal SKIP crisis-track gate",
-        "url": "https://keuangan.kontan.co.id/news/asing-borong-bbca-rp-182-miliar-hari-ini-812-bbri-dan-bmri-kompak-dilego"
+        "catalyst": "9M26 NP Rp 47.7T +17% YoY absolute-NP leader; PB near 2015-16 lows; Fri Dec 11 top foreign net-sell Rp 276B; Nov CPI DOVISH partially offsets FOMC-hike-NIM-compression; broker PT 3,470-4,560 BUY consensus; universal SKIP crisis-track gate",
+        "url": "https://investasi.kontan.co.id/news/asing-net-sell-rp-285-triliun-saat-ihsg-turun-ke-5194-cek-saham-banyak-yang-dijual"
       }
     ]
   },
-  "last_updated": "2026-12-11T08:15:00Z",
+  "last_updated": "2026-12-14T00:05:00Z",
   "market": {
     "ihsg_close": 5394.3,
     "ihsg_close_basis": "Mon Nov 30 2026 CLOSE quintuple-source reconciled FRESHEST ANCHOR supersedes Wed Nov 18 5,247.88 Day-13 carry",
@@ -48603,15 +48635,15 @@
     "ihsg_source": "CNBC Indonesia + Sindonews + Infobanknews + ANTARA + Mediakompeten"
   },
   "pre_market": {
-    "date": "2026-12-11",
-    "day_label": "Day 177 \u2014 Wk 34 Day 5 OPEN \u2014 LAST DAY OF WEEK \u2014 Weekly-Review-Day \u2014 Q4-2026-Week-11-Day-5 \u2014 34TH CONSECUTIVE ZERO-TRADE WEEK target Day 5 OPEN \u2014 Day 140 since KLBF hard-cut Jul 6 \u2014 126 consecutive sessions 0.00% daily P&L target \u2014 Destry-HAWKISH-PIVOT-Day-23 \u2014 IDR-Stage-5-pierced-Day-42-band-18,377-18,431 \u2014 MSCI-STANDALONE-Day-T+57 \u2014 DQG-Day-208 \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-TO-4.00-4.25%-Day-T+2-ABSORPTION \u2014 BI-RDG-DEC-15-16-T-4/T-5-DUAL-CENTRAL-BANK-BINARY-CLUSTER-LEG-2 \u2014 NOV-CPI-3.01%-DOVISH-Day-T+10 \u2014 ADRO-EX-DIVIDEN-Day-T+2 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+7",
-    "regime_label": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day140 \u2014 crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 34 Day 5 OPEN continuation \u2014 gap 3.25-4.50/5 STILL BINDING vs 5.00/5 required DE-ACTIVATION \u2014 FOMC Dec 9 Warsh HAWKISH HIKE 25bp T+2 absorption + BI-RDG Dec 15-16 T-4/T-5 dual-central-bank-binary cluster leg-2 tightening window",
+    "date": "2026-12-14",
+    "day_label": "Day 178 \u2014 Wk 35 Day 1 OPEN \u2014 Q4-2026-Week-12-Day-1 \u2014 35TH CONSECUTIVE ZERO-TRADE WEEK target Day 1 OPEN \u2014 Day 143 since KLBF hard-cut Jul 6 \u2014 127 consecutive sessions 0.00% daily P&L target \u2014 Destry-HAWKISH-PIVOT-Day-26 \u2014 IDR-Stage-5-pierced-Day-45-band-18,387.6-Fri-spot \u2014 MSCI-STANDALONE-Day-T+60 \u2014 DQG-Day-211 \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-TO-4.00-4.25%-Day-T+5-ABSORPTION \u2014 BI-RDG-DEC-15-16-T-1/T-2-IMMEDIATE-DUAL-CENTRAL-BANK-BINARY-CLUSTER-LEG-2 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+3 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+10 \u2014 FRI-DEC-11-IHSG-SESI-II-RECONCILED-ADVERSE-5194.49--2.22%-117.86pts \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T",
+    "regime_label": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day143 \u2014 crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 35 Day 1 OPEN continuation \u2014 gap 3.25-4.50/5 STILL BINDING vs 5.00/5 required DE-ACTIVATION \u2014 FOMC Dec 9 Warsh HAWKISH HIKE 25bp T+5 absorption + BI-RDG Dec 15-16 T-1/T-2 IMMEDIATE dual-central-bank-binary cluster leg-2 arriving Tue-Wed this week",
     "universal_skip": true,
-    "universal_skip_reason": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 34 Day 5 OPEN continuation \u2014 Hard Rule 2026-07-17 forbids all new BUY entries; FOMC-hike-T+2 USD-strength overlay reinforces IDR Stage 5 Day 42 PIERCED; sub-17,750 criterion-a 3-of-3 reversal STRUCTURALLY IMPOSSIBLE; BI-RDG T-4/T-5 dual-binary cluster does not override",
+    "universal_skip_reason": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 35 Day 1 OPEN continuation \u2014 Hard Rule 2026-07-17 forbids all new BUY entries; FOMC-hike-T+5 USD-strength overlay reinforces IDR Stage 5 Day 45 PIERCED; Fri Dec 11 jumbo net-sell Rp 2.85T resets criterion (d) to 0.50-0.75/5; sub-17,750 criterion-a 3-of-3 reversal STRUCTURALLY IMPOSSIBLE; BI-RDG Dec 15-16 T-1/T-2 IMMEDIATE dual-binary cluster leg-2 bars any pre-positioning",
     "tickers_scanned": 50,
     "candidates_ge_6": 2,
-    "top_candidates_snippet": "BBCA 6/10 SKIP(gate) BRIDS PT 8,600; BBRI 6/10 SKIP(gate) 9M26 NP leader PB 2015-16 lows",
-    "notes": "FOMC Dec 9 Warsh HAWKISH HIKE 25bp to 4.00-4.25% Day T+2 absorption (confirmed prior entries; fresh web verification date-contamination dominant); Thu Dec 10 sesi I +0.48% dovish-over-hike initial read, sesi II PENDING at 07:00 WIB fire; IDR Jisdor Dec 7 18,377.2 / Dec 8 18,405.9 (reconciled) / Dec 9-10 PENDING; Brent Dec 7 $89.89 / Dec 8 ~$90 Day-33 COGS relief; foreign flow Mon Dec 7 -Rp 71B + Wed Dec 9 -Rp 200B convergence net-sell (criterion-d FAIL); zero-trade continuation confirmed Wk 34 Day 5; weekly-review-day letter-grade pending at 16:00 WIB fire"
+    "top_candidates_snippet": "BBCA 6/10 SKIP(gate) lone Fri foreign net-buy +Rp 53.5B BRIDS PT 8,600; BBRI 6/10 SKIP(gate) 9M26 NP leader PB 2015-16 lows",
+    "notes": "Fri Dec 11 IHSG sesi II RECONCILED 6-source 5,194.49 (-2.22%, -117.86 pts); S&P 7,066 +0.28% / Nasdaq 23,588 +1.09% / Dow 48,994 -0.31% / Nikkei 57,565 -3.76% (single-source Armenpress \u2014 reconcile open) / Shanghai 3,629 -0.65% / HangSeng 22,227 -0.88%; US 10Y 4.88% (Dec 11); Brent $83-90 band (Kalshi $83.80 single-source volatility); LME nickel ~$15,460 YTD -7.66%; Amran Sulaiman inaugurated 15th VP by consensus Dec 11; foreign net-sell Fri Dec 11 jumbo Rp 2.85T (SOHO Rp 1.8T / BMRI Rp 302B / BBRI Rp 276B / BBCA +Rp 53.5B lone net-buy); BI-RDG Dec 15-16 T-1/T-2 IMMEDIATE dual-central-bank-binary cluster leg-2; universal SKIP continuation under crisis-track gate FURTHER-ESCALATED binding"
   },
   "activity": [
     {
