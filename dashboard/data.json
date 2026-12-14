@@ -44214,6 +44214,104 @@
       "ticker": "BBRI",
       "score": 6,
       "reason": "9M26 NP absolute leader +17% YoY; PB 2015-16 lows; Fri top foreign net-sell Rp 276B; broker PT 3,470-4,560 BUY; universal SKIP crisis-track gate"
+    },
+    {
+      "ticker": "BBCA",
+      "action": "SKIP",
+      "date": "2026-12-14",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "Lone defensive safe-haven in big-4 banking; Fri Dec 11 lone foreign net-buy +Rp 53.5B on jumbo ASING-KABUR day; BRIDS PT 8,600 \u2014 mechanical SKIP under crisis-track engagement gate.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Fri Dec 11 lone foreign net-buy +Rp 53.5B among big-4; BI-RDG Dec 15-16 T-1/T-2 IMMEDIATE this week; Amran-VP-inauguration Day T+3 cabinet-absorption"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-Day-143; IDR Stage-5 Day-45 band 18,387.6; FOMC-HAWKISH-HIKE Day T+5 USD-strength; BI-RDG leg-2 dual-binary cluster Tue-Wed"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track engagement gate FURTHER-ESCALATED binding; 5 re-entry criteria 0.50-1.75/5 (gap 3.25-4.50/5); Hard Rule 2026-07-17 forbids BUY"
+        },
+        {
+          "type": "sizing",
+          "label": "Position size 0 / mechanical SKIP (0% of equity; regime-adaptive max 5% not utilized)"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-211 outage persists; WebSearch cluster carry Fri Dec 11 close basis Rp 5,700-5,950 band only indicative"
+        }
+      ],
+      "reasoning": "Thesis-attractive candidate (lone net-buy signal + BRIDS top-pick + PB-near-5Y-low) mechanically pre-blocked by crisis-track gate under Fri Dec 11 jumbo Rp 2.85T net-sell structural RESET + BI-RDG Dec 15-16 T-1/T-2 immediate pre-positioning window. No speculative pre-positioning through Wed Dec 16 decision.",
+      "gate_results": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "ticker": "BBRI",
+      "action": "SKIP",
+      "date": "2026-12-14",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "9M26 NP absolute leader Rp 47.7T +17% YoY; PB near 2015-16 cycle lows; broker PT 3,470-4,560 BUY consensus \u2014 mechanical SKIP under crisis-track engagement gate.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "9M26 NP Rp 47.7T +17% YoY; PB 2015-16 cycle-lows; broker PT 3,470-4,560 BUY; Nov CPI 3.01% DOVISH partial-offset vs FOMC-HIKE-NIM-compression"
+        },
+        {
+          "type": "macro",
+          "label": "Same DEFENSIVE-INTENSIFIED-Day-143 stack as BBCA; IDR Stage-5 Day-45 band 18,387.6; BI-RDG Dec 15-16 potential follow-on HIKE to 6.25%; Prabowo-70%-mining Day-26"
+        },
+        {
+          "type": "risk",
+          "label": "Fri Dec 11 top-3 foreign net-sell Rp 276B piled on multi-week ASING-KABUR; all 5 criteria FAIL/PARTIAL per BBCA; crisis-track gate binding"
+        },
+        {
+          "type": "sizing",
+          "label": "Position size 0 / mechanical SKIP (0% of equity)"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-211 outage; Fri Dec 11 carry Rp 3,000-3,120 band only indicative"
+        }
+      ],
+      "reasoning": "9M26 NP leadership + PB-cycle-lows thesis structurally intact but mechanically vacuous under universal SKIP rule. Fri Dec 11 top-3 foreign net-sell Rp 276B signals active distribution not accumulation; BI-RDG Dec 15-16 T-1/T-2 dual-binary cluster bars pre-positioning.",
+      "gate_results": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
     }
   ],
   "stats": {
@@ -44276,41 +44374,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 34 Day 1 CLOSE continuation \u2014 Nov CPI 3.01% DOVISH does NOT lift IDR-anchored gate; FOMC Dec 9-10 + BI-RDG Dec 15-16 dual-central-bank-binary cluster adds overnight-signal volatility overhang; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-07T00:07:31Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Pre-market Wed Oct 7 (Day 125, Wk 25 Day 3 OPEN, 25th consecutive zero-trade week Day-3). Scanned 50 tickers. 7 candidates scored \u22656: BBRI 7, UNVR/ICBP/INDF 7\u2191 (Brent 1.93 partial-fade from Hormuz band RE-ARMS COGS-relief Consumer thesis), BBCA/BMRI/MYOR 6. ALL pre-blocked per crisis-track engagement gate ACTIVATED ~0.85-1.20/5 + DQG Day-149 structural FAIL. 0 trades planned.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned"
-        },
-        {
-          "type": "research",
-          "detail": "7 candidates scored >=6 (up from 6 via Brent-fade Consumer upgrades)"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 7/10 \u2014 H1 +17.5% YoY + post-buyback Day-23 CLEAN absorption"
-        },
-        {
-          "type": "research",
-          "ticker": "UNVR",
-          "detail": "score 7/10 UPGRADE 6->7 \u2014 Brent $91.93 partial-fade RE-ARMS COGS-relief"
-        },
-        {
-          "type": "research",
-          "ticker": "ICBP",
-          "detail": "score 7/10 UPGRADE 6->7 \u2014 Brent partial-fade + Q2 core +50.6% YoY"
-        },
-        {
-          "type": "gate_check",
-          "detail": "crisis-track ACTIVATED 0.85-1.20/5 + DQG Day-149 FAIL = 0% new entries"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-07T02:17:53Z",
       "routine": "market-open",
@@ -48564,6 +48627,28 @@
           "type": "research",
           "ticker": "BBRI",
           "detail": "score 6/10 \u2014 9M26 NP leader PB 2015-16 lows; SKIP(gate)"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-14T02:18:01Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed. Wk 35 Day 1 OPEN; 35th consecutive zero-trade week target Day 1. Crisis-track engagement gate FURTHER-ESCALATED binding (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION); BI-RDG Dec 15-16 T-1/T-2 IMMEDIATE dual-binary cluster leg-2 bars pre-positioning. BBCA + BBRI scored 6/10 both SKIP(gate).",
+      "actions": [
+        {
+          "type": "skip",
+          "ticker": "BBCA",
+          "detail": "score 6/10; SKIP(gate) - crisis-track gate binding; Fri Dec 11 lone foreign net-buy +Rp 53.5B"
+        },
+        {
+          "type": "skip",
+          "ticker": "BBRI",
+          "detail": "score 6/10; SKIP(gate) - crisis-track gate binding; Fri Dec 11 top-3 foreign net-sell Rp 276B"
+        },
+        {
+          "type": "warning",
+          "detail": "Notification channel BLOCKED 12th consecutive week - Telegram HTTP 403 proxy-denied; message printed to stdout"
         }
       ]
     }
