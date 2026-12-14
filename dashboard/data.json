@@ -44375,57 +44375,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-07T02:17:53Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed; 7 candidates \u22656/10 (BBRI/UNVR/ICBP/INDF 7; BBCA/BMRI/MYOR 6) pre-blocked per crisis-track engagement gate ACTIVATED 0.85-1.20/5 + DQG Day-149 structural FAIL. 25th consecutive zero-trade week Day-3 OPEN.",
-      "actions": [
-        {
-          "type": "warning",
-          "detail": "crisis-track gate ACTIVATED 0.85-1.20/5 \u2014 0% new-entry permission"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG Day-149 outage persists \u2014 WebSearch-only basis"
-        },
-        {
-          "type": "skip",
-          "ticker": "BBRI",
-          "detail": "score 7; pre-block crisis-track + DQG"
-        },
-        {
-          "type": "skip",
-          "ticker": "UNVR",
-          "detail": "score 7; pre-block crisis-track + DQG"
-        },
-        {
-          "type": "skip",
-          "ticker": "ICBP",
-          "detail": "score 7; pre-block crisis-track + DQG"
-        },
-        {
-          "type": "skip",
-          "ticker": "INDF",
-          "detail": "score 7; pre-block crisis-track + DQG"
-        },
-        {
-          "type": "skip",
-          "ticker": "BBCA",
-          "detail": "score 6; pre-block crisis-track + DQG"
-        },
-        {
-          "type": "skip",
-          "ticker": "BMRI",
-          "detail": "score 6; pre-block crisis-track + DQG"
-        },
-        {
-          "type": "skip",
-          "ticker": "MYOR",
-          "detail": "score 6; pre-block crisis-track + DQG"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-07T04:42:59Z",
       "routine": "midday",
       "status": "success",
@@ -48651,6 +48600,12 @@
           "detail": "Notification channel BLOCKED 12th consecutive week - Telegram HTTP 403 proxy-denied; message printed to stdout"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-14T04:35:03Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "Midday scan vacuous: 0 positions. No hard cuts, no stop tightens, no thesis exits. 35th-zero-trade-week Day 1 midday; BI-RDG-Dec-15-16 T-1/T-2 arriving."
     }
   ],
   "exposure": {
