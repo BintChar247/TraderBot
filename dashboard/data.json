@@ -44327,6 +44327,36 @@
         null,
         null
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "routine": "pre-market",
+      "action": "SKIP",
+      "gate_results": {
+        "portfolio_level_1_6": true,
+        "crisis_track_engagement_gate_pre_block": true,
+        "checks_7_15": "N/A (universal SKIP under crisis-track pre-filter)"
+      },
+      "crisis_track_criteria_5": "a-FAIL (IDR 18,387.6 Stage-5 Day-46) / b-FAIL (DQG-212 outage + US 10Y 4.88%) / c-PARTIAL (MSCI resolved status-quo Day T+34) / d-FAIL (Fri Dec 11 jumbo Rp 2.85T net-sell structural RESET Day T+4) / e-FAIL (DQG contingent)",
+      "ticker": "BBCA",
+      "score": 6,
+      "reason": "Lone defensive big-4 foreign net-buy Fri +Rp 53.5B; BRIDS PT 8,600 top-pick; Mandiri Dec buy-zone 4,800-5,400; universal SKIP under crisis-track gate FURTHER-ESCALATED BINDING + BI-RDG T-0 Day 1 IMMEDIATE binary cluster leg-2 ACTIVE today",
+      "time": "07:00 WIB"
+    },
+    {
+      "date": "2026-12-15",
+      "routine": "pre-market",
+      "action": "SKIP",
+      "gate_results": {
+        "portfolio_level_1_6": true,
+        "crisis_track_engagement_gate_pre_block": true,
+        "checks_7_15": "N/A (universal SKIP under crisis-track pre-filter)"
+      },
+      "crisis_track_criteria_5": "a-FAIL / b-FAIL / c-PARTIAL / d-FAIL / e-FAIL",
+      "ticker": "BBRI",
+      "score": 6,
+      "reason": "9M26 NP leader Rp 47.7T +17% YoY; PB 2015-16 cycle-lows; broker PT 3,470-4,560 BUY; Fri top-3 foreign net-sell Rp 276B; universal SKIP under crisis-track gate + BI-RDG T-0 Day 1 IMMEDIATE binary cluster leg-2 ACTIVE today",
+      "time": "07:00 WIB"
     }
   ],
   "stats": {
@@ -44389,30 +44419,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 34 Day 1 CLOSE continuation \u2014 Nov CPI 3.01% DOVISH does NOT lift IDR-anchored gate; FOMC Dec 9-10 + BI-RDG Dec 15-16 dual-central-bank-binary cluster adds overnight-signal volatility overhang; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-07T08:20:04Z",
-      "routine": "daily-summary",
-      "status": "warning",
-      "summary": "EOD Day 125 Wk 25 Day 3 CLOSE: equity IDR 9,716,207,500 unchanged; day P&L 0.00% (78 consecutive zero-P&L sessions); 0 positions 100% cash; IHSG Wed Oct 7 close PENDING multi-source cluster not surfaced at 15:15 WIB fire; alpha carry +16.00pp Tue sesi I provisional pending Wed reconciliation; 25TH CONSECUTIVE ZERO-TRADE WEEK Day 3 IN PROGRESS; crisis-track engagement gate ACTIVATED persists 0.85-1.20/5; DQG Day-149 outage persists; no risk alerts",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "Day 125 snapshot committed"
-        },
-        {
-          "type": "warning",
-          "detail": "IHSG Wed Oct 7 close PENDING \u2014 multi-source cluster not surfaced at 15:15 WIB fire; reconciliation deferred to Thu Oct 8"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG Day-149 outage persists \u2014 WebSearch-only basis"
-        },
-        {
-          "type": "warning",
-          "detail": "crisis-track gate ACTIVATED persists 0.85-1.20/5"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-08T00:09:56Z",
       "routine": "pre-market",
@@ -48627,6 +48633,36 @@
           "detail": "Day 178 EOD snapshot committed; 35th-consecutive-zero-trade-week Day 1 CLOSE codified"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-15T00:07:03Z",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "Wk 35 Day 2 pre-market. Scanned 50 tickers. Top: BBCA (6/10, defensive lone-foreign-buy), BBRI (6/10, 9M26 NP +17% YoY PB cycle-lows). Both SKIP(gate). Crisis-track engagement gate FURTHER-ESCALATED BINDING (0.50-1.75/5 vs 5.00/5). BI-RDG Dec 15-16 T-0 Day 1 IMMEDIATE binary cluster leg-2 ACTIVE today.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned"
+        },
+        {
+          "type": "research",
+          "detail": "2 candidates scored \u22656"
+        },
+        {
+          "type": "research",
+          "ticker": "BBCA",
+          "detail": "score 6/10 \u2014 lone defensive big-4 foreign net-buy Fri; BRIDS PT 8,600"
+        },
+        {
+          "type": "research",
+          "ticker": "BBRI",
+          "detail": "score 6/10 \u2014 9M26 NP leader +17% YoY at PB cycle-lows"
+        },
+        {
+          "type": "gate-skip",
+          "detail": "both candidates SKIP under crisis-track engagement gate + BI-RDG T-0 Day 1 IMMEDIATE binary cluster leg-2 ACTIVE"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -48684,9 +48720,13 @@
         "catalyst": "9M26 NP Rp 47.7T +17% YoY absolute-NP leader; PB near 2015-16 lows; Fri Dec 11 top foreign net-sell Rp 276B; Nov CPI DOVISH partially offsets FOMC-hike-NIM-compression; broker PT 3,470-4,560 BUY consensus; universal SKIP crisis-track gate",
         "url": "https://investasi.kontan.co.id/news/asing-net-sell-rp-285-triliun-saat-ihsg-turun-ke-5194-cek-saham-banyak-yang-dijual"
       }
-    ]
+    ],
+    "last_updated": "2026-12-15",
+    "last_entry_date": "2026-12-15",
+    "last_entry_summary": "Wk 35 Day 2 pre-market; 50-ticker scan; 2 candidates \u22656 (BBCA 6, BBRI 6) both SKIP(gate) under crisis-track engagement gate FURTHER-ESCALATED BINDING (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5) + BI-RDG T-0 Day 1 IMMEDIATE binary cluster leg-2 ACTIVE today",
+    "tickers_scanned": 50
   },
-  "last_updated": "2026-12-14T15:15:00+07:00",
+  "last_updated": "2026-12-15T07:00:00+07:00",
   "market": {
     "ihsg_close": 5394.3,
     "ihsg_close_basis": "Mon Nov 30 2026 CLOSE quintuple-source reconciled FRESHEST ANCHOR supersedes Wed Nov 18 5,247.88 Day-13 carry",
@@ -48696,15 +48736,38 @@
     "ihsg_source": "CNBC Indonesia + Sindonews + Infobanknews + ANTARA + Mediakompeten"
   },
   "pre_market": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "day_label": "Day 178 \u2014 Wk 35 Day 1 OPEN \u2014 Q4-2026-Week-12-Day-1 \u2014 35TH CONSECUTIVE ZERO-TRADE WEEK target Day 1 OPEN \u2014 Day 143 since KLBF hard-cut Jul 6 \u2014 127 consecutive sessions 0.00% daily P&L target \u2014 Destry-HAWKISH-PIVOT-Day-26 \u2014 IDR-Stage-5-pierced-Day-45-band-18,387.6-Fri-spot \u2014 MSCI-STANDALONE-Day-T+60 \u2014 DQG-Day-211 \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-TO-4.00-4.25%-Day-T+5-ABSORPTION \u2014 BI-RDG-DEC-15-16-T-1/T-2-IMMEDIATE-DUAL-CENTRAL-BANK-BINARY-CLUSTER-LEG-2 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+3 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+10 \u2014 FRI-DEC-11-IHSG-SESI-II-RECONCILED-ADVERSE-5194.49--2.22%-117.86pts \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T",
     "regime_label": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day143 \u2014 crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 35 Day 1 OPEN continuation \u2014 gap 3.25-4.50/5 STILL BINDING vs 5.00/5 required DE-ACTIVATION \u2014 FOMC Dec 9 Warsh HAWKISH HIKE 25bp T+5 absorption + BI-RDG Dec 15-16 T-1/T-2 IMMEDIATE dual-central-bank-binary cluster leg-2 arriving Tue-Wed this week",
     "universal_skip": true,
     "universal_skip_reason": "Crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 Wk 35 Day 1 OPEN continuation \u2014 Hard Rule 2026-07-17 forbids all new BUY entries; FOMC-hike-T+5 USD-strength overlay reinforces IDR Stage 5 Day 45 PIERCED; Fri Dec 11 jumbo net-sell Rp 2.85T resets criterion (d) to 0.50-0.75/5; sub-17,750 criterion-a 3-of-3 reversal STRUCTURALLY IMPOSSIBLE; BI-RDG Dec 15-16 T-1/T-2 IMMEDIATE dual-binary cluster leg-2 bars any pre-positioning",
     "tickers_scanned": 50,
-    "candidates_ge_6": 2,
+    "candidates_ge_6": [
+      "BBCA (6/10)",
+      "BBRI (6/10)"
+    ],
     "top_candidates_snippet": "BBCA 6/10 SKIP(gate) lone Fri foreign net-buy +Rp 53.5B BRIDS PT 8,600; BBRI 6/10 SKIP(gate) 9M26 NP leader PB 2015-16 lows",
-    "notes": "Fri Dec 11 IHSG sesi II RECONCILED 6-source 5,194.49 (-2.22%, -117.86 pts); S&P 7,066 +0.28% / Nasdaq 23,588 +1.09% / Dow 48,994 -0.31% / Nikkei 57,565 -3.76% (single-source Armenpress \u2014 reconcile open) / Shanghai 3,629 -0.65% / HangSeng 22,227 -0.88%; US 10Y 4.88% (Dec 11); Brent $83-90 band (Kalshi $83.80 single-source volatility); LME nickel ~$15,460 YTD -7.66%; Amran Sulaiman inaugurated 15th VP by consensus Dec 11; foreign net-sell Fri Dec 11 jumbo Rp 2.85T (SOHO Rp 1.8T / BMRI Rp 302B / BBRI Rp 276B / BBCA +Rp 53.5B lone net-buy); BI-RDG Dec 15-16 T-1/T-2 IMMEDIATE dual-central-bank-binary cluster leg-2; universal SKIP continuation under crisis-track gate FURTHER-ESCALATED binding"
+    "notes": "Fri Dec 11 IHSG sesi II RECONCILED 6-source 5,194.49 (-2.22%, -117.86 pts); S&P 7,066 +0.28% / Nasdaq 23,588 +1.09% / Dow 48,994 -0.31% / Nikkei 57,565 -3.76% (single-source Armenpress \u2014 reconcile open) / Shanghai 3,629 -0.65% / HangSeng 22,227 -0.88%; US 10Y 4.88% (Dec 11); Brent $83-90 band (Kalshi $83.80 single-source volatility); LME nickel ~$15,460 YTD -7.66%; Amran Sulaiman inaugurated 15th VP by consensus Dec 11; foreign net-sell Fri Dec 11 jumbo Rp 2.85T (SOHO Rp 1.8T / BMRI Rp 302B / BBRI Rp 276B / BBCA +Rp 53.5B lone net-buy); BI-RDG Dec 15-16 T-1/T-2 IMMEDIATE dual-central-bank-binary cluster leg-2; universal SKIP continuation under crisis-track gate FURTHER-ESCALATED binding",
+    "ihsg_anchor": 5194.49,
+    "ihsg_anchor_date": "2026-12-11 (Fri Dec 11 reconciled FRESHEST Day-2 carry; Mon Dec 14 sesi II not surfaced)",
+    "idr_jisdor": 18387.6,
+    "idr_jisdor_date": "2026-12-11 (Fri Dec 11 Jisdor spot Day-4 carry)",
+    "brent_band": "$90-92 Day-37 crash absorption",
+    "us10y_yield": 4.88,
+    "us10y_date": "2026-12-11",
+    "nickel_lme": 15450,
+    "cpo_myr": 4206.38,
+    "coal_newcastle_band": "$70-108 trajectory",
+    "regime": "DEFENSIVE-INTENSIFIED",
+    "gate_status": "crisis-track engagement gate FURTHER-ESCALATED BINDING (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION)",
+    "plan": "HOLD \u2014 no trades today. BI-RDG T-0 Day 1 IMMEDIATE binary cluster leg-2 ACTIVE.",
+    "macro_catalysts": [
+      "BI-RDG Dec 15-16 T-0 Day 1 IMMEDIATE",
+      "FOMC HIKE Day T+6 absorption",
+      "VP-Amran-inaugurated Day T+4",
+      "MSCI-standalone-overlay-Day-T+61",
+      "IDR Stage-5 Day-46"
+    ]
   },
   "activity": [
     {
