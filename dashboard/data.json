@@ -44532,26 +44532,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-08T02:18:32Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed; 7 candidates \u22656/10 pre-blocked per crisis-track engagement gate ACTIVATED + DQG Day-150 outage persists; 25th consecutive zero-trade week Day-4 OPEN; China mainland REOPEN Day-1 fresh overlay",
-      "actions": [
-        {
-          "type": "warning",
-          "detail": "crisis-track gate ACTIVATED 0.80-1.15/5 \u2014 0% new-entry permission"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG Day-150 outage persists \u2014 WebSearch-only basis; yfinance+GoAPI blocked 150 consecutive sessions since Apr 21"
-        },
-        {
-          "type": "warning",
-          "detail": "China mainland REOPEN Day-1 fresh overlay \u2014 cross-asset data-thinning ends"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-08T04:44:03Z",
       "routine": "midday",
       "status": "success",
@@ -48758,6 +48738,12 @@
           "detail": "BI-RDG Dec 15-16 T-0 Day 1 IMMEDIATE binary cluster leg-2 ACTIVE TODAY \u2014 no pre-positioning window through Wed Dec 16 decision + T+2-T+3 absorption"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-15T04:34:45Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "No open positions. No action taken."
     }
   ],
   "exposure": {
