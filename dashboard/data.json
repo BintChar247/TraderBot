@@ -2880,6 +2880,21 @@
       "positions_count": 0,
       "trades_today": 0,
       "trades_this_week": 0
+    },
+    {
+      "date": "2026-12-16",
+      "day_label": "Day 180 \u2014 Wk 35 Day 3 CLOSE \u2014 Q4-2026-Week-12-Day-3 \u2014 35TH CONSECUTIVE ZERO-TRADE WEEK target Day 3 CLOSE \u2014 Day 145 since KLBF hard-cut Jul 6 \u2014 129 consecutive sessions 0.00% daily P&L \u2014 Destry-HAWKISH-PIVOT-Day-28 \u2014 IDR-Stage-5-pierced-Day-47-band-18,387.6-18,408 \u2014 MSCI-STANDALONE-Day-T+62 \u2014 DQG-Day-213 \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-TO-4.00-4.25%-Day-T+7-ABSORPTION \u2014 BI-RDG-DEC-15-16-T-0-DAY-2-DECISION-DAY-RESULT-NOT-SURFACED-AT-15:15-WIB-FIRE \u2014 NOV-CPI-3.01%-DOVISH-Day-T+15 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+5 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+12 \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-STRUCTURAL-RESET-Day-T+5 \u2014 IHSG-FRI-DEC-11-RECONCILED-5,194.49-FRESHEST-anchor-Day-3-carry (-2.22% -117pts) \u2014 MON-DEC-14+TUE-DEC-15+WED-DEC-16-SESI-II-ALL-PENDING-at-15:15-WIB-fire-3-day-backlog",
+      "portfolio_value": 9716207500,
+      "cash": 9716207500,
+      "daily_pnl_idr": 0,
+      "daily_pnl_pct": 0.0,
+      "cumulative_pnl_pct": -2.84,
+      "ihsg_close": 5194.49,
+      "ihsg_cumulative_pct": -31.97,
+      "alpha_pct": 29.13,
+      "positions_count": 0,
+      "trades_today": 0,
+      "trades_this_week": 0
     }
   ],
   "positions": [],
@@ -44585,7 +44600,7 @@
     }
   ],
   "stats": {
-    "trial_days_elapsed": 172,
+    "trial_days_elapsed": 180,
     "trial_window": "April 20 - May 2, 2026 (extended; current Day 162 Wk 31 Day 5 CLOSE WEEK-CLOSE 31st-consecutive-zero-trade-week-CONFIRMED-CLOSE post-cabinet-reshuffle Day-47 Post-BI-RDG-NOV-17-18-Day-T+2-RATE-DECISION-RECONCILED-HIKE-25bp-to-6%-first-hike-under-Destry MSCI-STANDALONE-overlay-Day-T+36 MSCI-Nov-11-binary-RESOLVED-status-quo-BRPT-BRMS-removed-no-LQ45-removal HSC-exclusion-methodology-shift-Day-17 BEI-new-suspension-UMA-rules-Nov-2026-Day-15 IDR-Stage-5-pierced-Day-23-carry foreign-flow-YTD-~Rp-98-127T+Fri-Nov-6+Mon-Nov-9+Thu-Nov-12-net-BUY-3-consec-provisional Brent-crash-Day-12-COGS-RELIEF-~$90-93-band-sustained 111-consecutive-zero-P&L-sessions)",
     "starting_capital_idr": 10000000000,
     "current_equity_idr": 9716207500,
@@ -44595,8 +44610,8 @@
     "unrealised_pnl_idr": 0,
     "future_dividend_receivable_idr": 0,
     "dividends_received_idr": 10380000,
-    "ihsg_cumulative_pct": -28.81,
-    "cumulative_alpha_pct": 25.97,
+    "ihsg_cumulative_pct": -31.97,
+    "cumulative_alpha_pct": 29.13,
     "trades_this_week": 0,
     "trades_total": 5,
     "wins": 0,
@@ -44607,21 +44622,21 @@
     "cash_pct": 100.0,
     "positions_count": 0,
     "drawdown_from_peak_pct": -3.1,
-    "updated": "2026-12-04T08:15:00Z",
+    "updated": "2026-12-16T08:15:00Z",
     "portfolio_value": 9716207500,
-    "alpha_pct": 25.97,
+    "alpha_pct": 29.13,
     "daily_pnl_pct": 0.0,
-    "cumulative_alpha_pp": 25.97,
+    "cumulative_alpha_pp": 29.13,
     "positions_open": 0,
     "max_trades_week": 3,
-    "day_number": 172,
-    "last_updated": "2026-12-04T08:15:00Z",
+    "day_number": 180,
+    "last_updated": "2026-12-16T08:15:00Z",
     "open_positions": 0,
-    "days_in_trial": 172,
-    "week_number": 33,
-    "day_label": "Day 172 \u2014 Wk 33 Day 5 CLOSE / WEEK 33 FULL CLOSE EOD \u2014 33RD CONSECUTIVE ZERO-TRADE WEEK FULL CLOSE",
+    "days_in_trial": 180,
+    "week_number": 35,
+    "day_label": "Day 180 \u2014 Wk 35 Day 3 CLOSE \u2014 Q4-2026-Week-12-Day-3 \u2014 35TH CONSECUTIVE ZERO-TRADE WEEK target Day 3 CLOSE",
     "peak_equity": 10026617500,
-    "last_update_date": "2026-12-04"
+    "last_update_date": "2026-12-16"
   },
   "risk": {
     "current_equity": 9716207500,
@@ -44636,44 +44651,14 @@
     "max_positions": 6,
     "trades_this_week": 0,
     "max_new_trades_week": 3,
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "crisis_track_gate_active": true,
     "crisis_track_score": "0.50-1.75/5",
     "crisis_track_required": "5.00/5",
     "crisis_track_gap": "3.25-4.50/5 STILL BINDING",
-    "crisis_track_note": "FURTHER-ESCALATED Wk 34 Day 1 CLOSE continuation \u2014 Nov CPI 3.01% DOVISH does NOT lift IDR-anchored gate; FOMC Dec 9-10 + BI-RDG Dec 15-16 dual-central-bank-binary cluster adds overnight-signal volatility overhang; Hard Rule 2026-07-17 binding"
+    "crisis_track_note": "FURTHER-ESCALATED Wk 35 Day 3 CLOSE continuation \u2014 BI-RDG-Dec-15-16-Day-2 DECISION ~14:00 WIB result NOT surfaced at 15:15 WIB fire; FOMC-Warsh-HAWKISH-HIKE 25bp to 4.00-4.25% Day T+7 absorption; Fri Dec 11 ASING-KABUR Rp 2.85T structural-reset Day T+5 absorption; IDR-Stage-5-pierced-Day-47; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-09T04:44:29Z",
-      "routine": "midday",
-      "status": "success",
-      "summary": "0 positions; 100% cash; no action; Wk 25 Day 5 MIDDAY Q4-Week-2-Day-5-final; 25th consecutive zero-trade week Day 5 MIDDAY; crisis-track engagement gate ACTIVATED (0.75-1.10/5) persists + DQG Day-151 outage persists; mechanically vacuous (n=0 positions)"
-    },
-    {
-      "timestamp": "2026-10-09T08:20:16Z",
-      "routine": "daily-summary",
-      "status": "warning",
-      "summary": "EOD Day 127 Wk 25 Day 5 CLOSE / 25TH CONSECUTIVE ZERO-TRADE WEEK COMPLETE: equity IDR 9,716,207,500 unchanged; day P&L 0.00% (80 consecutive zero-P&L sessions); 0 positions 100% cash; IHSG Fri Oct 9 close PENDING multi-source cluster not surfaced at 15:15 WIB fire \u2014 4-day accumulated IHSG EOD backlog deferred to Mon Oct 12 pre-market (unprecedented span); alpha carry +16.00pp Tue sesi I provisional pending Wed/Thu/Fri reconciliation; crisis-track engagement gate ACTIVATED persists 0.75-1.10/5; DQG Day-151 outage persists; weekly-review 16:00 WIB gating pending; no risk alerts",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "Day 127 EOD snapshot committed; 25th consecutive zero-trade week complete"
-        },
-        {
-          "type": "warning",
-          "detail": "IHSG Fri Oct 9 close PENDING multi-source cluster \u2014 4-day accumulated backlog unprecedented"
-        },
-        {
-          "type": "warning",
-          "detail": "crisis-track engagement gate ACTIVATED persists 0.75-1.10/5"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG Day-151 outage persists \u2014 yfinance+GoAPI blocked 151 consecutive sessions"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-12T00:08:01Z",
       "routine": "pre-market",
@@ -48838,6 +48823,24 @@
       "routine": "midday",
       "status": "success",
       "summary": "No open positions (n=0). Mechanically vacuous midday scan. No cuts, no stop tightens, no exits."
+    },
+    {
+      "timestamp": "2026-12-16T08:15:00Z",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD Day 180 Wk35 Day3 CLOSE: IDR 9,716,207,500 (0.00%). Alpha +29.13pp (Fri Dec 11 FRESHEST Day-3 carry 5,194.49). 0 positions. Trades this week: 0/3. 35th consecutive zero-trade week Day 3 CLOSE. 129 consecutive zero daily P&L sessions. DQG-Day-213 outage persists; Mon Dec 14 + Tue Dec 15 + Wed Dec 16 sesi II 3-day backlog PENDING. BI-RDG-Dec-15-16 Day 2 DECISION ~14:00 WIB result NOT surfaced at 15:15 WIB fire; FOMC-Warsh-HAWKISH-HIKE Day T+7."
+    },
+    {
+      "timestamp": "2026-12-16T08:18:46Z",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD Day 180 Wk35 Day3 CLOSE: IDR 9,716,207,500 (0.00%). Alpha carry +29.13pp (Fri Dec 11 FRESHEST Day-3). 0 positions. Trades this week: 0/3. 35th consecutive zero-trade week Day 3 CLOSE. 129th consecutive zero daily P&L session. DQG-Day-213 + 3-day sesi II backlog (Dec 14/15/16); BI-RDG-Day-2 result not surfaced at 15:15 WIB fire.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 180 EOD snapshot committed; TRADE-LOG + RISK-STATE + dashboard updated"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -48901,7 +48904,7 @@
     "last_entry_summary": "Wk 35 Day 3 pre-market; 50-ticker scan; 2 candidates \u22656 (BBCA 6, BBRI 6) both SKIP(gate) under crisis-track engagement gate FURTHER-ESCALATED BINDING (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5) + BI-RDG T-0 Day 2 DECISION TODAY ~14:00 WIB dual-central-bank-binary cluster leg-2 resolution day",
     "tickers_scanned": 50
   },
-  "last_updated": "2026-12-16T00:01:00Z",
+  "last_updated": "2026-12-16T08:15:00Z",
   "market": {
     "ihsg_close": 5394.3,
     "ihsg_close_basis": "Mon Nov 30 2026 CLOSE quintuple-source reconciled FRESHEST ANCHOR supersedes Wed Nov 18 5,247.88 Day-13 carry",
@@ -49271,6 +49274,18 @@
         {
           "type": "process",
           "detail": "Notification channel BLOCKED 13+ consecutive week (Wk 23-34); TELEGRAM-proxy-403 structural constraint"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T08:15:00.000000+00:00",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD Day 180 Wk35 Day3 CLOSE: IDR 9,716,207,500 (0.00%). Alpha +29.13pp. 0 positions. Trades this week: 0/3. 35th consecutive zero-trade week Day 3 CLOSE. 129 consecutive zero daily P&L sessions. DQG-Day-213; 3-day sesi II backlog. BI-RDG-Day-2 result pending at 15:15 WIB fire.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 180 EOD snapshot committed; TRADE-LOG + RISK-STATE + dashboard updated"
         }
       ]
     }
