@@ -44484,6 +44484,104 @@
         false,
         false
       ]
+    },
+    {
+      "ticker": "BBCA",
+      "action": "SKIP",
+      "date": "2026-12-16",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "Lone defensive big-4 foreign net-buy Fri Dec 11 +Rp 53.5B; weekly top cumulative foreign buy +Rp 337.6B.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "BI-RDG Dec 16 T-0 decision ~14:00 WIB"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED; crisis-track gate 0.50-1.75/5 vs 5.00 DE-ACTIVATION"
+        },
+        {
+          "type": "risk",
+          "label": "Gate pre-block; NIM-compression under HIKE Day T+28; DQG-Day-213 outage"
+        },
+        {
+          "type": "sizing",
+          "label": "0% deployed; 100% cash defensive posture"
+        },
+        {
+          "type": "warning",
+          "label": "yfinance/GoAPI blocked \u2014 WebSearch fallback only"
+        }
+      ],
+      "reasoning": "SKIP under Hard Rule 2026-07-17 crisis-track engagement gate FURTHER-ESCALATED BINDING; BI-RDG T-0 Day 2 decision today bars pre-positioning through T+2-T+3 absorption.",
+      "gate_results": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "ticker": "BBRI",
+      "action": "SKIP",
+      "date": "2026-12-16",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "9M26 NP absolute leader Rp 47.7T +17% YoY; PB 2015-16 cycle-lows; broker PT 3,470-4,560 BUY.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "BI-RDG Dec 16 T-0 decision ~14:00 WIB"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED; foreign distribution Fri -Rp 276B top-3 state banks"
+        },
+        {
+          "type": "risk",
+          "label": "Gate pre-block; NIM-compression under HIKE; Fri ASING-KABUR Rp 2.85T Day T+5"
+        },
+        {
+          "type": "sizing",
+          "label": "0% deployed; 100% cash defensive posture"
+        },
+        {
+          "type": "warning",
+          "label": "yfinance/GoAPI blocked \u2014 WebSearch fallback only"
+        }
+      ],
+      "reasoning": "SKIP under crisis-track gate FURTHER-ESCALATED BINDING; dual-central-bank-binary cluster leg-2 resolution today blocks speculative pre-positioning.",
+      "gate_results": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
     }
   ],
   "stats": {
@@ -44546,49 +44644,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 34 Day 1 CLOSE continuation \u2014 Nov CPI 3.01% DOVISH does NOT lift IDR-anchored gate; FOMC Dec 9-10 + BI-RDG Dec 15-16 dual-central-bank-binary cluster adds overnight-signal volatility overhang; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-09T00:07:51Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Scanned 50 tickers; 7 candidates scored \u22656 (BBRI/UNVR/ICBP/INDF 7; BBCA/BMRI/MYOR 6). ALL pre-blocked per crisis-track engagement gate ACTIVATED ~0.75-1.10/5 + DQG Day-151 structural FAIL. 25th consecutive zero-trade week Day-5 OPEN. Weekly review 16:00 WIB.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned"
-        },
-        {
-          "type": "research",
-          "detail": "7 candidates scored \u22656"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 7/10 \u2014 H1 +17.5% YoY + post-buyback Day-25 CLEAN absorption"
-        },
-        {
-          "type": "research",
-          "ticker": "UNVR",
-          "detail": "score 7/10 \u2014 Brent $91.93 Day-12 partial-fade RE-ARMS COGS-relief carry"
-        },
-        {
-          "type": "research",
-          "ticker": "ICBP",
-          "detail": "score 7/10 \u2014 Q2 core +50.6% YoY beat + Brent-fade carry"
-        },
-        {
-          "type": "warning",
-          "detail": "crisis-track engagement gate ACTIVATED ~0.75-1.10/5 \u2014 0% new-entries permitted"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG Day-151 outage: yfinance+GoAPI blocked 151 consecutive sessions since Apr 21"
-        },
-        {
-          "type": "warning",
-          "detail": "Multi-day IHSG EOD cluster backlog 3-day (Tue sesi II + Wed EOD + Thu EOD) pending Mon Oct 12 reconciliation"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-09T02:18:23Z",
       "routine": "market-open",
@@ -48769,6 +48824,32 @@
         {
           "type": "risk",
           "detail": "Crisis-track gate 0.50-1.75/5 BINDING; BI-RDG DECISION TODAY ~14:00 WIB binary cluster leg-2 resolution"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T02:17:55Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed Wk 35 Day 3. Universal mechanical SKIP under crisis-track engagement gate FURTHER-ESCALATED BINDING (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5). BI-RDG Dec 15-16 T-0 Day 2 DECISION TODAY ~14:00 WIB dual-central-bank-binary leg-2 resolution; FOMC-Warsh-HAWKISH-HIKE Day T+7 absorption; IDR Stage-5 PIERCED Day-47 band 18,387.6; DQG-Day-213 outage persists (yfinance/GoAPI blocked). Top 2 candidates BBCA + BBRI both SKIP(gate).",
+      "actions": [
+        {
+          "type": "skip",
+          "ticker": "BBCA",
+          "detail": "SKIP(gate) 6/10 \u2014 crisis-track gate FAIL; BI-RDG T-0 Day 2 decision today"
+        },
+        {
+          "type": "skip",
+          "ticker": "BBRI",
+          "detail": "SKIP(gate) 6/10 \u2014 crisis-track gate FAIL; foreign distribution + BI-RDG binary"
+        },
+        {
+          "type": "warning",
+          "detail": "DQG-Day-213 yfinance/GoAPI blocked \u2014 broker.sh quote ERROR on BBCA + BBRI"
+        },
+        {
+          "type": "warning",
+          "detail": "Notification channel BLOCKED \u2014 Telegram 403 via proxy; stdout fallback"
         }
       ]
     }
