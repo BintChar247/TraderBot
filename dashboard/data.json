@@ -44645,26 +44645,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-09T02:18:23Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed; 7 candidates >=6/10 pre-blocked per crisis-track engagement gate ACTIVATED + DQG Day-151 outage persists; 25th consecutive zero-trade week Day-5 OPEN; China mainland REOPEN Day-2",
-      "actions": [
-        {
-          "type": "warning",
-          "detail": "crisis-track gate ACTIVATED 0.75-1.10/5 \u2014 0% new-entry permission"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG Day-151 outage persists \u2014 WebSearch-only basis; yfinance+GoAPI blocked 151 consecutive sessions since Apr 21"
-        },
-        {
-          "type": "warning",
-          "detail": "China mainland REOPEN Day-2 \u2014 cross-asset data-thinning ENDS continuation"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-09T04:44:29Z",
       "routine": "midday",
       "status": "success",
@@ -48852,6 +48832,12 @@
           "detail": "Notification channel BLOCKED \u2014 Telegram 403 via proxy; stdout fallback"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-16T04:35:06Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "No open positions (n=0). Mechanically vacuous midday scan. No cuts, no stop tightens, no exits."
     }
   ],
   "exposure": {
