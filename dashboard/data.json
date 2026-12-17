@@ -44709,12 +44709,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-12T04:45:22Z",
-      "routine": "midday",
-      "status": "success",
-      "summary": "No open positions. 0/6 occupied. No cuts/stops/thesis exits. Telegram blocked by proxy."
-    },
-    {
       "timestamp": "2026-10-12T08:20:03Z",
       "routine": "daily-summary",
       "status": "success",
@@ -48895,6 +48889,12 @@
           "detail": "BROKER_API env vars missing; paper mode self-contained per scheduler override"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-17T04:35:08Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "Mechanically vacuous (n=0 positions). 35th consecutive zero-trade week Day 4 midday. Universal SKIP persistence under crisis-track engagement gate."
     }
   ],
   "exposure": {
