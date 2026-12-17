@@ -18552,3 +18552,35 @@ _(none — book fully de-risked Day 120 since Mon Jul 6 KLBF hard-cut; 100% cash
 - **RISK-STATE.json updated per STEP 5b:** daily_pnl_pct 0.0 / weekly_pnl_pct 0.0 / current_equity 9,716,207,500 / peak_equity 10,026,617,500 (unchanged) / drawdown_from_peak_pct -3.10 / trading_halted false / halt_reason null / updated 2026-12-16.
 - **Notification path:** scripts/notify.sh EOD summary dispatched per scheduler-mandated format; TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID exported inline per scheduler prompt.
 - **Next scheduled touchpoint:** Thu Dec 17 07:00 WIB pre-market research (Wk 35 Day 4; Mon Dec 14 + Tue Dec 15 + Wed Dec 16 sesi II 3-day reconcile backlog; BI-RDG Dec 15-16 Day-2 DECISION outcome absorption Day T+0 or T+1 contingent on publication timing).
+
+### 2026-12-17 09:15 WIB — MARKET-OPEN (Wk 35 Day 4 OPEN — Day 181 of trial — 35TH CONSECUTIVE ZERO-TRADE WEEK target Day 4 OPEN — Day 146 since KLBF hard-cut Jul 6)
+
+- Side: NO TRADE (mechanical universal SKIP)
+- Candidates evaluated: 1 (BBCA 6/10 catalyst-track lone ≥6 score)
+- Trades placed: 0
+- Trades this week: 0/3
+- 9-gate checklist: **GATE 9 PRE-BLOCK — crisis-track engagement gate FURTHER-ESCALATED BINDING** (0.50-1.75/5 vs 5.00/5 de-activation; gap 3.25-4.50/5 STILL BINDING)
+- Regime context: DEFENSIVE — INTENSIFIED — CASCADE-INFLECTION-CONFIRMED-Day-146 — **BI-HIKE-6.25%-DAY-T+0-IMMEDIATE-ABSORPTION** (2ND actual materialized central-bank-binary-event of trial-to-date in 8-session span post FOMC-Dec-9-Warsh-HAWKISH-HIKE) — IDR-STAGE-5-PIERCED-Day-48 band 18,423-18,433 — Destry-HAWKISH-PIVOT-Day-29 — DQG-Day-214 outage persists
+- Rationale: BI RDG Dec 15-16 Day 2 CONFIRMED HIKE +25bp to 6.25% (5TH hike of 2026, cumulative +150bp YTD) per 7+ source cluster (CNBC/ANTARA/Kontan/Media Indonesia/IDN/Jawa Pos/Harian Jogja/Okezone). Dual-central-bank-binary cluster LEG-2 RESOLVED HAWKISH; both FOMC Dec 9 + BI Dec 16 materialized as adverse. Crisis-track gate baseline REINFORCED under HIKE+HIKE DOUBLE-defense; criterion-a IDR sub-17,750 structurally impossible deepened further; criterion-b worst-bucket reinforced; criterion-d Rp 2.85T Fri Dec 11 structural-RESET Day-T+6 absorption ongoing with no near-term re-arm.
+- BBCA (score 6/10) — lone defensive big-4 foreign net-buy Fri Dec 11 +Rp 53.5B / weekly Rp 337.6B top net-buy cluster; thesis caveat: BI-HIKE-6.25% Day-T+0 NIM-compression transmission window DEEPENS on big-4 absolute. Defensive-track upgrade blocked per Hard Rule 2026-07-17 safe-lower discipline (DQG-Day-214 P/E & P/B not numerically verifiable). Gate pre-block mechanical.
+- Eagerness Check: PASS. Thesis is gate-blocked under Hard Rule 2026-07-17 regardless of catalyst strength; no override temptation.
+- MISTAKES.md match check: no planned trade (universal SKIP). Pattern CENTRAL-BANK-SURPRISE-HAWKISH-HIKE-ADVERSE-REACTION now 3-observation cross-cycle marker (Wk 31 BI + Wk 34 FOMC + Wk 35 BI Dec 16) — exceeds 2-observation threshold; Fri Dec 18 weekly-review codification consideration STRENGTHENED.
+
+#### Open Positions (post-open)
+
+| Ticker | Shares | Avg Cost (IDR) | Last (IDR) | Unrealized P&L | Days Held |
+|--------|--------|----------------|------------|----------------|-----------|
+| (none) | — | — | — | — | — |
+
+#### Broker reconcile
+
+- `broker.sh portfolio` → mode=paper / equity 9,716,207,500 / cash 9,716,207,500 / buying_power 9,716,207,500 / realised -294,172,500 / unrealised 0 / positions []
+- `broker.sh positions` → count=0
+- Reconciled OK with Wed Dec 16 EOD snapshot. No discrepancy.
+- Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID MISSING in process env, but paper mode is self-contained per PAPER-STATE.json ledger (scheduler prompt explicitly: "broker.sh works in paper mode without API keys"); routine proceeded in paper mode.
+
+#### Notes
+
+- **No trades placed today (Wk 35 Day 4 OPEN — 35TH CONSECUTIVE ZERO-TRADE WEEK target Day 4 OPEN — Day 146 since KLBF hard-cut Jul 6).** Mechanical universal SKIP under crisis-track engagement gate FURTHER-ESCALATED BINDING; BI-HIKE-6.25% Day-T+0 absorption REINFORCES gate baseline.
+- **dashboard/data.json updated:** BBCA SKIP decision appended to decisions[] (996 total entries) per STEP 6b audit trail.
+- **Next scheduled touchpoint:** Thu Dec 17 11:30 WIB midday scan (mechanically-vacuous under n=0 persistence) → 15:15 WIB daily summary. Mon Dec 21 earliest potential gate re-eval after BI-HIKE Day-T+3 absorption window — **coincides with S&P-DJI concentrated-ownership-removal effective date T+0 compound-shock risk**.
