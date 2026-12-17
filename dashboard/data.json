@@ -44660,31 +44660,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-12T00:08:01Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Mon Oct 12 Wk 26 Day 1 OPEN pre-market. IHSG Wk 25 4-day backlog FULLY RECONCILED (Fri +1.04% to 6,093.76; Mon-Fri net -0.41%). 7 candidates \u22656/10 (BBRI/UNVR/ICBP/INDF 7; BBCA/BMRI/MYOR 6) all PRE-BLOCK via crisis-track engagement gate ACTIVATED ~0.75-1.10/5 + DQG Day-154 structural FAIL. MPOB CPO release TODAY; GOTO EGM T+2. 26th consecutive zero-trade week initiated.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned (DQG Day-154 outage structural FAIL \u2014 WebSearch-only basis)"
-        },
-        {
-          "type": "research",
-          "detail": "7 candidates scored \u22656/10 \u2014 all SKIP per crisis-track engagement gate ACTIVATED"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 7/10 \u2014 H1 +17.5% YoY + Thu foreign top-net-buy signal"
-        },
-        {
-          "type": "research",
-          "detail": "IHSG Wk 25 4-day backlog fully reconciled Fri 6,093.76 +1.04%; Mon-Fri -0.41% net"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-12T02:18:06Z",
       "routine": "market-open",
       "status": "warning",
@@ -48841,6 +48816,35 @@
           "detail": "Day 180 EOD snapshot committed; TRADE-LOG + RISK-STATE + dashboard updated"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-17T00:08:04Z",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "Scanned 50 tickers. 1 candidate \u22656: BBCA (6/10, SKIP gate). BI-RDG Dec 15-16 Day-2 CONFIRMED HIKE +25bp to 6.25% (5th 2026 hike, +150bp YTD, beats consensus HOLD). Crisis-track gate BINDING 0.50-1.75/5. 35th consecutive zero-trade week Day 4. S&P-DJI concentrated-ownership-removal T-4 NEW SIGNAL.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned"
+        },
+        {
+          "type": "research",
+          "detail": "1 candidate scored \u22656"
+        },
+        {
+          "type": "research",
+          "ticker": "BBCA",
+          "detail": "score 6/10 \u2014 lone big-4 foreign net-buy defensive-rotation vs BI-HIKE-6.25% NIM-compression deepened; SKIP(gate)"
+        },
+        {
+          "type": "macro",
+          "detail": "BI-RDG Dec 15-16 Day-2 HIKE +25bp to 6.25% CONFIRMED"
+        },
+        {
+          "type": "event",
+          "detail": "S&P-DJI concentrated-ownership-removal effective Dec 21 T-4"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49286,6 +49290,55 @@
         {
           "type": "research",
           "detail": "Day 180 EOD snapshot committed; TRADE-LOG + RISK-STATE + dashboard updated"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-17T00:01:00.000000+00:00",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "Pre-market Day 181 Wk35 Day4 OPEN (Thu Dec 17): 50 tickers scanned; 1 candidate \u22656 (BBCA 6/10) SKIP under crisis-track engagement gate FURTHER-ESCALATED 0.50-1.75/5 (gap 3.25-4.50/5 STILL BINDING). BI-RDG Dec 15-16 Day-2 DECISION CONFIRMED: HIKE +25bp to 6.25% (5th hike 2026, cumulative +150bp YTD; beats consensus HOLD base-case; 2nd hike in 1 month). 2nd actual materialized CB-binary-event of trial in 8-session span post-FOMC-Dec-9. Big-4 NIM-compression deepens; property/auto-loan DEEP-headwind. IHSG Mon Dec 14 5,170.50 reconciled Day-3; Tue Dec 15 + Wed Dec 16 PENDING (narrowing 3-day backlog). IDR Jisdor Fri Dec 11 18,423 + Mon Dec 14 spot 18,433 (Stage 5 Day-48). S&P-DJI concentrated-ownership-removal T-4 effective Dec 21 NEW SIGNAL. DQG-Day-214 persists.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned"
+        },
+        {
+          "type": "research",
+          "detail": "1 candidate scored \u22656"
+        },
+        {
+          "type": "research",
+          "ticker": "BBCA",
+          "detail": "score 6/10 \u2014 lone big-4 foreign net-buy Fri +Rp 53.5B + weekly +Rp 337.6B defensive-rotation vs BI-HIKE-6.25% NIM-compression deepened; SKIP (gate)"
+        },
+        {
+          "type": "macro",
+          "detail": "BI-RDG Dec 15-16 Day-2 HIKE +25bp to 6.25% CONFIRMED (5th 2026 hike, +150bp YTD cumulative, beats consensus HOLD)"
+        },
+        {
+          "type": "macro",
+          "detail": "FOMC-Dec-9 + BI-Dec-16 DUAL-CB-BINARY-CLUSTER LEG-2 RESOLVED BOTH HAWKISH; adverse-reaction pattern 3-obs cross-cycle marker"
+        },
+        {
+          "type": "macro",
+          "detail": "IHSG Mon Dec 14 5,170.50 reconciled -0.46% Day-3 carry; Tue Dec 15 + Wed Dec 16 sesi II PENDING"
+        },
+        {
+          "type": "macro",
+          "detail": "IDR Rp 18,433 spot Mon Dec 14 close; Jisdor Rp 18,423 Fri Dec 11; Stage 5 Day-48"
+        },
+        {
+          "type": "event",
+          "detail": "S&P-DJI concentrated-ownership-removal effective Dec 21 T-4 NEW SIGNAL; Goldman $5.6B potential MSCI-follow outflow"
+        },
+        {
+          "type": "event",
+          "detail": "CENTRAL-BANK-SURPRISE-HAWKISH-HIKE-ADVERSE-REACTION pattern now 3-obs cross-cycle (Wk 31 BI + Wk 34 FOMC + Wk 35 BI Dec 16); Fri Dec 18 weekly-review codification STRENGTHENED"
+        },
+        {
+          "type": "process",
+          "detail": "DQG-Day-214 outage persists; multi-source cluster saturation blocked"
         }
       ]
     }
