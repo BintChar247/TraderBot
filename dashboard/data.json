@@ -44661,6 +44661,55 @@
         false,
         false
       ]
+    },
+    {
+      "ticker": "none",
+      "action": "SKIP",
+      "date": "2026-12-18",
+      "time": "07:00 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "No candidate scored \u22656 under crisis-track engagement gate FURTHER-ESCALATED BINDING. BBCA downgraded 6\u21925 under Mon Dec 14 foreign-sell-reversal signal. BI-HIKE-6.25% Day-T+2 absorption continuation.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "BI-HIKE-6.25% Day-T+2 absorption + FOMC-Dec-9-Warsh-HAWKISH-HIKE Day-T+9 absorption HAWKISH-HIKE-DOUBLE"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day-147; 35th consecutive zero-trade week LOCK-IN target Day 5"
+        },
+        {
+          "type": "risk",
+          "label": "IDR Stage-5 Day-49 pierce; Mon-Tue foreign-flow 2-of-2 net-sell continuity post-Fri jumbo reset; 2-day IHSG backlog Wed-Thu sesi II pending"
+        },
+        {
+          "type": "sizing",
+          "label": "0% deployed; 100% cash defensive posture; 131st consecutive 0% daily P&L target"
+        },
+        {
+          "type": "warning",
+          "label": "yfinance/GoAPI blocked Day-215 \u2014 DQG structural FAIL; multi-source WebSearch override operational"
+        }
+      ],
+      "reasoning": "50-ticker scan: 0 candidates scored \u22656 (BBCA downgraded 6\u21925 under Mon-foreign-sell-reversal). Universal mechanical SKIP under crisis-track engagement gate FURTHER-ESCALATED BINDING (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5). BI-HIKE-6.25% Day-T+2 continuation + Fri Dec 18 Wk 35 16:00 WIB weekly-review GATING; CENTRAL-BANK-SURPRISE-HAWKISH-HIKE-ADVERSE-REACTION 3-obs codification STRONG candidate.",
+      "gate_results": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
     }
   ],
   "stats": {
@@ -44723,49 +44772,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 35 Day 4 CLOSE continuation \u2014 BI-HIKE-6.25% Day T+0 immediate absorption; FOMC-Warsh-HAWKISH-HIKE 25bp to 4.00-4.25% Day T+8 absorption; HAWKISH-HIKE-DOUBLE compound; Fri Dec 11 ASING-KABUR Rp 2.85T structural-reset Day T+6 absorption; IDR-Stage-5-pierced-Day-48; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-13T00:08:38Z",
-      "routine": "pre-market",
-      "status": "warning",
-      "summary": "Pre-market Tue Oct 13 Day 129 Wk 26 Day 2 OPEN: 50-ticker scan complete; 7 candidates scored \u22656 (BBRI/UNVR/ICBP/INDF 7, BBCA/BMRI/MYOR 6); ALL mandatory SKIP under crisis-track engagement gate ACTIVATED Hard Rule pre-block + DQG-Day-155 outage; IDR 18,069 Day-7+ near-18,000-band; Mon IHSG EOD STILL NOT surfaced (33rd+ DQG-lag) carry Fri Oct 9 6,093.76; 100% cash maintained; 26th consecutive zero-trade week Day 2 OPEN; mechanically vacuous",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50-ticker scan complete"
-        },
-        {
-          "type": "research",
-          "detail": "7 candidates scored \u22656 \u2014 ALL SKIP under crisis-track pre-block"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 7/10 \u2014 H1 +17.5% YoY Rp 31.18T; PBV 1.48x; crisis-track pre-block"
-        },
-        {
-          "type": "research",
-          "ticker": "UNVR",
-          "detail": "score 7/10 \u2014 Brent Day-14 fade RE-ARMS COGS-relief; crisis-track pre-block"
-        },
-        {
-          "type": "research",
-          "ticker": "ICBP",
-          "detail": "score 7/10 \u2014 Q2 core +50.6% YoY beat; crisis-track pre-block"
-        },
-        {
-          "type": "warning",
-          "detail": "Mon Oct 12 IHSG close STILL NOT surfaced at Tue 07:00 WIB fire; 33rd+ DQG-sesi-II-lag; Fri Oct 9 6,093.76 anchor carried"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG-Day-155 outage persists; yfinance 403-blocked, GoAPI unset; per-ticker cluster NOT CONVERGED"
-        },
-        {
-          "type": "warning",
-          "detail": "Crisis-track engagement gate ACTIVATED 0.75-1.10/5 persists; 3.90-4.25/5 de-activation gap BINDING WIDER STILL"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-13T02:19:24Z",
       "routine": "market-open",
@@ -48902,6 +48908,27 @@
           "detail": "Day 181 EOD snapshot committed; BI-RDG Dec 15-16 HIKE +25bp to 6.25% reconciled; IHSG Mon Dec 14 5,170.50 + Tue Dec 15 5,120.50 newly reconciled; Dec 16+Dec 17 sesi II 2-day backlog"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-18T00:06:42Z",
+      "routine": "pre-market",
+      "status": "warning",
+      "summary": "Pre-market Fri Dec 18 Wk35 Day5: 50-ticker scan, 0 candidates scored >=6 (BBCA downgraded 6->5 under Mon Dec 14 foreign-sell reversal). Universal SKIP under crisis-track gate FURTHER-ESCALATED BINDING. BI-HIKE-6.25% Day-T+2 absorption + HAWKISH-HIKE-DOUBLE. DQG-Day-215 outage persists. 35th consecutive zero-trade week target Day 5 LOCK-IN. Wk 35 weekly-review 16:00 WIB GATING.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned"
+        },
+        {
+          "type": "research",
+          "detail": "0 candidates scored >=6"
+        },
+        {
+          "type": "research",
+          "ticker": "BBCA",
+          "detail": "score 5/10 (downgraded 6->5) \u2014 Mon Dec 14 foreign-sell reversal of weekly Rp 337.6B lone-defensive-buy"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -48933,7 +48960,9 @@
     "cpo_myr_t_ref_dec": 4206.38,
     "cpo_note": "Dec reference RM4,206.38 (-1.3% vs Nov RM4,262.23); physical Dec 10 South RM4,020; stocks 3.7mt Nov; range RM4,000-4,260",
     "nickel_lme_usd_t": 15460,
-    "nickel_note": "Dec 10 Kalkine; YTD -7.66%; Dec 1 $16,030 \u2192 Dec 9 $15,160 cascade; Dec-27 forward $15,885 contango; MDKA/ANTM/INCO/NCKL headwind sustained + Prabowo-70% overhang"
+    "nickel_note": "Dec 10 Kalkine; YTD -7.66%; Dec 1 $16,030 \u2192 Dec 9 $15,160 cascade; Dec-27 forward $15,885 contango; MDKA/ANTM/INCO/NCKL headwind sustained + Prabowo-70% overhang",
+    "last_pre_market": "2026-12-18",
+    "regime_summary": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day-147 \u2014 crisis-track gate FURTHER-ESCALATED BINDING \u2014 BI-HIKE-6.25% Day-T+2 absorption + FOMC-Dec-9-Warsh-HAWKISH-HIKE Day-T+9 HAWKISH-HIKE-DOUBLE; 35th consecutive zero-trade week target Day 5 LOCK-IN"
   },
   "research": {
     "date": "2026-12-16",
