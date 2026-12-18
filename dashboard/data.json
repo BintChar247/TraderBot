@@ -44710,6 +44710,55 @@
         false,
         false
       ]
+    },
+    {
+      "ticker": "BBCA",
+      "action": "SKIP",
+      "date": "2026-12-18",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "Lone top-ranked 50-ticker scan name (5/10); downgraded 6\u21925 Mon Dec 14 foreign-sell-reversal.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "BI-HIKE-6.25% Day-T+2 absorption + FOMC-Dec-9-Warsh-HAWKISH-HIKE Day-T+9 absorption HAWKISH-HIKE-DOUBLE"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day-147; 35th consecutive zero-trade week LOCK-IN target Day 5 close"
+        },
+        {
+          "type": "risk",
+          "label": "Gate pre-block: catalyst score 5<6 + crisis-track gate 0.50-1.75/5 vs 5.00/5 de-activation (gap 3.25-4.50/5 BINDING); IDR Stage-5 Day-49 pierce"
+        },
+        {
+          "type": "sizing",
+          "label": "0% deployed; 100% cash defensive posture; 131st consecutive 0% daily P&L target"
+        },
+        {
+          "type": "warning",
+          "label": "yfinance/GoAPI blocked Day-215 \u2014 DQG structural FAIL; multi-source WebSearch override operational"
+        }
+      ],
+      "reasoning": "SKIP at market-open: 50-ticker scan 0 candidates \u22656 (BBCA lone top-ranked downgraded 6\u21925 on Mon Dec 14 foreign-sell-reversal). Universal mechanical SKIP under crisis-track engagement gate FURTHER-ESCALATED BINDING. BI-HIKE-6.25% Day-T+2 absorption REINFORCES gate baseline; 35th consecutive zero-trade week LOCK-IN on today's close.",
+      "gate_results": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
     }
   ],
   "stats": {
@@ -44772,30 +44821,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 35 Day 4 CLOSE continuation \u2014 BI-HIKE-6.25% Day T+0 immediate absorption; FOMC-Warsh-HAWKISH-HIKE 25bp to 4.00-4.25% Day T+8 absorption; HAWKISH-HIKE-DOUBLE compound; Fri Dec 11 ASING-KABUR Rp 2.85T structural-reset Day T+6 absorption; IDR-Stage-5-pierced-Day-48; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-13T02:19:24Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed; 7 candidates \u22656/10 pre-blocked per crisis-track engagement gate ACTIVATED + DQG Day-155 outage persists; 26th consecutive zero-trade week Day 2 OPEN; IHSG Mon Oct 12 close STILL PENDING at Tue 09:15 WIB \u2014 33rd+ cumulative sesi-II-lag occurrence; GOTO EGM T+1 Tue Oct 14 tomorrow; MPOB CPO Mon release absorption Tue TBD",
-      "actions": [
-        {
-          "type": "warning",
-          "detail": "crisis-track gate ACTIVATED 0.75-1.10/5 \u2014 0% new-entry permission"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG Day-155 outage persists \u2014 WebSearch-only basis; yfinance+GoAPI blocked 155 consecutive sessions since Apr 21"
-        },
-        {
-          "type": "warning",
-          "detail": "26th consecutive zero-trade week Day 2 OPEN"
-        },
-        {
-          "type": "warning",
-          "detail": "IHSG Mon Oct 12 close STILL PENDING at Tue 09:15 WIB \u2014 33rd+ sesi-II-lag occurrence"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-13T04:43:47Z",
       "routine": "midday",
@@ -48927,6 +48952,31 @@
           "type": "research",
           "ticker": "BBCA",
           "detail": "score 5/10 (downgraded 6->5) \u2014 Mon Dec 14 foreign-sell reversal of weekly Rp 337.6B lone-defensive-buy"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-18T02:17:08Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed (Wk 35 Day 5 LAST DAY OF WEEK; 35th consecutive zero-trade week target LOCK-IN). 50-ticker scan: 0 candidates \u22656 (BBCA downgraded 6\u21925 on Mon Dec 14 foreign-sell-reversal). Universal mechanical SKIP under crisis-track engagement gate FURTHER-ESCALATED BINDING (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION); BI-HIKE-6.25% Day-T+2 absorption REINFORCES gate baseline; FOMC Day-T+9; IDR Stage-5 Day-49 pierce; DQG-Day-215 outage persists.",
+      "actions": [
+        {
+          "type": "skip",
+          "ticker": "BBCA",
+          "detail": "score 5/10 (downgraded 6\u21925 Mon foreign-sell-reversal); gate pre-block"
+        },
+        {
+          "type": "warning",
+          "detail": "crisis-track engagement gate FURTHER-ESCALATED BINDING \u2014 all BUY entries mechanically pre-blocked"
+        },
+        {
+          "type": "warning",
+          "detail": "DQG-Day-215 outage (yfinance+GoAPI blocked); multi-source WebSearch override operational"
+        },
+        {
+          "type": "warning",
+          "detail": "Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID missing but paper mode self-contained per scheduler prompt"
         }
       ]
     }
