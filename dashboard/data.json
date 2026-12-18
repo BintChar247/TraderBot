@@ -44822,12 +44822,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-13T04:43:47Z",
-      "routine": "midday",
-      "status": "success",
-      "summary": "No open positions. Trial window closed 2026-05-02. Scheduled run \u2014 nothing to action."
-    },
-    {
       "timestamp": "2026-10-13T08:19:45Z",
       "routine": "daily-summary",
       "status": "warning",
@@ -48979,6 +48973,12 @@
           "detail": "Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID missing but paper mode self-contained per scheduler prompt"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-18T04:35:09Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "Wk35 Day5 midday vacuous \u2014 0 positions; mechanical sell-side rules have no surface. 35th consecutive zero-trade week target Day 5 midday. BI-HIKE-6.25% Day-T+2 absorption + FOMC-Warsh Day-T+9 + IDR Stage-5 Day-49 \u2014 crisis-track gate BINDING."
     }
   ],
   "exposure": {
