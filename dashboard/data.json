@@ -2925,6 +2925,21 @@
       "positions_count": 0,
       "trades_today": 0,
       "trades_this_week": 0
+    },
+    {
+      "date": "2026-12-21",
+      "day_label": "Day 183 \u2014 Wk 36 Day 1 CLOSE \u2014 Q4-2026-Week-13-Day-1 \u2014 36TH CONSECUTIVE ZERO-TRADE WEEK target Day 1 CLOSE \u2014 Day 150 since KLBF hard-cut Jul 6 \u2014 132 consecutive sessions 0.00% daily P&L \u2014 Destry-HAWKISH-PIVOT-Day-33 \u2014 IDR-Stage-5-pierced-Day-50-band-18,404.5-18,433 \u2014 MSCI-STANDALONE-Day-T+67 \u2014 DQG-Day-218 \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-TO-4.00-4.25%-Day-T+12-ABSORPTION \u2014 BI-HIKE-6.25%-DAY-T+5-ABSORPTION-HAWKISH-HIKE-DOUBLE \u2014 NOV-CPI-3.01%-DOVISH-Day-T+20 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+10 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+17 \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-STRUCTURAL-RESET-Day-T+10 \u2014 **S&P-DJI-HSC-CONCENTRATED-OWNERSHIP-REMOVAL-DAY-T+0-COMPOUND-SHOCK-DAY** \u2014 **FTSE-RUSSELL-HSC-PARALLEL + MEDC + BRPT FTSE-GLOBAL-INDICES-REMOVAL-DAY-T+0** \u2014 IHSG-FRI-DEC-18-RECONCILED-CLUSTER-SPLIT-5,114.57-safe-lower-vs-5,191.50-majority-anchor-Day-0-carry \u2014 IHSG-MON-DEC-21-SESI-I-5,200.12-+0.17%-PROVISIONAL-sesi-II-PENDING-at-15:15-WIB-fire \u2014 MON-sesi-I-asing-jual-Rp-246.53B",
+      "portfolio_value": 9716207500,
+      "cash": 9716207500,
+      "daily_pnl_idr": 0,
+      "daily_pnl_pct": 0.0,
+      "cumulative_pnl_pct": -2.84,
+      "ihsg_close": 5200.12,
+      "ihsg_cumulative_pct": -31.88,
+      "alpha_pct": 29.04,
+      "positions_count": 0,
+      "trades_today": 0,
+      "trades_this_week": 0
     }
   ],
   "positions": [],
@@ -44839,10 +44854,18 @@
         true,
         false
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "time_wib": "15:15",
+      "routine": "daily-summary",
+      "ticker": null,
+      "decision": "EOD snapshot filed; 36th consecutive zero-trade week target Day 1 CLOSE on COMPOUND-SHOCK Day-T+0",
+      "rationale": "Mechanical universal SKIP under crisis-track engagement gate FURTHER-ESCALATED BINDING (BI-HIKE-6.25% Day T+5 + FOMC-Warsh-HIKE Day T+12 + IDR-Stage-5-Day-50 + Fri Dec 11 asing-kabur Rp 2.85T Day T+10 + Mon Dec 21 asing Rp 246.53B sesi I jual-bersih + S&P-DJI HSC-removal Day-T+0 + FTSE-Russell HSC parallel Day-T+0; aggregate 1.0/5 vs 5.0/5 DE-ACTIVATION; gap 4.0/5 STILL BINDING). 132nd consecutive 0.00% daily P&L session. Alpha carry +29.04pp sesi I provisional (within structural ~+30pp cumulative-alpha moat)."
     }
   ],
   "stats": {
-    "trial_days_elapsed": 180,
+    "trial_days_elapsed": 183,
     "trial_window": "April 20 - May 2, 2026 (extended; current Day 162 Wk 31 Day 5 CLOSE WEEK-CLOSE 31st-consecutive-zero-trade-week-CONFIRMED-CLOSE post-cabinet-reshuffle Day-47 Post-BI-RDG-NOV-17-18-Day-T+2-RATE-DECISION-RECONCILED-HIKE-25bp-to-6%-first-hike-under-Destry MSCI-STANDALONE-overlay-Day-T+36 MSCI-Nov-11-binary-RESOLVED-status-quo-BRPT-BRMS-removed-no-LQ45-removal HSC-exclusion-methodology-shift-Day-17 BEI-new-suspension-UMA-rules-Nov-2026-Day-15 IDR-Stage-5-pierced-Day-23-carry foreign-flow-YTD-~Rp-98-127T+Fri-Nov-6+Mon-Nov-9+Thu-Nov-12-net-BUY-3-consec-provisional Brent-crash-Day-12-COGS-RELIEF-~$90-93-band-sustained 111-consecutive-zero-P&L-sessions)",
     "starting_capital_idr": 10000000000,
     "current_equity_idr": 9716207500,
@@ -44897,34 +44920,14 @@
     "max_positions": 6,
     "trades_this_week": 0,
     "max_new_trades_week": 3,
-    "updated": "2026-12-17",
+    "updated": "2026-12-21",
     "crisis_track_gate_active": true,
-    "crisis_track_score": "0.50-1.75/5",
+    "crisis_track_score": "1.0/5",
     "crisis_track_required": "5.00/5",
-    "crisis_track_gap": "3.25-4.50/5 STILL BINDING",
-    "crisis_track_note": "FURTHER-ESCALATED Wk 35 Day 4 CLOSE continuation \u2014 BI-HIKE-6.25% Day T+0 immediate absorption; FOMC-Warsh-HAWKISH-HIKE 25bp to 4.00-4.25% Day T+8 absorption; HAWKISH-HIKE-DOUBLE compound; Fri Dec 11 ASING-KABUR Rp 2.85T structural-reset Day T+6 absorption; IDR-Stage-5-pierced-Day-48; Hard Rule 2026-07-17 binding"
+    "crisis_track_gap": "4.0/5 STILL BINDING",
+    "crisis_track_note": "FURTHER-ESCALATED Wk 36 Day 1 CLOSE COMPOUND-SHOCK Day-T+0 \u2014 BI-HIKE-6.25% Day T+5 absorption; FOMC-Warsh-HAWKISH-HIKE 25bp to 4.00-4.25% Day T+12 absorption; HAWKISH-HIKE-DOUBLE compound; Fri Dec 11 ASING-KABUR Rp 2.85T structural-reset Day T+10 absorption + Mon Dec 21 sesi I asing Rp 246.53B jual-bersih reinforcement; IDR-Stage-5-pierced-Day-50; S&P-DJI HSC-removal Day-T+0; FTSE Russell parallel HSC + MEDC + BRPT Day-T+0; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-14T08:19:09Z",
-      "routine": "daily-summary",
-      "status": "success",
-      "summary": "EOD 2026-10-14: Equity IDR 9,716,207,500 (0.00% today). 0 positions, 100% cash. 26th consecutive zero-trade week Day 3 CLOSE. IHSG Wed Oct 14 close PENDING (Mon+Tue+Wed 3-day backlog UNPRECEDENTED; 35th+ sesi-II-lag). Phase-to-date -2.84%; cumulative alpha ~+17.37pp Fri Oct 9 anchor basis. Crisis-track gate ACTIVATED + DQG Day-156 persist (mechanically vacuous for 0-position book). No risk alerts.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "Day 130 EOD snapshot committed; Wk 26 Day 3 CLOSE"
-        },
-        {
-          "type": "warning",
-          "detail": "IHSG 3-day Mon+Tue+Wed close backlog UNPRECEDENTED; 35th+ sesi-II-lag cumulative"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG Day-156 outage persists; crisis-track gate ACTIVATED 0.75-1.10/5"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-15T00:09:14Z",
       "routine": "pre-market",
@@ -49028,6 +49031,18 @@
       "routine": "midday",
       "status": "success",
       "summary": "n=0 positions \u2014 midday scan mechanically vacuous. No cuts, no stop tightens. 36th consecutive ZTW target Day 1 MIDDAY."
+    },
+    {
+      "timestamp": "2026-12-21T08:19:24Z",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD Day 183 Wk 36 Day 1 CLOSE (Mon Dec 21): equity IDR 9,716,207,500 unchanged; day P&L 0.00% (132 consecutive zero-P&L sessions); 0 positions 100% cash; IHSG Mon sesi I 5,200.12 (+0.17%) sesi II PENDING; alpha +29.04pp sesi-I provisional; 36TH CONSECUTIVE ZERO-TRADE WEEK target Day 1 CLOSE on COMPOUND-SHOCK Day-T+0 (S&P-DJI HSC-removal + FTSE-Russell HSC parallel + MEDC+BRPT Day-T+0); crisis-track gate FURTHER-ESCALATED STILL BINDING 1.0/5 vs 5.0/5; no risk alerts",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 183 EOD snapshot committed; cumulative alpha +29.04pp sesi-I provisional vs IHSG ~-32% cumulative moat preservation"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49040,14 +49055,14 @@
     "equity_pct": 0.0
   },
   "macro": {
-    "ihsg_level": 5194.49,
-    "ihsg_change_pct": -2.22,
-    "ihsg_date": "2026-12-11",
-    "ihsg_source": "6-source multi-cluster (Kontan + Investortrust + Bisnis + Pasardana + BCA Sekuritas + Metrotvnews) RECONCILED FRESHEST Day-0 Mon Dec 14 pre-market; Fri Dec 11 sesi II close (-2.22% / -117.86 pts; intraday 5,189-5,312 range)",
-    "idr_usd_jisdor": 18387.6,
-    "idr_usd_date": "2026-12-11",
-    "idr_usd_source": "Databoks Fri Dec 11 17:28 WIB spot (Jisdor official pending multi-source); Thu Dec 10 Jisdor 18,377.6; Wed Dec 9 18,378.7; Tue Dec 8 18,405.9",
-    "idr_stage": "STAGE 5 PIERCED Day-45 \u2014 band 18,377-18,431 persistent \u2014 sub-17,750 criterion (a) 3-of-3 reversal STRUCTURALLY IMPOSSIBLE under FOMC-Warsh-HAWKISH-HIKE Day T+5 + Destry-HAWKISH-PIVOT Day-26 + Nov 17-18 BI HIKE Day T+26 + Prabowo-70%-mining-profit countersignal",
+    "ihsg_level": 5200.12,
+    "ihsg_change_pct": 0.17,
+    "ihsg_date": "2026-12-21",
+    "ihsg_source": "Mon Dec 21 sesi I provisional 5,200.12 (+0.17% vs Fri Dec 18 majority-cluster 5,191.50; +1.67% vs safe-lower 5,114.57); sesi II close PENDING at 15:15 WIB fire; Infobanknews + Kumparan + Rmol + Journalarta sesi I cluster convergent",
+    "idr_usd_jisdor": 18404.5,
+    "idr_usd_date": "2026-12-18",
+    "idr_usd_source": "Fri Dec 18 Jisdor 18,404.5 carry; Mon Dec 21 Jisdor awaiting fire-surface",
+    "idr_stage": "STAGE 5 PIERCED Day-50 \u2014 band 18,404.5-18,433 persistent \u2014 sub-17,750 criterion (a) 3-of-3 reversal STRUCTURALLY IMPOSSIBLE under HAWKISH-HIKE-DOUBLE (FOMC-Warsh-Day-T+12 + BI-Dec-16-HIKE-Day-T+5) + Destry-HAWKISH-PIVOT Day-33",
     "us_10y_yield_pct": 4.88,
     "us_10y_note": "Dec 11 Advisor Perspectives single-source; Treasury rally paradox vs FOMC-hike reflects risk-off bid; Nov peak 5.05% faded post-hike",
     "indo_10y_yield_pct": 7.832,
@@ -49093,14 +49108,14 @@
     "last_entry_summary": "Wk 35 Day 3 pre-market; 50-ticker scan; 2 candidates \u22656 (BBCA 6, BBRI 6) both SKIP(gate) under crisis-track engagement gate FURTHER-ESCALATED BINDING (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5) + BI-RDG T-0 Day 2 DECISION TODAY ~14:00 WIB dual-central-bank-binary cluster leg-2 resolution day",
     "tickers_scanned": 50
   },
-  "last_updated": "2026-12-21T00:10:12.713845+00:00",
+  "last_updated": "2026-12-21T08:19:09.486608+00:00",
   "market": {
-    "ihsg_close": 5394.3,
-    "ihsg_close_basis": "Mon Nov 30 2026 CLOSE quintuple-source reconciled FRESHEST ANCHOR supersedes Wed Nov 18 5,247.88 Day-13 carry",
-    "ihsg_change_pct": 1.05,
-    "ihsg_last": 5394.3,
-    "ihsg_last_label": "Mon Nov 30 2026 CLOSE +1.05% 5-source reconciled",
-    "ihsg_source": "CNBC Indonesia + Sindonews + Infobanknews + ANTARA + Mediakompeten"
+    "ihsg_close": 5200.12,
+    "ihsg_close_basis": "Mon Dec 21 2026 sesi I provisional +0.17% 4-source cluster; sesi II PENDING",
+    "ihsg_change_pct": 0.17,
+    "ihsg_last": 5200.12,
+    "ihsg_last_label": "Mon Dec 21 2026 sesi I +0.17% 5,200.12 provisional",
+    "ihsg_source": "Infobanknews + Kumparan + Rmol + Journalarta sesi I cluster convergent; sesi II PENDING"
   },
   "pre_market": {
     "date": "2026-12-21",
