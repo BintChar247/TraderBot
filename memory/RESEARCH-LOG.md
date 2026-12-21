@@ -40209,3 +40209,211 @@ No open positions. 0-position carry from Day 59 (close-out ITMG Sep 18 post-sect
 - **S&P-DJI concentrated-ownership-removal effective Dec 21:** carry from prior RESEARCH-LOG Dec 17 entry
 
 ---
+
+## 2026-12-21 (Monday) — PRE-MARKET (Wk 36 Day 1 OPEN — Day 183 of trial — 36TH CONSECUTIVE ZERO-TRADE WEEK target Day 1 OPEN — Day 150 since KLBF hard-cut Jul 6 — DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day-150 — IDR-STAGE-5-PIERCED-Day-50 band 18,404.5-18,433 (Fri Dec 18 spot 18,404.5 strengthen-marginal vs Thu Dec 17 18,425) — BI-HIKE-6.25%-Day-T+5-ABSORPTION-HAWKISH-HIKE-DOUBLE — FOMC-DEC-9-WARSH-HAWKISH-HIKE-25bp-to-4.00-4.25%-Day-T+12-ABSORPTION — DESTRY-HAWKISH-PIVOT-Day-33 — **S&P-DJI-CONCENTRATED-OWNERSHIP-REMOVAL-EFFECTIVE-TODAY-DAY-T+0 using Fri Dec 18 last-traded price = COMPOUND-SHOCK DAY** — **FTSE-RUSSELL-HSC-REMOVAL-PARALLEL-EFFECTIVE-TODAY + MEDC+BRPT-FTSE-GLOBAL-INDICES-REMOVAL-EFFECTIVE-TODAY** — MSCI-STANDALONE-Day-T+67 — MSCI-NOV-11-BINARY-RESOLVED-STATUS-QUO-Day-T+40 — DQG-Day-218-outage-persists — NOV-CPI-3.01%-DOVISH-Day-T+20 — AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+10 — US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+17 — FRI-DEC-18-IHSG-RECONCILE-PENDING-cluster-split-5,114.57-vs-5,191.50 — FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-criterion-d-STRUCTURAL-RESET-Day-T+10-absorption + FRI-DEC-18-SESI-I-ASING-SELL-Rp-134.79B-sesi-II-reconcile-PENDING — 132ND CONSECUTIVE ZERO-DAILY-P&L SESSION TARGET)
+
+### Global Overnight (Fri Dec 18 US + Fri sesi II Asia-reconcile pending at 07:00 WIB fire)
+
+| Market | Close (Fri Dec 18) | Change | Note |
+|--------|--------------------|--------|------|
+| S&P 500 | 7,301.33 | +1.44% | 3rd straight rally; weekly +3.3%; quadruple witching largest-on-record options expiry |
+| Nasdaq Comp | 24,888.18 | +1.9% | weekly +5.5%; moved out of correction territory; chip-rally-led |
+| Dow Jones | 49,575 | +1.2% | 26/30 constituents higher |
+| VIX | n/a | lowest since Oct 29 | risk-on bias |
+| Nikkei 225 | ~60,414 (undated cluster) | n/a | Fri sesi II reconcile PENDING; AP-syndicated level unverified |
+| Hang Seng | ~21,969 (undated cluster) | n/a | Fri sesi II reconcile PENDING |
+| Shanghai Composite | ~3,610 (undated cluster) | n/a | Fri sesi II reconcile PENDING |
+
+Sources: [pro.thestreet.com](https://pro.thestreet.com/stock-market-today/every-sp-500-sector-rises-as-the-index-heads-for-its-best-three-day-run-since-april-2025), [finviz.com](https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins), [lanacion.com.ar](https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/)
+
+### Macro Snapshot
+
+| Indicator | Value | Change | Note |
+|-----------|-------|--------|------|
+| IHSG Fri Dec 18 CLOSE | **cluster-split 5,114.57 Bisnis vs 5,191.50 Databoks/CNBC/Metro/Pasardana** | +1.05% (Bisnis) vs +2.57% (majority) | 4-source Databoks+CNBC+Metro+Pasardana cluster converges 5,191.50 (+2.57%); Bisnis lone outlier 5,114.57; co-canonical spread ~1.5% within ≤4% DQG-Day-218 band; safe-lower mark = 5,114.57 Bisnis (lowest of ≥3-source verified cluster) |
+| IDR/USD (Fri Dec 18 spot) | 18,404.5 | -0.11% vs Thu 18,425 | Jisdor Fri Dec 18 NOT surfaced at 07:00 WIB fire; Fri Dec 11 Jisdor 18,423 carry; Mon Dec 14 spot 18,433 — Stage 5 >18,050 PIERCED Day-50 continuation |
+| Indo 10Y SUN yield | 8.013% (Dec 11 last known; Fri Dec 18 PENDING) | +0.5bp | +182bp YTD; Bloomberg Technoz menuju 8.2% trajectory |
+| US 10Y yield | 4.93% (Dec 10 last known) | — | Fri Dec 18 PENDING reconcile |
+| Indo-US spread | ~310bp | | wider vs Nov ~298bp |
+| Newcastle coal (USD/t) | $153-160 | surging | Wood Mac Dec 2026 avg $153; Crux Investor Dec 15 $160.65 (highest since Sep-23); sector EXITED mechanical SKIP persists |
+| CPO palm oil | reconcile PENDING | — | Dec 18 data not surfaced |
+| LME nickel (USD/t) | $15,547 Dec reading | fade-deepening carry | MDKA/ANTM/INCO/NCKL headwind-worst-case sustained + Prabowo-70% directive overlay |
+| Brent crude | $90-92 band Day-43 sustained | — | COGS-RELIEF continuation; no new buy-activation under crisis-track gate |
+
+Sources: [databoks.katadata.co.id](https://databoks.katadata.co.id/en/market/statistics/6b24fe02168d3/after-a-week-of-declines-ihsg-rises-257-friday-december-18-2026), [cnbcindonesia.com](https://www.cnbcindonesia.com/market/20261218162102-17-795456/ihsg-ditutup-menguat-257-ke-level-5191), [market.bisnis.com Bisnis outlier](https://market.bisnis.com/read/20261218/7/2030740/ihsg-ditutup-menguat-ke-5114-saham-bbca-dan-bbri-melonjak-lebih-dari-6), [databoks.katadata.co.id IDR 18,404.5](https://databoks.katadata.co.id/en/market/statistics/32ec67c22c32882/rupiah-exchange-rate-strengthens-to-idr-184045-per-us-dollar-friday-18-december-2026), [woodmac.com](https://www.woodmac.com/reports/coal-global-thermal-short-term-outlook-december-2026-150532384/), [cruxinvestor.com](https://www.cruxinvestor.com/posts/record-coal-demand-lets-exporters-charge-more-as-output-falls-2-4)
+
+### Flow & Positioning
+
+| Metric | Value | Note |
+|--------|-------|------|
+| Foreign net buy/sell Fri Dec 18 sesi I | **Rp -134.79B net SELL** | Indikatorbisnis sesi I report; small net-sell despite IHSG +2.10% sesi I technical rebound |
+| Fri Dec 18 sesi II reconcile | PENDING at 07:00 WIB fire | foreign flow full-session reconcile deferred to subsequent sessions |
+| Foreign flow streak | criterion (d) STRUCTURAL RESET 0.50-0.75/5 | Fri Dec 11 jumbo Rp 2.85T net-sell structural reset Day-T+10 absorption; 2+ consec net-BUY DE-ACTIVATION criterion STRUCTURALLY unreachable near-term under HAWKISH-HIKE-DOUBLE + USD-strength overlay |
+| Fri Dec 18 sesi I top foreign BUY | ASII +Rp 32.1B, TLKM +Rp 30.2B, AADI +Rp 18.1B | Kiwoom Sekuritas data; defensive-rotation signal |
+| Fri Dec 18 sesi I top foreign SELL | BBRI -Rp 116.7B, BREN -Rp 87.3B, BBNI -Rp 59B | big-4 banks ex-BBCA cluster-sold despite banking sector rally |
+| Bank Indonesia foreign reserves | not refreshed | Nov reading persists |
+
+Sources: [investortrust.id](https://investortrust.id/market/125503/foreign-net-selling-in-indonesian-stocks-tops-57-billion-as-market-cap-halves-to-477-billion), [market.bisnis.com asing buruan](https://market.bisnis.com/read/20261218/7/2030619/saham-asii-aadi-tlkm-jadi-buruan-investor-asing-di-tengah-pelemahan-ihsg)
+
+### Sector Momentum
+
+| Sector | Trend | Key Driver | Watchlist Ticker |
+|--------|-------|------------|------------------|
+| Banking | Fri Dec 18 **SHARP RALLY-DAY** post-BI-HIKE-6.25% absorption Day-T+2; BBCA +6.70% / BBRI +6.29% / BMRI +3.46% catalyst-track candidates re-emerge but foreign cluster-SOLD BBRI/BBNI | BI rate 6.25% (+150bp YTD); NIM-compression DEEPENED; property/auto-loan DEEP-headwind | BBCA |
+| Coal / Energy | Newcastle $153-160 surge; sector EXITED mechanical-SKIP carry (2 consec coal-sector losses pre-trial-H1 exit rule) | HBA Dec-II US$136.48; Winter restocking NE-Asia | SKIP (sector-EXITED) |
+| Nickel / Mining | DOWNTREND; LME $15,547 fade-deepening; Prabowo-70% mining-profit overlay Day-T+34 | LME; smelter policy; Prabowo-70% directive | MDKA/ANTM/INCO/NCKL (all WATCH, gate-blocked) |
+| CPO / Agri | Partial-relief carry Day-66 (MYR 4,398 Oct 13 rally); Fri Dec 18 CPO reconcile PENDING | Palm oil; Ramadan Mar-Apr-27 forward | AALI/LSIP WATCH |
+| Property | DEEP-HEADWIND under BI-HIKE-6.25% + property/auto-loan transmission | BI rate 6.25%; pre-sales headwind | BSDE/CTRA/SMRA/PWON SKIP |
+| Consumer | Mixed; CPI 3.01% DOVISH Day-T+20 softening; IDR Stage-5 headwind on imported COGS | CPI 3.01%; IDR Stage-5 | UNVR/ICBP/INDF WATCH |
+| Telco | TLKM Rp 2,080 (Dec 17 -2.80%); Dec 16 top-laggard; defensive-value candidate pre-Fri Dec 18 bank-led rebound | ARPU; subscribers; defensive-rotation | TLKM WATCH |
+| Infrastructure | JSMR EGM Day-T+26 outcome-reconcile window; construction sector DEEP under Wk 33 WSKT/WIKA defaults carry | Govt spending; SOE restructuring | JSMR WATCH; WSKT/PTPP SKIP |
+
+### Corporate Calendar Today + This Week
+
+| Event | Ticker | Time | Expected Impact |
+|-------|--------|------|-----------------|
+| **S&P-DJI HSC concentrated-ownership-removal EFFECTIVE Day-T+0** | ~300+ HSC-flagged Indonesian stocks | Mon Dec 21 open | Passive outflow absorption; benchmark price = Fri Dec 18 last-traded; MSCI-STANDALONE-overlay + accessibility criterion (c) counter STILL BLOCKED pending absorption outcome |
+| **FTSE Russell HSC-parallel removal + MEDC + BRPT from global indices EFFECTIVE Day-T+0** | MEDC, BRPT, 14 HSC-flagged + others | Mon Dec 21 open | Compound-shock-day alongside S&P-DJI; Indonesia FTSE Russell watch-list removed Dec 2026 review partial-positive countersignal |
+| BI-HIKE-6.25% Day-T+5 absorption window | — | week | NIM-compression transmission continues; property/auto-loan headwind compounds |
+| FOMC-Warsh-HAWKISH-HIKE Day-T+12 absorption | — | week | USD-strength overlay continuation |
+| BAIK dividend payment | BAIK | Tue Dec 22 | ex-date Dec 3 absorbed; mechanical |
+| BLES dividend payment | BLES | Wed Dec 23 | ex-date Dec 11 absorbed; mechanical |
+| ADRO interim-dividend payment Rp 223.30/share USD 350M | ADRO | Wed Dec 23 (paling-telat) | coal-sector-EXITED mechanical SKIP; cash arrives but no re-entry |
+| Christmas holiday | BEI | Thu Dec 25 (likely half-day/early-close) | reduced liquidity risk |
+
+Sources: [newsquawk.com HSC T-0](https://www.newsquawk.com/headlines/sp-dow-jones-indices-to-delete-securities-identified-by-indonesian-authorities-under-new-high-shareholding-concentration-framework-effective-december-21st), [indonesiabusinesspost.com S&P-DJI](https://indonesiabusinesspost.com/7971/markets-and-finance/s-p-dji-to-remove-indonesian-stocks-with-concentrated-ownership-from-its-indexes), [indonesiabusinesspost.com FTSE-MEDC-BRPT](https://indonesiabusinesspost.com/8016/markets-and-finance/ftse-russell-to-remove-medco-energi-and-barito-pacific-from-two-global-indices)
+
+### Watchlist Scan — All 50 Tickers (DQG-Day-218 outage carry; prices below from Fri Dec 18 WebSearch surface or last-known carry; multi-source cluster verification per candidate)
+
+| # | Ticker | Sector | Price (Fri Dec 18) | Day% | Score | Key Catalyst / Note | Status |
+|---|--------|--------|-------|------|-------|---------------------|--------|
+| 1 | BBCA | Banking | 5,975 (+6.70% Fri) — Bisnis+Kontan+Pusatdata 3-source cluster | +6.70% | **6** | Lone big-4 Fri +6.70% leader; catalyst-track RE-ACTIVATED post-BI-HIKE-absorption technical-rebound; BBCA LQ45-mega-cap defensive-track-candidate but P/E 10Y σ numeric verification BLOCKED under DQG-Day-218 (no-fabrication-rule); foreign flow on BBCA specifically Fri NOT confirmed (big-4 ex-BBCA sold BBRI-Rp116.7B + BBNI-Rp59B) | **WATCH** — gate pre-blocks; HSC-removal-Day-T+0 compound-shock reinforces |
+| 2 | BBRI | Banking | 3,040 (+6.29% Fri) | +6.29% | 5 | Fri rally headline but foreign sold Rp 116.7B net sesi I — technical rebound not foreign-validated; NIM-compression + property/auto-loan transmission DEEPENED | SKIP |
+| 3 | BMRI | Banking | 3,890 (+3.46% Fri) | +3.46% | 5 | Fri rally lagged BBCA/BBRI; BI-HIKE NIM-compression Day-T+5 transmission; no foreign-flow confirmation | SKIP |
+| 4 | BBNI | Banking | n/a Fri reconcile; foreign sold Rp 59B | n/a | 4 | foreign sold sesi I; BI-HIKE transmission; property-loan concentration headwind | SKIP |
+| 5 | BNGA | Banking | n/a | n/a | 4 | ex-dividen cycle absorbed Dec; small-cap thin ADV | SKIP |
+| 6 | NISP | Banking | n/a | n/a | 3 | thin liquidity; no catalyst | SKIP |
+| 7 | BBTN | Banking | n/a | n/a | 3 | property/mortgage concentration DEEP-headwind under BI-HIKE-6.25% | SKIP |
+| 8 | ADRO | Coal | n/a; coal sector-EXITED | n/a | 2 | sector-EXITED mechanical SKIP; interim dividend Rp 223.30 due pay Wed Dec 23 (cash-only, no re-entry) | SKIP (sector-EXITED) |
+| 9 | ITMG | Coal | n/a | n/a | 3 | coal $153-160 surge price-relief but sector-EXITED rule overrides; Q3 net profit +24.77% YoY | SKIP (sector-EXITED) |
+| 10 | PTBA | Coal | n/a | n/a | 3 | coal-surge beneficiary; MIND-ID member; sector-EXITED | SKIP (sector-EXITED) |
+| 11 | BUMI | Coal | n/a | n/a | 2 | highly-leveraged coal; sector-EXITED | SKIP (sector-EXITED) |
+| 12 | HRUM | Coal | n/a | n/a | 2 | nickel-overlay + coal; sector-EXITED | SKIP (sector-EXITED) |
+| 13 | MEDC | Energy | n/a | n/a | 2 | **FTSE Russell REMOVAL EFFECTIVE TODAY from 2 global indices — compound-shock passive-outflow** | SKIP (removal-active-shock) |
+| 14 | PGAS | Gas | n/a | n/a | 3 | gas monopoly; Brent $90-92 band COGS-RELIEF; no catalyst | SKIP |
+| 15 | ANTM | Nickel | n/a | n/a | 3 | LME nickel $15.5k fade-deepening + Prabowo-70% directive overlay DEEP | SKIP |
+| 16 | INCO | Nickel | n/a | n/a | 3 | same as ANTM; production-cost pressure | SKIP |
+| 17 | MDKA | Nickel | n/a | n/a | 3 | nickel + copper diversification but headwind dominant | SKIP |
+| 18 | NCKL | Nickel | n/a | n/a | 3 | thin; LQ45 removed Nov 18 rebalance | SKIP |
+| 19 | MBMA | Nickel | n/a | n/a | 2 | headwind | SKIP |
+| 20 | TINS | Tin | n/a | n/a | 2 | tin niche; no catalyst | SKIP |
+| 21 | UNVR | Consumer | ~1,565 (Dec 14 last known) | n/a | 4 | ex-dividen Dec 14 absorbed; FY-end consumer defensive candidate; IDR-Stage-5 imported-COGS headwind | SKIP |
+| 22 | ICBP | Consumer | n/a; top-10 foreign-buy Dec 17 +Rp 13.5B | n/a | 4 | foreign-accumulation small-signal; CPO cost-exposure; Fri rebound unverified | SKIP |
+| 23 | INDF | Consumer | n/a | n/a | 3 | mixed; CPO; consumer-defensive | SKIP |
+| 24 | MYOR | Consumer | n/a | n/a | 3 | export-exposure IDR-Stage-5 tailwind partial; no catalyst | SKIP |
+| 25 | SIDO | Consumer | n/a | n/a | 3 | herbal-defensive; thin | SKIP |
+| 26 | TLKM | Telco | 2,080 (Dec 17 -2.80%) | n/a Fri | 4 | Dec 16 top-laggard -10.99% contribution; defensive-value candidate at Rp 2,080 but Fri foreign +Rp 30.2B accumulation; defensive-track-candidate but P/E 10Y σ unverified | WATCH — gate pre-blocks |
+| 27 | EXCL | Telco | n/a | n/a | 3 | post-SMFR merger absorption; no catalyst | SKIP |
+| 28 | ISAT | Telco | n/a; Dec 17 open +strong (Bisnis GOTO+AMMN+ISAT melaju) | n/a | 4 | Dec 17 melaju open; 5G-rollout potential | WATCH |
+| 29 | MTEL | Tower | n/a | n/a | 3 | tower-defensive; no catalyst | SKIP |
+| 30 | TOWR | Tower | n/a | n/a | 3 | tower-defensive; no catalyst | SKIP |
+| 31 | BSDE | Property | n/a | n/a | 2 | BI-HIKE DEEP-headwind | SKIP |
+| 32 | CTRA | Property | n/a | n/a | 2 | BI-HIKE DEEP-headwind | SKIP |
+| 33 | SMRA | Property | n/a | n/a | 2 | BI-HIKE DEEP-headwind | SKIP |
+| 34 | PWON | Property | n/a | n/a | 2 | BI-HIKE DEEP-headwind + LQ45 ADDED Nov 18 absorption | SKIP |
+| 35 | GOTO | Tech | +4.35% Fri (Rp ~24-25 range) | +4.35% | 4 | #2 gainer LQ45 Fri; thin cost-base; speculative; momentum-only | SKIP |
+| 36 | BUKA | Tech | n/a | n/a | 3 | e-commerce; Analyst-UNVR-BUKA Jagoan Dec 14 | SKIP |
+| 37 | EMTK | Tech/Media | n/a | n/a | 3 | media conglomerate; thin | SKIP |
+| 38 | ASII | Auto/Industrial | ~5,675 (Dec 8 last; Dec 16 -6.03%) | n/a Fri | 5 | Fri Dec 18 sesi I foreign +Rp 32.1B top-accumulator; auto-financing BI-HIKE headwind; UNTR-subsidiary coal-exposure sector-exit; mixed | WATCH |
+| 39 | UNTR | Heavy Eq | n/a | n/a | 3 | coal-exposure sector-exit; ASII-subsidiary | SKIP |
+| 40 | AKRA | Distribution | n/a | n/a | 3 | fuel + chemicals distribution; cyclical | SKIP |
+| 41 | AALI | Plantation | n/a | n/a | 3 | CPO MYR 4,398 partial-relief Day-66 carry | SKIP |
+| 42 | LSIP | Plantation | n/a | n/a | 3 | CPO partial-relief | SKIP |
+| 43 | JSMR | Infra | n/a | n/a | 3 | JSMR EGM T+26 reconcile pending | WATCH |
+| 44 | WSKT | Construction | n/a | n/a | 2 | SOE-construction crisis carry | SKIP |
+| 45 | PTPP | Construction | n/a | n/a | 2 | SOE-construction crisis carry | SKIP |
+| 46 | ADHI | Construction | n/a | n/a | 2 | SOE-construction crisis carry | SKIP |
+| 47 | KLBF | Healthcare | n/a; MISTAKES.md 2026-07-06 hard-cut -21% Day-71 carry — Day-150 SINCE | n/a | 3 | defensive-pharma; no catalyst; MISTAKES-pattern avoid | SKIP |
+| 48 | MIKA | Healthcare | n/a | n/a | 3 | hospital-defensive; no catalyst | SKIP |
+| 49 | SMGR | Cement | n/a | n/a | 2 | cement oversupply + BI-HIKE infra-headwind | SKIP |
+| 50 | INTP | Cement | n/a | n/a | 2 | cement oversupply + BI-HIKE infra-headwind | SKIP |
+
+**Summary:** 50 tickers screened. 1 candidate scored ≥6: BBCA 6/10. 6 WATCH-tagged candidates (BBCA, TLKM, ISAT, ASII, JSMR). 43 SKIP.
+
+---
+
+### Top Candidates (score ≥ 6, deep-dive required)
+
+#### 1. BBCA — Big-4 lone-leader Fri Dec 18 +6.70% defensive-rotation technical-rebound; catalyst-track RE-ACTIVATED but gate pre-blocks
+
+**Fundamental case:**
+- Thesis sentence 1: BBCA is Indonesia's largest private bank by market cap (~IDR 780T at Rp 5,975 Fri close), structurally the safest Big-4 franchise with consistently lowest NPLs (~2.0-2.3%), highest CASA ratio (~75%), and most defensive deposit franchise through rate cycles. Fri Dec 18 +6.70% leader-of-LQ45 while BBRI/BBNI were foreign-net-sold suggests selective defensive-rotation back into BBCA post-BI-HIKE-absorption.
+- Thesis sentence 2: BI-HIKE-6.25% Day-T+5 NIM-compression transmission is thesis-adverse but BBCA structurally lowest-affected big-4 (CASA-heavy funding base; minimal wholesale-funding exposure); Fri rally may be absorption-complete signal. However, foreign flow Fri sesi I specifically did NOT confirm BBCA re-accumulation at scale (ex-BBCA clustered sells BBRI/BBNI).
+- Valuation: numeric P/E / P/B vs 10Y σ VERIFICATION BLOCKED under DQG-Day-218 outage (no numeric fabrication per Hard Rule 2026-07-17). WebSearch Fri Dec 18 LQ45 PER-list cites BBCA PER as among highest in LQ45 = defensive-premium already-priced; defensive-track upgrade structurally blocked.
+- Catalyst: Fri Dec 18 technical-rebound-leader post-BI-HIKE absorption + S&P-DJI HSC-removal effective Mon Dec 21 passive-flow consolidation (BBCA is NOT HSC-flagged, so may ABSORB inflows redirected from HSC-deleted names = partial positive countersignal).
+- Analyst view: not refreshed Fri Dec 18; prior street consensus targets Rp 6,500-7,500 pre-HIKE cycle; post-HIKE revisions pending.
+- Insider activity: not refreshed; none disclosed Fri.
+
+**Technical context:**
+- Price: Rp 5,975 Fri close (per Bisnis+Kontan+Pusatdata 3-source cluster) | 50-day MA: unverified under DQG-Day-218 | 200-day MA: unverified
+- Volume: Fri rally-volume strong per gainer headline; 20-day avg unverified
+- Support: Rp 5,600 (Dec 17 close); Rp 5,500 psychological
+- Resistance: Rp 6,100-6,200 (prior pre-HIKE consolidation band)
+- Trend: Fri +6.70% one-day technical-rebound within structural down-channel since Oct peak; single-session not yet trend-reversal
+
+**Trade plan (hypothetical — gate-blocked):**
+- Entry: Rp 5,975 (Fri close) | Hard-cut: Rp 5,556 (-7%) | Target: Rp 6,500 (+8.8%)
+- R:R ratio: ~1.25:1 — **BELOW required 2:1 minimum entry-checklist #4** → trade-plan FAIL even if gate not binding
+- Position size: N/A (gate-blocked; would-be defensive-track max 10% equity = Rp 971M)
+- **Conviction: SKIP — gate pre-blocks; R:R fails 2:1 minimum; defensive-track upgrade fails numeric-valuation-check under DQG-Day-218**
+- ADV: not verifiable under DQG-outage; BBCA historical ~15-25M shares/day
+- **Pre-mortem:** HSC-removal Day-T+0 compound-shock produces broad-based selling absorption; Fri +6.70% reverses toward Rp 5,600; BI-HIKE-NIM-compression Q4-earnings Jan-Feb 2027 disappoints street
+- **Intermediate -4% pain:** would hit Rp 5,736 — cover immediately (thesis-rebound invalidated)
+
+---
+
+### Held Position Updates
+
+- **(none)** — 36th consecutive zero-position week target Day 1 OPEN. 132nd consecutive 0.00% daily P&L session target. No position-specific thesis/stop/news to evaluate.
+
+### Macro Regime Assessment
+
+**Regime: DEFENSIVE — INTENSIFIED — CASCADE-INFLECTION-CONFIRMED-Day-150** (regime label from MACRO-REGIME.md Wk 35 close carries forward; Wk 36 Mon Dec 21 OPEN updates below)
+
+**Wk 36 Day 1 updates layered on Wk 35 close carry:**
+- **S&P-DJI HSC-removal EFFECTIVE Day-T+0 Mon Dec 21 (TODAY)** = compound-shock day using Fri Dec 18 last-traded as removal-benchmark price; passive-outflow absorption unfolds through Mon-Wed; BBCA/BBRI/BMRI are NOT HSC-flagged so may benefit from forced-flow redirection (partial positive countersignal to broad-market shock)
+- **FTSE Russell parallel-HSC removal + MEDC + BRPT from 2 FTSE global indices EFFECTIVE Day-T+0 TODAY** compound-shock; partial-positive countersignal: FTSE REMOVED Indonesia from watch-list Dec 2026 review (deferred downgrade risk)
+- **BI-HIKE-6.25% Day-T+5 absorption** continues; Fri Dec 18 banking +6% cluster rally suggests NIM-absorption-complete technical-signal (preliminary); Wk 36 Mon-Fri transmission trajectory to Q4 earnings-release Jan-Feb 2027
+- **Fri Dec 18 IHSG +2.57% technical-rebound** NOT yet DE-ACTIVATION-criteria-satisfying; criterion (c) MSCI Info-Flow / S&P-DJI accessibility NEUTRAL-or-better requires HSC-absorption-complete (minimum 3-5 session post-effective), not Day-T+0 open
+- **IDR 18,404.5 Fri Dec 18 strengthen-marginal** = Stage 5 pierced Day-50 continuation; sub-17,750 criterion (a) 3-of-3 reversal STRUCTURALLY IMPOSSIBLE near-term under HAWKISH-HIKE-DOUBLE + USD-strength overlay + Prabowo-70%-mining-profit countersignal
+- **Foreign flow criterion (d):** Fri Dec 18 sesi I -Rp 134.79B small-sell + Fri Dec 11 jumbo -Rp 2.85T structural reset Day-T+10 absorption continuing — criterion (d) remains at 0.50-0.75/5 with no near-term 2+ consec net-BUY re-arm path visible
+- **Crisis-track engagement gate DE-ACTIVATION criteria scorecard Mon Dec 21 OPEN:**
+  - (a) IDR sub-17,750 3-of-3: **0.0/1 FAIL** — 18,404.5 Fri + Stage 5 Day-50 continuation
+  - (b) Multi-source cluster ≤4% co-canonical (DQG-Day-218): **0.75/1 PARTIAL** — Fri IHSG cluster-split 5,114 vs 5,191 = ~1.5% within ≤4% co-canonical band but above canonical 2% = partial-satisfaction only
+  - (c) MSCI Info-Flow / S&P-DJI accessibility NEUTRAL-or-better: **0.0/1 FAIL** — HSC-removal effective TODAY Day-T+0, absorption unfolds not complete
+  - (d) Foreign-flow 2+ consec net-BUY: **0.25/1 PARTIAL-FAIL** — Fri Dec 11 jumbo reset Day-T+10; Fri Dec 18 sesi I small-sell; no net-BUY session Wk 35
+  - (e) R:R ≥2:1 at fresh cluster mark: **N/A pending (a)+(c)+(d)**
+  - **Aggregate: 1.0/5 vs 5.0/5 DE-ACTIVATION-required → gap 4.0/5 STILL BINDING** (compound-shock Day-T+0 reinforces (c) blockage)
+
+**Trading implication Wk 36 Day 1 OPEN:** Universal-SKIP mechanical discipline continues. 36th consecutive 0/3 BUY-slot week trajectory under crisis-track engagement gate FURTHER-ESCALATED STILL-BINDING. Fri Dec 18 banking-rally +6% cluster is single-session technical-rebound insufficient for gate-reversal (criteria (c)+(d) structurally blocking). Zero new BUY entries regardless of catalyst strength or 15-check buy-side gate outcome. Continue 0% deployed / 100% cash defensive posture.
+
+### Flagged Risks
+
+- **S&P-DJI HSC concentrated-ownership-removal EFFECTIVE TODAY Day-T+0 compound-shock:** ~300+ HSC-flagged Indonesian stocks removed from S&P DJI indices using Fri Dec 18 last-traded as benchmark; passive-outflow absorption across Mon-Wed; broad-market spillover-sell risk even on non-HSC names; countersignal: non-HSC big-caps (BBCA/BBRI/BMRI/TLKM/ASII) may ABSORB flow redirection
+- **FTSE Russell parallel HSC-removal + MEDC + BRPT from 2 FTSE global indices EFFECTIVE TODAY Day-T+0:** compound-shock-day double-event; MEDC/BRPT specific-name passive-outflow risk
+- **BI-HIKE-6.25% Day-T+5 NIM-compression transmission:** property/auto-loan banking sub-sector DEEP-headwind through Q4 earnings release Jan-Feb 2027; big-4 NIM compression Q4 could surprise negatively
+- **IDR Stage-5 pierced Day-50 persistence:** sub-17,750 criterion (a) structurally impossible near-term under HAWKISH-HIKE-DOUBLE + USD-strength + Prabowo-70% overlay
+- **DQG-Day-218 outage carry:** yfinance 403-blocked + GoAPI unset = no numeric P/E / P/B / 10Y σ verifiable for defensive-track upgrades; co-canonical ≤4% multi-source cluster discipline required; Fri Dec 18 IHSG 1.5% cluster-split within band
+- **Christmas/New-Year holiday thin-liquidity:** reduced ADV + settlement + half-day/early-close risk through Thu Dec 25 + Thu Jan 1
+- **Fri Dec 11 jumbo asing-kabur Rp 2.85T Day-T+10 absorption:** foreign-flow criterion (d) structural reset with no near-term re-arm path visible
+
+### Plan for /market-open (09:15 WIB)
+
+- [ ] **UNIVERSAL SKIP** — no new BUY entries. Mechanical discipline under crisis-track engagement gate FURTHER-ESCALATED STILL-BINDING Mon Dec 21 OPEN (aggregate 1.0/5 vs 5.0/5 DE-ACTIVATION-required; gap 4.0/5 STILL BINDING; compound-shock-Day-T+0 reinforces (c))
+- [ ] Verify `broker.sh portfolio` reconciles to Fri Dec 18 EOD snapshot (equity IDR 9,716,207,500 / cash IDR 9,716,207,500 / 0 positions / realised -294,172,500 / unrealised 0)
+- [ ] No-action notification per market-open mandated-format if universal-SKIP persists
+- [ ] Monitor HSC-removal Day-T+0 open-session passive-outflow absorption on non-HSC big-caps (BBCA/BBRI/BMRI/TLKM/ASII) — defensive-rotation evidence binary for Wk 36 forward
+- [ ] Track Fri Dec 18 sesi II IHSG reconcile (Databoks 5,191.50 majority vs Bisnis 5,114.57 outlier) — multi-source ≥3-source freshest-timestamp DQG-Day-218 co-canonical verification
+- [ ] Watch IDR Jisdor Mon Dec 21 release (Fri Dec 18 Jisdor not surfaced at fire; expected sub-18,450 path to confirm strengthen-marginal continuation vs Stage 5 Day-51 extension)
+
+---
