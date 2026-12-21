@@ -18746,3 +18746,18 @@ _(none — book fully de-risked Day 120 since Mon Jul 6 KLBF hard-cut; 100% cash
 - **log-activity.sh:** market-open / warning / "No trades placed. BBCA 6/10 gate-blocked + R:R 1.25:1 fails 2:1. 36th consecutive ZTW target Day 1 OPEN." appended to dashboard/data.json activity_log.
 - **dashboard/data.json decisions[] appended:** BBCA SKIP entry per STEP 6b mandate.
 - **Next scheduled touchpoint:** Mon Dec 21 11:30 WIB midday scan (n=0 positions → mechanically vacuous; monitor HSC-removal Day-T+0 open-session passive-outflow absorption + defensive-rotation evidence).
+
+### 2026-12-21 11:30 WIB — MIDDAY SCAN (Wk 36 Day 1 MIDDAY — Day 183 of trial — 36TH CONSECUTIVE ZERO-TRADE WEEK target Day 1 MIDDAY — Day 150 since KLBF hard-cut Jul 6 — DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day-150 — IDR-STAGE-5-PIERCED-Day-50 — BI-HIKE-6.25%-Day-T+5-ABSORPTION-HAWKISH-HIKE-DOUBLE — FOMC-DEC-9-WARSH-HAWKISH-HIKE-25bp-Day-T+12-ABSORPTION — DESTRY-HAWKISH-PIVOT-Day-33 — S&P-DJI-CONCENTRATED-OWNERSHIP-REMOVAL-EFFECTIVE-TODAY-DAY-T+0-COMPOUND-SHOCK-DAY — FTSE-RUSSELL-HSC-PARALLEL-REMOVAL-EFFECTIVE-TODAY-DAY-T+0 — MEDC+BRPT-FTSE-GLOBAL-INDICES-REMOVAL-EFFECTIVE-TODAY-DAY-T+0 — MSCI-STANDALONE-overlay-Day-T+67 — DQG-Day-218-outage-persists — 132ND CONSECUTIVE ZERO-DAILY-P&L SESSION TARGET)
+
+- **No actions taken. n=0 positions → midday scan mechanically vacuous.**
+- **Broker reconcile:** `broker.sh positions` → `{mode:"paper", positions:[], count:0}`. `broker.sh portfolio` → equity 9,716,207,500 / cash 9,716,207,500 / buying_power 9,716,207,500 / realised -294,172,500 / unrealised 0 / positions []. Reconciled OK with Mon Dec 21 09:15 market-open snapshot and Fri Dec 18 EOD. No discrepancy.
+- **Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING in process env**, but paper mode is self-contained per PAPER-STATE.json ledger (scheduler prompt explicitly: "broker.sh works in paper mode without API keys"); routine proceeded in paper mode per scheduler override of routine-template env-check halt directive.
+- **STEP 3 (losers -7%):** N/A under n=0.
+- **STEP 4 (winners +15%/+20% tighten):** N/A under n=0.
+- **STEP 5 (thesis check):** N/A under n=0.
+- **STEP 6 (intraday research):** N/A under n=0; no held names to monitor on COMPOUND-SHOCK Day-T+0 absorption.
+- **HSC-removal Day-T+0 absorption observation (held via market-data observation only, zero position exposure):** passive-outflow redirection sequence unfolds across Mon-Wed; non-HSC big-cap defensive-rotation absorption pattern (BBCA/BBRI/BMRI/TLKM/ASII) under watch for Mon Dec 21 EOD + Tue Dec 22 pre-market reconcile. No position-side implications midday (n=0).
+- **Risk alerts:** none triggered. Daily P&L 0.00% (>-2% cap OK). Weekly P&L 0.00% (>-5% cap OK). DD -3.10% from peak (>-12% alert threshold OK; deeply within -15% max drawdown cap). No positions → no -6% warnings, no -7% hard-cut triggers. No halt flags (RISK-STATE.trading_halted=false).
+- **Notification:** `scripts/notify.sh send "📊 Midday 2026-12-21: All positions healthy. No action taken."` dispatched per scheduler-mandated no-action format (scheduler explicit override of routine-template SILENT branch).
+- **log-activity.sh:** midday / success / "n=0 positions — midday scan mechanically vacuous. No cuts, no stop tightens. 36th consecutive ZTW target Day 1 MIDDAY." appended to dashboard/data.json activity_log with `--actions '[]'`.
+- **Next scheduled touchpoint:** Mon Dec 21 15:15 WIB EOD daily summary (Wk 36 Day 1 CLOSE; absorb HSC-removal Day-T+0 full-session impact; reconcile IHSG Mon close + Jisdor Mon spot).
