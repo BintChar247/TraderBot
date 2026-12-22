@@ -2940,6 +2940,23 @@
       "positions_count": 0,
       "trades_today": 0,
       "trades_this_week": 0
+    },
+    {
+      "date": "2026-12-22",
+      "day_label": "Day 184 \u2014 Wk 36 Day 2 CLOSE \u2014 Q4-2026-Week-13-Day-2 \u2014 36TH CONSECUTIVE ZERO-TRADE WEEK target Day 2 CLOSE \u2014 Day 151 since KLBF hard-cut Jul 6 \u2014 133 consecutive sessions 0.00% daily P&L \u2014 Destry-HAWKISH-PIVOT-Day-34 \u2014 IDR-Stage-5-pierced-Day-51 \u2014 MSCI-STANDALONE-Day-T+68 \u2014 DQG-Day-219 \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-TO-4.00-4.25%-Day-T+13-ABSORPTION \u2014 BI-HIKE-6.25%-DAY-T+6-ABSORPTION-HAWKISH-HIKE-DOUBLE \u2014 NOV-CPI-3.01%-DOVISH-Day-T+21 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+11 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+18 \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-STRUCTURAL-RESET-Day-T+11 \u2014 S&P-DJI-HSC-REMOVAL + FTSE-RUSSELL-HSC + MEDC + BRPT FTSE-GLOBAL-INDICES-REMOVAL-COMPOUND-SHOCK-DAY-T+1-ABSORPTION \u2014 IHSG-MON-DEC-21-SESI-II-PENDING-at-15:15-WIB-fire-sesi-I-5,200.12-provisional-anchor-Day-1-carry \u2014 IHSG-TUE-DEC-22-sesi-II-PENDING-at-15:15-WIB-fire-publication-window-15:00-17:00-WIB-still-live",
+      "portfolio_value": 9716207500,
+      "cash": 9716207500,
+      "daily_pnl_idr": 0,
+      "daily_pnl_pct": 0.0,
+      "cumulative_pnl_pct": -2.84,
+      "ihsg_close": null,
+      "ihsg_close_basis": "Tue Dec 22 2026 sesi II close PENDING at 15:15 WIB fire (publication window 15:00-17:00 WIB still live); sesi I close also not multi-source surfaced in WebSearch at fire time (search index latency). Mon Dec 21 sesi II also remains PENDING from prior EOD carry; sesi I 5,200.12 (+0.17% vs Fri Dec 18 majority 5,191.50) is freshest multi-source anchor. 2-day sesi-II backlog persists (Mon Dec 21 + Tue Dec 22). IHSG daily and alpha for Tue Dec 22 PENDING reconcile; folds into Wed Dec 23 pre-market.",
+      "ihsg_cumulative_pct": -31.88,
+      "alpha_pct": 29.04,
+      "positions_count": 0,
+      "trades_today": 0,
+      "trades_this_week": 0,
+      "notes": "Wk 36 Day 2 CLOSE NO TRADES; 100% cash Day 151 post-KLBF; 133rd consecutive zero daily-P&L session target; crisis-track engagement gate ACTIVATED binding 1.0-1.35/5 vs 5/5 de-arm (gap 3.65-4.0/5 STILL BINDING); COMPOUND-SHOCK Day-T+1 absorption (S&P-DJI + FTSE-Russell HSC-removal + MEDC/BRPT FTSE-Global) unfolding; Mon Dec 21 + Tue Dec 22 sesi II both PENDING \u2014 alpha carry basis Mon sesi I 5,200.12 provisional per Day-1-stale convention; peak equity unchanged 10,026,617,500; drawdown from peak -3.10% (deeply within -15% cap); daily P&L 0.00% (>-2% cap OK); weekly Wk 36 Day 2 0.00% (>-5% cap OK); NO halt triggers; env BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING but paper mode self-contained per scheduler override."
     }
   ],
   "positions": [],
@@ -44994,22 +45011,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-15T08:21:04Z",
-      "routine": "daily-summary",
-      "status": "warning",
-      "summary": "EOD 2026-10-15: IDR 9,716,207,500 (0.00% today). Day 131 Wk 26 Day 4 CLOSE \u2014 26th consecutive zero-trade week Day 4 CLOSE. 0 positions, 100% cash. Trades this week: 0/3. Cum P&L -2.84%; DD -3.10%. IHSG Thu close PENDING + Mon/Tue/Wed also pending = 4-day backlog UNPRECEDENTED trial record. DQG-Day-157 outage persists. Crisis-track gate ACTIVATED 0.75-1.10/5. GOTO EGM T+1 today (vacuous). Notification: Telegram export BLOCKED by auto-mode credential classifier; notify.sh fell back to stdout.",
-      "actions": [
-        {
-          "type": "snapshot",
-          "detail": "Day 131 EOD snapshot committed"
-        },
-        {
-          "type": "notification",
-          "detail": "TELEGRAM env export denied by auto-mode credential classifier; notify.sh stdout fallback used"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-16T00:10:59Z",
       "routine": "pre-market",
       "status": "success",
@@ -49080,6 +49081,18 @@
       "routine": "midday",
       "status": "success",
       "summary": "n=0 positions. 36th consecutive zero-trade week (Wk36 Day 2 MID). Midday scan mechanically vacuous under universal-SKIP crisis-track gate. No cuts, no tightens, no thesis exits."
+    },
+    {
+      "timestamp": "2026-12-22T08:18:56Z",
+      "routine": "daily-summary",
+      "status": "warning",
+      "summary": "EOD Day 184 Wk 36 Day 2 CLOSE: IDR 9,716,207,500 (0.00% today). 133rd consecutive zero-P&L session. Cum. return -2.84%; alpha +29.04pp Day-1-stale carry. 0 positions; 0/3 trades this week. IHSG Tue Dec 22 sesi I+II PENDING at fire (publication window 15:00-17:00 WIB still live); 2-day sesi-II backlog (Mon Dec 21 + Tue Dec 22) carry. COMPOUND-SHOCK (HSC-removal) Day-T+1 absorption. Crisis-track gate 1.35/5 vs 5/5 de-arm BINDING. Telegram notify FAILED (api.telegram.org blocked by agent proxy 403); message logged to stdout only.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 184 EOD snapshot committed; dashboard data.json + RISK-STATE.json + TRADE-LOG.md updated; Telegram notification channel blocked (403) - message not delivered to user phone"
+        }
+      ]
     }
   ],
   "exposure": {
