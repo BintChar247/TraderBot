@@ -44862,6 +44862,15 @@
       "ticker": null,
       "decision": "EOD snapshot filed; 36th consecutive zero-trade week target Day 1 CLOSE on COMPOUND-SHOCK Day-T+0",
       "rationale": "Mechanical universal SKIP under crisis-track engagement gate FURTHER-ESCALATED BINDING (BI-HIKE-6.25% Day T+5 + FOMC-Warsh-HIKE Day T+12 + IDR-Stage-5-Day-50 + Fri Dec 11 asing-kabur Rp 2.85T Day T+10 + Mon Dec 21 asing Rp 246.53B sesi I jual-bersih + S&P-DJI HSC-removal Day-T+0 + FTSE-Russell HSC parallel Day-T+0; aggregate 1.0/5 vs 5.0/5 DE-ACTIVATION; gap 4.0/5 STILL BINDING). 132nd consecutive 0.00% daily P&L session. Alpha carry +29.04pp sesi I provisional (within structural ~+30pp cumulative-alpha moat)."
+    },
+    {
+      "date": "2026-12-22",
+      "time_wib": "07:00",
+      "routine": "pre-market",
+      "ticker": null,
+      "decision": "Pre-market research filed; 36th consecutive zero-trade week target Day 2 PRE; HSC-removal Day-T+1 absorption continuation; crisis-track engagement gate STILL BINDING 1.35/5 vs 5.0/5 (net +0.35 improve via criterion (b) cluster tightening + (c) HSC-absorption-benign emergence)",
+      "rationale": "50-ticker scan complete. 1 candidate scored \u22656: BBCA 6/10 (Fri Dec 18 +6.70% defensive-rotation technical-rebound HELD through Mon Dec 21 benign HSC-absorption; gate pre-blocks + R:R 1.25:1 fails 2:1 minimum). 5 WATCH-tagged: BBCA, TLKM, ISAT, ASII, JSMR. 44 SKIP. Mon Dec 21 IHSG 5,191.83 (+0.01%) reconciles Fri majority 5,191.50 cluster-correct (Bisnis 5,114.57 outlier). IDR Stage-5 Day-51 continuation 18,400 band. DQG-Day-219 outage persists.",
+      "gate_result": "N/A (research only \u2014 no trade placed; mechanical universal SKIP forecast for market-open)"
     }
   ],
   "stats": {
@@ -44928,37 +44937,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 36 Day 1 CLOSE COMPOUND-SHOCK Day-T+0 \u2014 BI-HIKE-6.25% Day T+5 absorption; FOMC-Warsh-HAWKISH-HIKE 25bp to 4.00-4.25% Day T+12 absorption; HAWKISH-HIKE-DOUBLE compound; Fri Dec 11 ASING-KABUR Rp 2.85T structural-reset Day T+10 absorption + Mon Dec 21 sesi I asing Rp 246.53B jual-bersih reinforcement; IDR-Stage-5-pierced-Day-50; S&P-DJI HSC-removal Day-T+0; FTSE Russell parallel HSC + MEDC + BRPT Day-T+0; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-15T00:09:14Z",
-      "routine": "pre-market",
-      "status": "warning",
-      "summary": "Scanned 50 watchlist tickers. 7 candidates scored \u22656: BBRI 7; BBCA/BMRI 6; UNVR/ICBP/INDF 6 \u2193from 7 (BRI Danareksa Oct input-cost PEAK Q4-26-Q1-27); MYOR 6. Nickel sector downgraded (LME 5,547 Oct 8 -7.88% MoM); ALL candidates pre-blocked per crisis-track engagement gate ACTIVATED (IDR 18,069 Day-9+) + DQG Day-157 structural FAIL. 4-day IHSG EOD backlog = new trial record. 26th consecutive zero-trade week Day 4 OPEN.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned"
-        },
-        {
-          "type": "research",
-          "detail": "7 candidates scored \u22656 (ALL pre-blocked)"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 7/10 \u2014 H1 +17.5% YoY Rp 31.18T; PBV 1.48x; BI RDG Oct 20-21 T-5/6 catalyst"
-        },
-        {
-          "type": "research",
-          "ticker": "UNVR",
-          "detail": "score 6/10 \u2193 \u2014 Brent fade partial-offset vs BRI Danareksa input-cost PEAK Q4-26-Q1-27"
-        },
-        {
-          "type": "research",
-          "ticker": "ANTM",
-          "detail": "score 4/10 \u2193 \u2014 LME nickel $15,547 Oct 8 (-7.88% MoM) fresh deterioration"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-15T02:18:46Z",
       "routine": "market-open",
@@ -49041,6 +49019,39 @@
         {
           "type": "research",
           "detail": "Day 183 EOD snapshot committed; cumulative alpha +29.04pp sesi-I provisional vs IHSG ~-32% cumulative moat preservation"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-22T00:07:32Z",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "Scanned 50 tickers. 1 candidate scored \u22656: BBCA 6/10 (Fri +6.70% defensive-rotation technical-rebound held through Mon benign HSC-absorption; gate pre-blocks + R:R 1.25:1 fails 2:1). 5 WATCH (BBCA, TLKM, ISAT, ASII, JSMR). 44 SKIP. Crisis-track gate STILL BINDING 1.35/5 vs 5.0/5 (net +0.35 vs Mon pre-market via criterion (b) cluster-tighten + (c) HSC-absorb-benign). HSC-removal Day-T+1 continuation. 3-day abbreviated week (Thu/Fri Christmas closed).",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned"
+        },
+        {
+          "type": "research",
+          "detail": "1 candidate scored \u22656"
+        },
+        {
+          "type": "research",
+          "ticker": "BBCA",
+          "detail": "score 6/10 \u2014 Fri Dec 18 +6.70% defensive-rotation technical-rebound HELD through Mon Dec 21 benign HSC-absorption; gate pre-blocks + R:R 1.25:1 fails 2:1 minimum"
+        },
+        {
+          "type": "warning",
+          "detail": "DQG-Day-219 outage persists (yfinance 403-blocked + GoAPI unset)"
+        },
+        {
+          "type": "warning",
+          "detail": "IDR Stage-5 Day-51 continuation 18,400 band"
+        },
+        {
+          "type": "warning",
+          "detail": "HSC-removal Day-T+1 absorption continuation Tue-Wed trajectory required for criterion (c) full-neutral"
         }
       ]
     }
