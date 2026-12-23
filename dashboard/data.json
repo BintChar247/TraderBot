@@ -44944,6 +44944,56 @@
         true,
         false
       ]
+    },
+    {
+      "ticker": "BBCA",
+      "action": "SKIP",
+      "date": "2026-12-23",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "score": 4,
+      "thesis": "BBCA Big-4 defensive-franchise highest-quality watchlist lead \u2014 SKIP (umbrella) under crisis-track engagement gate BINDING on COMPOUND-SHOCK Day T+2 absorption + DQG-Day-220 outage + Christmas-week thin-liquidity compound overlay (last full session before Thu Dec 25 + Fri Dec 26 IDX closures); zero candidates \u22656 across 50-ticker scan per today's RESEARCH-LOG.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "HSC-removal Day T+2 absorption last-full-session before Christmas-break"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY152 / IDR Stage-5 Day-52 pierced / BI-HIKE 6.25% Day T+7 / FOMC-Warsh HAWKISH-HIKE Day T+14"
+        },
+        {
+          "type": "risk",
+          "label": "crisis-track engagement gate 1.35/5 vs 5.0/5 de-arm \u2014 gap 3.65/5 still binding; DQG-Day-220 outage blocks data-quality gate"
+        },
+        {
+          "type": "sizing",
+          "label": "0% (full SUSPEND; crisis-track gate forbids all new entries; 5% cap irrelevant)"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-220 outage persists: Mon Dec 21 + Tue Dec 22 sesi II + Jisdor backlog; universal SKIP applied mechanically"
+        }
+      ],
+      "reasoning": "Zero candidates clear crisis-track engagement gate per today's RESEARCH-LOG universal 50-ticker SKIP. 36th consecutive zero-trade week Day 3 CLOSE target. Portfolio 100% cash IDR 9,716,207,500; n=0 positions; no sell actions required.",
+      "gate_results": [
+        true,
+        true,
+        null,
+        true,
+        true,
+        true,
+        null,
+        true,
+        null,
+        true,
+        true,
+        true,
+        null,
+        null,
+        false
+      ]
     }
   ],
   "stats": {
@@ -45010,47 +45060,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 36 Day 1 CLOSE COMPOUND-SHOCK Day-T+0 \u2014 BI-HIKE-6.25% Day T+5 absorption; FOMC-Warsh-HAWKISH-HIKE 25bp to 4.00-4.25% Day T+12 absorption; HAWKISH-HIKE-DOUBLE compound; Fri Dec 11 ASING-KABUR Rp 2.85T structural-reset Day T+10 absorption + Mon Dec 21 sesi I asing Rp 246.53B jual-bersih reinforcement; IDR-Stage-5-pierced-Day-50; S&P-DJI HSC-removal Day-T+0; FTSE Russell parallel HSC + MEDC + BRPT Day-T+0; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-16T02:17:59Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed. All 5 candidates \u22656/10 (BBRI 7; BBCA/BMRI/ICBP/INDF 6) pre-blocked by crisis-track engagement gate ACTIVATED (0.75-1.10/5; 3.90-4.25/5 gap BINDING) + DQG-Day-158 structural outage (yfinance+GoAPI blocked 158 consecutive sessions). 26th consecutive zero-trade week Day 5 OPEN \u2014 WEEK CLOSES TODAY.",
-      "actions": [
-        {
-          "type": "skip",
-          "ticker": "BBRI",
-          "detail": "score 7/10 \u2014 crisis-track + DQG pre-block"
-        },
-        {
-          "type": "skip",
-          "ticker": "BBCA",
-          "detail": "score 6/10 \u2014 crisis-track + DQG pre-block"
-        },
-        {
-          "type": "skip",
-          "ticker": "BMRI",
-          "detail": "score 6/10 \u2014 crisis-track + DQG pre-block"
-        },
-        {
-          "type": "skip",
-          "ticker": "ICBP",
-          "detail": "score 6/10 \u2014 crisis-track + DQG pre-block"
-        },
-        {
-          "type": "skip",
-          "ticker": "INDF",
-          "detail": "score 6/10 \u2014 crisis-track + DQG pre-block"
-        },
-        {
-          "type": "warning",
-          "detail": "Telegram notify dispatch failed (proxy 403 blocked); message printed to stdout"
-        },
-        {
-          "type": "warning",
-          "detail": "4-day IHSG backlog partial reconcile: Mon ~5,936 + Tue sesi I 5,911.46; Wed+Thu still PENDING"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-16T04:45:44Z",
       "routine": "midday",
@@ -49082,6 +49091,27 @@
         {
           "type": "research",
           "detail": "Regime DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED Day-152 unchanged"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T02:17:08Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed. Universal SKIP across all 50 tickers under crisis-track engagement gate BINDING on COMPOUND-SHOCK Day T+2 + DQG-Day-220 outage + Christmas-week thin-liquidity. 36th consecutive zero-trade week Day 3 CLOSE target. Portfolio 100% cash IDR 9,716,207,500 / 0 positions / 133rd+ consecutive 0.00% daily P&L session target.",
+      "actions": [
+        {
+          "type": "skip",
+          "ticker": "ALL-50",
+          "detail": "universal SKIP; zero candidates \u22656; crisis-track gate 1.35/5 vs 5/5"
+        },
+        {
+          "type": "warning",
+          "detail": "DQG-Day-220 outage: 3-session sesi II backlog + yfinance proxy-blocked"
+        },
+        {
+          "type": "warning",
+          "detail": "Christmas-week: Thu Dec 25 + Fri Dec 26 IDX closed; Wk 36 abbreviated 3-day week last full session"
         }
       ]
     }
