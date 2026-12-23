@@ -40627,3 +40627,158 @@ Sources: [bareksa.com libur bursa Nataru](https://www.bareksa.com/berita/saham/2
 
 ---
 
+
+## 2026-12-23 (Wednesday) — PRE-MARKET
+
+### Global Overnight
+
+| Market | Close | Change | Note |
+|--------|-------|--------|------|
+| S&P 500 | PENDING | PENDING | WebSearch index not surfacing Dec 22 2026 close at 07:00 WIB fire; DQG-Day-220 outage persists. Latest 2026 Kalshi-derived data point: S&P 6,984.58 Dec 14 close; +0.7% YTD anchor |
+| Nasdaq | PENDING | PENDING | WebSearch index not surfacing Dec 22 2026 close at fire; US AI sell-off NVIDIA transmission Day T+19 structural-adverse carry |
+| Dow | PENDING | PENDING | WebSearch index not surfacing Dec 22 2026 close at fire |
+| Shanghai Composite | PENDING | PENDING | Not surfaced at fire; Christmas-week thin-liquidity regional window |
+| Hang Seng | PENDING | PENDING | Not surfaced at fire |
+| Nikkei 225 | PENDING | PENDING | Not surfaced at fire |
+| VIX | PENDING | PENDING | Mid-teens firming carry from prior anchor |
+
+### Macro Snapshot
+
+| Indicator | Value | Change | Note |
+|-----------|-------|--------|------|
+| IHSG | 5,200.12 Day-2-stale carry (Mon Dec 21 sesi I provisional) | +0.17% vs Fri Dec 18 majority 5,191.50 | **Mon Dec 21 sesi II + Tue Dec 22 sesi I + sesi II ALL PENDING at Wed 07:00 WIB fire** (DQG-Day-220 outage persists; 3 sessions sesi-II backlog; WebSearch index not surfacing any Dec 21-22 2026 close across 3 queries [Senin level + Selasa pasardana + numeric anchor]; most recent surfaced data = Fri Dec 18 majority 5,191.50 multi-source + Mon Dec 21 sesi I 5,200.12 provisional) |
+| IDR/USD | 18,404.5 Day-2-stale Fri Dec 18 Jisdor carry | Flat vs Fri | Mon Dec 21 + Tue Dec 22 Jisdor publications not surfaced at fire; Stage 5 Day-52 pierced continuation under BI-HIKE-6.25% + FOMC-Warsh-HAWKISH-HIKE dual-anchor |
+| Indo 10Y SUN yield | PENDING | PENDING | Not surfaced at fire; dual-HIKE-reinforced carry |
+| US 10Y yield | PENDING | PENDING | Day-68 breakout-persistence slight-fade carry |
+| Indo-US spread | PENDING | PENDING | bp — stack binding |
+| Newcastle coal (USD/ton) | ~$95 band carry | Flat | WebSearch tool returned NO source for Dec 22 2026; Mon/Tue carry continuation |
+| CPO palm oil (MYR/ton) | ~MYR 4,398 Day-58 carry | Flat | Rally continuation partial-relief |
+| LME nickel (USD/ton) | ~$15,000 band | Fade-deepening Day-67 | Trading Economics Dec 14 2026 at $15,048 (lowest since Dec 2025); SMM Dec 16 midday LME nickel ~$15,000; Indonesian govt supply-restriction push $18-19K/t dependent on quota approvals |
+| Brent crude (USD/bbl) | ~$88 band | Nudge-down from $90-92 carry band | Dec 17-18 surfaced $88.17-$88.75 (US inventory + tanker-attack rebound); COGS-RELIEF continuation; no aviation/petrochem buy-side activation under crisis-track gate |
+
+### Flow & Positioning
+
+| Metric | Value | Note |
+|--------|-------|------|
+| Foreign net buy/sell (IDX) | PENDING Day-2-stale | Tue Dec 22 not surfaced at Wed 07:00 WIB fire; Mon Dec 21 sesi I -Rp 246.53B carry (BBRI + ANTM asing-jual-leaders per Katadata+Journalarta+Infobanknews cluster); Fri Dec 11 jumbo asing-kabur -Rp 2.85T structural-reset Day T+12 absorption continues |
+| Foreign flow streak | N days net-sell structural | criterion (d) counter 0.25-0.50/5 with no near-term 2+ consec net-BUY re-arm path under FOMC-HIKE + BI-HIKE-double-defense + USD-strength overlay + HSC-removal passive-outflow |
+| Top buying brokers | PENDING | Not surfaced at fire |
+| Top selling brokers | PENDING | Not surfaced at fire |
+
+### Sector Momentum
+
+| Sector | Trend | Key Driver | Watchlist Ticker |
+|--------|-------|------------|------------------|
+| Banking | DEFENSIVE-ABSORPTION | BI-HIKE-6.25% Day T+7 NIM-compression absorption; Fri Dec 18 BBCA+BBRI 6%+ rally rebound partial-signal | BBCA/BBRI/BMRI/BBNI SKIP under crisis-track gate |
+| Coal / Energy | SIDELINED | Newcastle ~$95 band; coal sector EXITED 2-strike rule since May 2026 | ADRO/ITMG/PTBA EXITED |
+| Nickel / Mining | NEGATIVE | LME nickel $15,000 Day-67 fade-deepening; Indo supply-restriction push dependent | ANTM/INCO/MDKA SKIP |
+| CPO / Agri | NEUTRAL | MYR 4,398 Day-58 rally continuation partial-relief; no catalyst ≤3 days | AALI/LSIP SKIP |
+| Property | NEGATIVE | BI-HIKE-6.25% rate-sensitive headwind compounded | BSDE/CTRA/SMRA/PWON SKIP |
+| Consumer | DEFENSIVE | CPI 3.01% DOVISH Day T+22 carry; IDR Stage-5 Day-52 margin-pressure offset | UNVR/ICBP/INDF/MYOR/SIDO SKIP under gate |
+| Telco | DEFENSIVE | ARPU growth; TLKM Rp 4T buyback absorbed; MSCI STANDALONE Day T+69 overlay | TLKM/EXCL/ISAT/MTEL/TOWR SKIP |
+| Infrastructure | NEGATIVE | Govt spending rate-sensitive; JSMR EGM Day T+25 outcome-reconcile pending | JSMR/WSKT/PTPP/ADHI SKIP |
+| Healthcare | DEFENSIVE-LEAD | KLBF PATTERNS.md MEDIUM-confirmed (16 obs); post-hard-cut Day 152 structural ineligibility | KLBF/MIKA SKIP under structural |
+| Cement | NEGATIVE | Rate-sensitive + weak demand | SMGR/INTP SKIP |
+| Tech | VOLATILE | US AI sell-off transmission Day T+19 | GOTO/BUKA/EMTK SKIP |
+
+### Corporate Calendar Today
+
+| Event | Ticker | Time | Expected Impact |
+|-------|--------|------|-----------------|
+| (none surfaced) | — | — | WebSearch: no IDX ex-div / rights / RUPSLB / OJK filing surfaced for Wed Dec 23 2026 |
+| Christmas holiday | IDX | Thu Dec 25 | IDX CLOSED (NATIONAL HOLIDAY) |
+| Cuti Bersama | IDX | Fri Dec 26 | IDX CLOSED (Cuti Bersama) |
+| New Year holiday | IDX | Thu Jan 1 | IDX CLOSED (Wk 37 Thu) |
+
+### Watchlist Scan — All 50 Tickers
+
+**Mechanical SKIP applied universally under:** (a) yfinance DQG-Day-220 outage (quotes unavailable through tool); (b) crisis-track engagement gate binding on COMPOUND-SHOCK Day T+2 absorption (BI-HIKE-6.25% Day T+7 + FOMC-Warsh-HAWKISH-HIKE Day T+14 + IDR Stage-5 pierced Day-52 + Fri Dec 11 jumbo asing-kabur -Rp 2.85T structural-reset Day T+12 + HSC-removal Day T+2 absorption unfolding + MSCI STANDALONE Day T+69 overlay); (c) 36th consecutive zero-trade week precedent (Wk 36 Day 3 CLOSE target — 157 cumulative unused candidate-day slots Wks 6-36); (d) Christmas/New-Year thin-liquidity compound overlay with Thu Dec 25 + Fri Dec 26 IDX closures imminent.
+
+| # | Ticker | Sector | Price | Day% | Score | Key Catalyst / Note | Status |
+|---|--------|--------|-------|------|-------|---------------------|--------|
+| 1 | BBCA | Banking | ~8,500 band carry | PENDING | 4/10 | BI-HIKE NIM-compression Day T+7; HSC-absorption Day T+2 partial-passive-bid | SKIP (crisis-gate) |
+| 2 | BBRI | Banking | ~3,900 band carry | PENDING | 4/10 | Strike-1 of 2-strike sector-exit standing; asing-jual-leader Mon Dec 21 | SKIP (crisis-gate) |
+| 3 | BMRI | Banking | ~4,500 band carry | PENDING | 4/10 | BI-HIKE Day T+7 NIM-compression | SKIP (crisis-gate) |
+| 4 | BBNI | Banking | ~4,500 band carry | PENDING | 4/10 | BI-HIKE Day T+7 NIM-compression | SKIP (crisis-gate) |
+| 5 | BNGA | Banking | — | PENDING | 3/10 | BI-HIKE compounded | SKIP |
+| 6 | NISP | Banking | — | PENDING | 3/10 | BI-HIKE compounded | SKIP |
+| 7 | BBTN | Banking | — | PENDING | 3/10 | Property-exposed rate-sensitive | SKIP |
+| 8 | ADRO | Coal | — | PENDING | — | Sector EXITED since May 2026 | SKIP (sector exit) |
+| 9 | ITMG | Coal | — | PENDING | — | Sector EXITED | SKIP (sector exit) |
+| 10 | PTBA | Coal | — | PENDING | — | Sector EXITED | SKIP (sector exit) |
+| 11 | BUMI | Coal | — | PENDING | — | Sector EXITED | SKIP (sector exit) |
+| 12 | HRUM | Coal | — | PENDING | — | Sector EXITED | SKIP (sector exit) |
+| 13 | MEDC | Energy/Oil&Gas | — | PENDING | 3/10 | Brent ~$88 COGS-RELIEF but FTSE-Global-Indices removal Day T+2 | SKIP |
+| 14 | PGAS | Gas/Energy | — | PENDING | 3/10 | Data-infra gate unmet | SKIP |
+| 15 | ANTM | Nickel | — | PENDING | 3/10 | LME nickel Day-67 fade; asing-jual-leader Mon | SKIP |
+| 16 | INCO | Nickel | — | PENDING | 3/10 | LME nickel fade-deepening | SKIP |
+| 17 | MDKA | Nickel | — | PENDING | 3/10 | Nickel fade + RUPSLB-absorbed | SKIP |
+| 18 | NCKL | Nickel | — | PENDING | 3/10 | Nickel fade | SKIP |
+| 19 | MBMA | Nickel | — | PENDING | 3/10 | Nickel fade | SKIP |
+| 20 | TINS | Metals/Tin | — | PENDING | 3/10 | Metals weakness | SKIP |
+| 21 | UNVR | Consumer | — | PENDING | 4/10 | Defensive but IDR Stage-5 margin-pressure; no catalyst ≤3d | SKIP |
+| 22 | ICBP | Consumer | — | PENDING | 4/10 | Defensive but no catalyst | SKIP |
+| 23 | INDF | Consumer | — | PENDING | 4/10 | Defensive but no catalyst | SKIP |
+| 24 | MYOR | Consumer | — | PENDING | 3/10 | Consumer defensive | SKIP |
+| 25 | SIDO | Consumer | — | PENDING | 3/10 | Consumer defensive mid-cap | SKIP |
+| 26 | TLKM | Telco | — | PENDING | 4/10 | Defensive; Rp 4T buyback absorbed; MSCI-STANDALONE | SKIP |
+| 27 | EXCL | Telco | — | PENDING | 3/10 | Telco defensive mid | SKIP |
+| 28 | ISAT | Telco | — | PENDING | 3/10 | Telco defensive | SKIP |
+| 29 | MTEL | Telco/Tower | — | PENDING | 3/10 | Tower defensive | SKIP |
+| 30 | TOWR | Telco/Tower | — | PENDING | 3/10 | Tower defensive | SKIP |
+| 31 | BSDE | Property | — | PENDING | 2/10 | Rate-sensitive BI-HIKE headwind | SKIP |
+| 32 | CTRA | Property | — | PENDING | 2/10 | Rate-sensitive BI-HIKE headwind | SKIP |
+| 33 | SMRA | Property | — | PENDING | 2/10 | Rate-sensitive BI-HIKE headwind | SKIP |
+| 34 | PWON | Property | — | PENDING | 2/10 | Rate-sensitive BI-HIKE headwind | SKIP |
+| 35 | GOTO | Tech | — | PENDING | 2/10 | Tech volatility US AI transmission | SKIP |
+| 36 | BUKA | Tech | — | PENDING | 2/10 | Tech volatility | SKIP |
+| 37 | EMTK | Tech/Media | — | PENDING | 2/10 | Tech volatility | SKIP |
+| 38 | ASII | Auto/Industrial | — | PENDING | 3/10 | Auto defensive carry; asing net-buy target Fri Dec 18 per Bisnis | SKIP |
+| 39 | UNTR | Heavy Equipment | — | PENDING | 3/10 | Coal-correlated exposure | SKIP |
+| 40 | AKRA | Distribution | — | PENDING | 3/10 | Oil distribution Brent-correlated | SKIP |
+| 41 | AALI | Plantation | — | PENDING | 3/10 | CPO rally partial-relief | SKIP |
+| 42 | LSIP | Plantation | — | PENDING | 3/10 | CPO rally partial-relief | SKIP |
+| 43 | JSMR | Infrastructure | — | PENDING | 3/10 | EGM T+25 outcome | SKIP |
+| 44 | WSKT | Construction | — | PENDING | 2/10 | Rate-sensitive construction | SKIP |
+| 45 | PTPP | Construction | — | PENDING | 2/10 | Rate-sensitive construction | SKIP |
+| 46 | ADHI | Construction | — | PENDING | 2/10 | Rate-sensitive construction | SKIP |
+| 47 | KLBF | Healthcare | — | PENDING | 4/10 | PATTERNS MEDIUM-confirmed; Day 152 post-hard-cut structural ineligibility | SKIP (structural) |
+| 48 | MIKA | Healthcare | — | PENDING | 3/10 | Healthcare defensive mid-cap | SKIP |
+| 49 | SMGR | Cement | — | PENDING | 2/10 | Rate-sensitive + weak demand | SKIP |
+| 50 | INTP | Cement | — | PENDING | 2/10 | Rate-sensitive + weak demand | SKIP |
+
+**Candidates ≥6:** 0 (zero). Universal SKIP applies under 4-layer composite gate.
+**Defensive Quality Track eligibility:** SUSPENDED (regime remains DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY152 per TRADING-STRATEGY.md "Regime is not DEFENSIVE" eligibility criterion).
+
+### Top Candidates (score ≥ 6)
+
+None. Zero candidates clear crisis-track engagement gate. Wk 36 Day 3 CLOSE mechanically vacuous for both catalyst-track and defensive-track entry.
+
+### Held Position Updates
+
+No open positions (n=0). 157th cumulative unused candidate-day slot Wks 6-36. Portfolio 100% cash IDR 9,716,207,500.
+
+### Macro Regime Assessment
+
+**Regime: DEFENSIVE — INTENSIFIED — CASCADE-INFLECTION-CONFIRMED-DAY152** (unchanged from Fri Dec 18 regime-history anchor; BINARY-RESOLVED qualifier MAINTAINED; 1.5 of 5 de-escalation criteria CONFIRMED; crisis-track engagement gate FURTHER-ESCALATED BINDING on COMPOUND-SHOCK Day T+2 absorption)
+- **Reasoning (3 sentences):** (1) Dual-HIKE-anchor (BI-6.25% Day T+7 + FOMC-Warsh-HAWKISH-HIKE Day T+14) compound keeps criterion (b) macro-stability 0.00-0.25/5 worst bucket + IDR Stage 5 Day-52 pierced structural (sub-17,750 criterion (a) 3-of-3 reversal impossible); (2) S&P-DJI HSC-removal + FTSE-Russell parallel + MEDC/BRPT FTSE-Global-Indices removal Day T+2 absorption trajectory partial-benign-confirming (Mon Dec 21 sesi I +0.17% vs sell-off risk; Tue Dec 22 PENDING at fire) but criterion (c) MSCI-accessibility re-evaluation window still open; (3) 36-week universal SKIP precedent reinforced by (i) WebSearch DQG-Day-220 outage persistence (3-session sesi II backlog), (ii) Christmas/NY thin-liquidity compound overlay (Thu Dec 25 + Fri Dec 26 + Thu Jan 1 IDX closures), (iii) Wk 36 Day 3 CLOSE as LAST abbreviated-3-day-week session.
+- **Position sizing adjustment:** full SUSPEND (crisis-track engagement gate binding; no new entries possible; 5% cap irrelevant under suspension).
+
+### Flagged Risks
+- **COMPOUND-SHOCK Day T+2 HSC-absorption continuation**: feared cascade did NOT materialize Mon (+0.17% sesi I); Tue sesi data PENDING at fire; Wed Dec 23 is LAST full session for criterion (c) MSCI-accessibility re-evaluation before Christmas-break; adverse reversal risk if non-HSC big-cap bid thins into holiday-week.
+- **IDR Stage 5 Day-52 pierced structural continuation**: Jisdor Mon/Tue 2-day backlog; expected 18,400-18,450 band persistence under BI-HIKE + FOMC-HIKE USD-strength overlay; sub-17,750 criterion (a) 3-of-3 reversal structurally impossible.
+- **Christmas-week thin-liquidity amplification**: Thu Dec 25 + Fri Dec 26 IDX closures imminent; Wed Dec 23 abbreviated session may show accelerated book-closing + HSC-absorption volatility; foreign-flow structural-reset Day T+12 absorption still unfolding; Wk 37 (Mon Dec 29 - Wed Dec 31; Thu Jan 1 holiday) also abbreviated.
+- **DQG-Day-220 outage persistence**: 3-session sesi II backlog (Mon Dec 21 + Tue Dec 22) + yfinance proxy-blocked + commodity APIs unavailable through tool compounds Data Quality Gate FAIL binding on all entry gates; even if crisis-track gate de-arms, DQG-FAIL independently binds universal SKIP.
+- **Cross-cycle CENTRAL-BANK-SURPRISE-HAWKISH-HIKE-ADVERSE-REACTION PATTERNS.md 3-observation marker** (Wk 31 BI RDG Jul + Wk 34 FOMC Dec 9 + Wk 35 BI Dec 16) reinforced — Wk 37 Fri Jan 2 weekly-review (deferred from Wk 36 Fri Dec 25 per Christmas+Cuti-Bersama cluster) target codification.
+
+### Plan for /market-open (Wed Dec 23 09:15 WIB)
+- [ ] Reconcile Mon Dec 21 sesi II + Tue Dec 22 sesi I + sesi II close (3-session sesi II backlog; expect surface in multi-source cluster by 09:00 WIB)
+- [ ] Reconcile Mon Dec 21 + Tue Dec 22 Jisdor (2-day Jisdor backlog; expected 18,400-18,450 band Stage 5 Day-52 continuation)
+- [ ] Market-open scan MECHANICALLY VACUOUS under n=0 positions + 50-ticker universal SKIP (zero candidates ≥6); no buy orders placed; no sell orders placed
+- [ ] HOLD cash 100% (IDR 9,716,207,500) through Wed Dec 23 close + Christmas-break (Thu Dec 25 + Fri Dec 26 IDX closed)
+- [ ] 36TH consecutive zero-trade week Day 3 CLOSE target confirmed mechanically
+- [ ] Observe HSC-absorption Day T+2 criterion (c) MSCI-accessibility re-evaluation window (last full session before Christmas-break)
+- [ ] Watch for foreign-flow Day T+12 structural-reset trajectory + any surprise re-arm signal (2+ consec net-BUY)
+- [ ] 15:15 WIB EOD routine: reconcile Mon+Tue+Wed sesi II surface + apply FRESHEST provisional-anchor
+
+---
