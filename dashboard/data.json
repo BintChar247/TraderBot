@@ -45061,12 +45061,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-16T04:45:44Z",
-      "routine": "midday",
-      "status": "success",
-      "summary": "0 positions scanned. Vacuous \u2014 no hard cuts (-7%), no stop tightenings (+15%/+20%), no thesis-break exits. 26th consecutive zero-trade week Day 5 MIDDAY (WEEK CLOSES TODAY, Day 132). Crisis-track gate ACTIVATED 0.75-1.10/5 + DQG-Day-158 outage persist (both mechanically vacuous for 0-position book). Notify stdout fallback (api.telegram.org proxy 403)."
-    },
-    {
       "timestamp": "2026-10-16T08:22:15Z",
       "routine": "daily-summary",
       "status": "warning",
@@ -49114,6 +49108,12 @@
           "detail": "Christmas-week: Thu Dec 25 + Fri Dec 26 IDX closed; Wk 36 abbreviated 3-day week last full session"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:29Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "No open positions. No action taken."
     }
   ],
   "exposure": {
