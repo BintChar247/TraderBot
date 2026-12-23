@@ -2957,6 +2957,23 @@
       "trades_today": 0,
       "trades_this_week": 0,
       "notes": "Wk 36 Day 2 CLOSE NO TRADES; 100% cash Day 151 post-KLBF; 133rd consecutive zero daily-P&L session target; crisis-track engagement gate ACTIVATED binding 1.0-1.35/5 vs 5/5 de-arm (gap 3.65-4.0/5 STILL BINDING); COMPOUND-SHOCK Day-T+1 absorption (S&P-DJI + FTSE-Russell HSC-removal + MEDC/BRPT FTSE-Global) unfolding; Mon Dec 21 + Tue Dec 22 sesi II both PENDING \u2014 alpha carry basis Mon sesi I 5,200.12 provisional per Day-1-stale convention; peak equity unchanged 10,026,617,500; drawdown from peak -3.10% (deeply within -15% cap); daily P&L 0.00% (>-2% cap OK); weekly Wk 36 Day 2 0.00% (>-5% cap OK); NO halt triggers; env BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING but paper mode self-contained per scheduler override."
+    },
+    {
+      "date": "2026-12-23",
+      "day_label": "Day 185 \u2014 Wk 36 Day 3 CLOSE / LAST DAY abbreviated 3-day week / FULL-CLOSE \u2014 Q4-2026-Week-13-Day-3 \u2014 36TH CONSECUTIVE ZERO-TRADE WEEK target Day 3 CLOSE LOCK-IN \u2014 Day 152 since KLBF hard-cut Jul 6 \u2014 134 consecutive sessions 0.00% daily P&L \u2014 Destry-HAWKISH-PIVOT-Day-35 \u2014 IDR-Stage-5-pierced-Day-52 \u2014 MSCI-STANDALONE-Day-T+69 \u2014 DQG-Day-220 \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-TO-4.00-4.25%-Day-T+14-ABSORPTION \u2014 BI-HIKE-6.25%-DAY-T+7-ABSORPTION-HAWKISH-HIKE-DOUBLE \u2014 NOV-CPI-3.01%-DOVISH-Day-T+22 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+12 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+19 \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-STRUCTURAL-RESET-Day-T+12 \u2014 S&P-DJI-HSC-REMOVAL + FTSE-RUSSELL-HSC + MEDC + BRPT FTSE-GLOBAL-INDICES-REMOVAL-COMPOUND-SHOCK-DAY-T+2-ABSORPTION \u2014 IHSG-MON-DEC-21-RECONCILED-CLOSE-5,191.83-FRESHEST-anchor-Day-2-carry \u2014 IHSG-TUE-DEC-22-close-STILL-PENDING at 15:15 WIB fire \u2014 IHSG-WED-DEC-23-sesi-II-close-PENDING at 15:15 WIB fire \u2014 CHRISTMAS-THU-DEC-25 + CUTI-BERSAMA-FRI-DEC-26 HOLIDAY-GAP-TOMORROW",
+      "portfolio_value": 9716207500,
+      "cash": 9716207500,
+      "daily_pnl_idr": 0,
+      "daily_pnl_pct": 0.0,
+      "cumulative_pnl_pct": -2.84,
+      "ihsg_close": null,
+      "ihsg_close_basis": "Wed Dec 23 2026 sesi II close PENDING at 15:15 WIB fire (publication window 15:00-17:00 WIB still live; search index latency \u2014 3 WebSearch queries [English+Indonesian+date-anchor] did not surface). Tue Dec 22 close also still PENDING from prior EOD carry; Mon Dec 21 close now reconciled 5,191.83 (CNBC Indonesia + Bisnis + databoks multi-source cluster) replacing prior Day-1-stale sesi I 5,200.12 provisional anchor. 2-day close backlog (Tue Dec 22 + Wed Dec 23) persists; IHSG daily and alpha for Wed Dec 23 PENDING reconcile; folds into Mon Dec 29 pre-market (Thu Dec 25 Christmas + Fri Dec 26 Cuti Bersama holiday cluster).",
+      "ihsg_cumulative_pct": -31.99,
+      "alpha_pct": 29.15,
+      "positions_count": 0,
+      "trades_today": 0,
+      "trades_this_week": 0,
+      "notes": "Wk 36 Day 3 CLOSE / abbreviated 3-day week FULL-CLOSE NO TRADES; 100% cash Day 152 post-KLBF; 134th consecutive zero daily-P&L session; crisis-track engagement gate ACTIVATED binding 0.50-1.75/5 vs 5/5 de-arm (gap 3.25-4.50/5 STILL BINDING); COMPOUND-SHOCK Day-T+2 absorption (S&P-DJI + FTSE-Russell HSC-removal + MEDC/BRPT FTSE-Global) unfolding; Mon Dec 21 close reconciled 5,191.83 (Day-2-stale basis \u2014 11bp alpha expansion vs prior Day-1-stale 5,200.12 provisional); Tue Dec 22 + Wed Dec 23 sesi II both PENDING; peak equity unchanged 10,026,617,500; drawdown from peak -3.10% (deeply within -15% cap); daily P&L 0.00% (>-2% cap OK); weekly Wk 36 FULL-CLOSE 0.00% (>-5% cap OK \u2014 36th consecutive zero-weekly-P&L week lock-in); NO halt triggers; env BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING but paper mode self-contained per scheduler override; next scheduled routine Mon Dec 29 07:00 WIB pre-market after 4-day Christmas+Cuti-Bersama holiday gap."
     }
   ],
   "positions": [],
@@ -45052,7 +45069,7 @@
     "max_positions": 6,
     "trades_this_week": 0,
     "max_new_trades_week": 3,
-    "updated": "2026-12-21",
+    "updated": "2026-12-23",
     "crisis_track_gate_active": true,
     "crisis_track_score": "1.0/5",
     "crisis_track_required": "5.00/5",
@@ -45060,18 +45077,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 36 Day 1 CLOSE COMPOUND-SHOCK Day-T+0 \u2014 BI-HIKE-6.25% Day T+5 absorption; FOMC-Warsh-HAWKISH-HIKE 25bp to 4.00-4.25% Day T+12 absorption; HAWKISH-HIKE-DOUBLE compound; Fri Dec 11 ASING-KABUR Rp 2.85T structural-reset Day T+10 absorption + Mon Dec 21 sesi I asing Rp 246.53B jual-bersih reinforcement; IDR-Stage-5-pierced-Day-50; S&P-DJI HSC-removal Day-T+0; FTSE Russell parallel HSC + MEDC + BRPT Day-T+0; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-16T08:22:15Z",
-      "routine": "daily-summary",
-      "status": "warning",
-      "summary": "EOD Wk 26 FULL CLOSE: IDR 9,716,207,500 (0.00% today). 85 consecutive 0.00% sessions. Alpha PENDING (Fri IHSG close not surfaced; 5-day backlog UNPRECEDENTED TRIAL RECORD EXTENDED). 0 positions, 100% cash. 26th consecutive zero-trade week. DD -3.10%, no risk alerts. Telegram export blocked by auto-mode classifier (incl. inline per-command form today - prior Fri-midday precedent now also blocked); notify.sh stdout fallback via --channel=none preserved message.",
-      "actions": [
-        {
-          "type": "eod_snapshot",
-          "detail": "Day 132 EOD committed; 5-day IHSG backlog UNPRECEDENTED record extended"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-19T00:11:14Z",
       "routine": "pre-market",
@@ -49114,6 +49119,18 @@
       "routine": "midday",
       "status": "success",
       "summary": "No open positions. No action taken."
+    },
+    {
+      "timestamp": "2026-12-23T08:19:20Z",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD 2026-12-23 Wk36 Day3 CLOSE / abbreviated 3-day week FULL-CLOSE: IDR 9,716,207,500 (0.00% today); 134th consecutive zero daily-P&L session; 0 positions / 100% cash Day 152 post-KLBF; trades this week 0/3 (36TH consecutive zero-trade week lock-in); cum return -2.84%; alpha Day-2-stale +29.15pp on reconciled Mon Dec 21 close 5,191.83; Tue Dec 22 + Wed Dec 23 close PENDING; next routine Mon Dec 29 pre-market after Christmas+Cuti-Bersama 4-day gap.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 185 EOD snapshot committed; Mon Dec 21 close reconciled 5,191.83; RISK-STATE + dashboard updated; Telegram proxy 403 fallback-to-stdout per prior sessions"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49179,7 +49196,7 @@
     "last_entry_summary": "Wk 35 Day 3 pre-market; 50-ticker scan; 2 candidates \u22656 (BBCA 6, BBRI 6) both SKIP(gate) under crisis-track engagement gate FURTHER-ESCALATED BINDING (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5) + BI-RDG T-0 Day 2 DECISION TODAY ~14:00 WIB dual-central-bank-binary cluster leg-2 resolution day",
     "tickers_scanned": 50
   },
-  "last_updated": "2026-12-23T00:01:00Z",
+  "last_updated": "2026-12-23",
   "market": {
     "ihsg_close": 5200.12,
     "ihsg_close_basis": "Mon Dec 21 2026 sesi I provisional +0.17% 4-source cluster; sesi II PENDING",
