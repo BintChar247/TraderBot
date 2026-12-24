@@ -45078,43 +45078,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-19T00:11:14Z",
-      "routine": "pre-market",
-      "status": "warning",
-      "summary": "Scanned 50 tickers Mon Oct 19 Wk 27 Day 1 OPEN pre-market after IHSG Fri Oct 16 CRASH -11.57% to 5,185.11 (deepest single-day fall since Jan 1998 \u2014 28 years). MSCI launched Oct 15 consultation to reclassify Indonesia EM \u2192 STANDALONE Market (2-tier downgrade threat). Crisis-track engagement gate FURTHER-ESCALATED to 0.00-0.50/5 (collapsed from Wk 26 0.75-1.10/5). Universal -1 to -2 score markdown applied; only BBRI scored \u22656 (6/10) \u2014 SKIP under crisis-track + DQG + MSCI consultation. 100% cash maintained IDR 9.72B; 27th consecutive zero-trade week Day 1. Cumulative alpha ~+32.09pp vs prior trial high water +24.91%.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned Mon Oct 19 Wk 27 Day 1 OPEN"
-        },
-        {
-          "type": "research",
-          "detail": "1 candidate scored \u22656 (BBRI 6; universal -1/-2 markdown applied vs Fri Oct 16 pre-market 5 candidates)"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 6/10 \u2014 H1 +17.5% YoY Rp 31.18T PBV 1.48x; Sep-26 limited-review Q3 release pending; BI RDG T-1/T-2 Mon-Tue; SKIP under crisis-track + DQG + MSCI STANDALONE consultation"
-        },
-        {
-          "type": "research",
-          "detail": "MSCI STANDALONE consultation launched Oct 15 \u2014 2-tier downgrade threat; consultation to Apr 30 2027; final decision by Jun 30 2027"
-        },
-        {
-          "type": "research",
-          "detail": "IHSG Fri Oct 16 CRASH -11.57% to 5,185.11 deepest since Jan 1998 (28 years); trading halt triggered pre-open at -8.01%"
-        },
-        {
-          "type": "research",
-          "detail": "Crisis-track engagement gate FURTHER-ESCALATED 0.00-0.50/5 (collapsed from Wk 26 0.75-1.10/5); universal SKIP across 50 tickers"
-        },
-        {
-          "type": "research",
-          "detail": "URGENT ALERT dispatched for cascade event; cumulative alpha potential new trial high water +32.09pp vs prior Wk 11 Day 52 reconciled +24.91%"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-19T02:18:13Z",
       "routine": "market-open",
       "status": "warning",
@@ -49131,6 +49094,34 @@
           "detail": "Day 185 EOD snapshot committed; Mon Dec 21 close reconciled 5,191.83; RISK-STATE + dashboard updated; Telegram proxy 403 fallback-to-stdout per prior sessions"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-24T00:06:12Z",
+      "routine": "pre-market",
+      "status": "warning",
+      "summary": "Pre-market Day 186 Thu Dec 24 \u2014 IDX CLOSED (Cuti Bersama Natal) + Fri Dec 25 Christmas Day. NO-OP routine: 50-ticker scan carry-forward from Dec 23 (0 candidates \u22656). 36TH consecutive zero-trade week FULL-CLOSE confirmed post-Wk 36 Mon-Wed abbreviated 3-day window. Crisis-track gate STILL BINDING aggregate 0.75-1.25/5 vs 5/5 (gap 3.75-4.25/5). Holiday-closure-date correction codified (prior logs had Dec 25/26 vs actual Dec 24/25). Next pre-market Mon Dec 28.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "IDX CLOSED Cuti Bersama Natal \u2014 no trading; 4-day holiday gap Thu Dec 24 \u2192 Sun Dec 27"
+        },
+        {
+          "type": "research",
+          "detail": "50-ticker scan carry-forward from Dec 23; 0 candidates \u22656"
+        },
+        {
+          "type": "research",
+          "detail": "Mon Dec 21 reconciled close 5,191.83 freshest Day-3-stale anchor; Tue Dec 22 + Wed Dec 23 closes PENDING"
+        },
+        {
+          "type": "research",
+          "detail": "HOLIDAY-DATE CORRECTION: Thu Dec 24 Cuti Bersama + Fri Dec 25 Christmas (prior logs had Dec 25/26 \u2014 calendar-math error corrected)"
+        },
+        {
+          "type": "research",
+          "detail": "Mon Dec 21 foreign net-SELL Rp 238.13B full-day reconciled (BBRI top net-sell Rp 175.45B); YTD Rp 105.966T cumulative"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49167,36 +49158,31 @@
     "regime_summary": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day-147 \u2014 crisis-track gate FURTHER-ESCALATED BINDING \u2014 BI-HIKE-6.25% Day-T+2 absorption + FOMC-Dec-9-Warsh-HAWKISH-HIKE Day-T+9 HAWKISH-HIKE-DOUBLE; 35th consecutive zero-trade week target Day 5 LOCK-IN"
   },
   "research": {
-    "date": "2026-12-16",
-    "holiday": false,
-    "as_of_date": "2026-12-16",
+    "date": "2026-12-24",
+    "holiday": true,
+    "as_of_date": "2026-12-24",
     "as_of_time": "07:00",
-    "as_of_label": "Wed Dec 16 pre-market fire 07:00 WIB",
-    "ihsg_last": 5194.49,
-    "ihsg_last_label": "Fri Dec 11 sesi II RECONCILED 6-source FRESHEST Day-3 anchor (-2.22% / -117.86 pts from Thu Dec 10 5,312.35); Mon Dec 14 + Tue Dec 15 sesi II both PENDING multi-source saturation 3-day backlog",
-    "candidates_scored_ge_6": 2,
-    "top_candidates": [
-      {
-        "ticker": "BBCA",
-        "score": 6,
-        "status": "SKIP(gate)",
-        "catalyst": "Weekly Dec 7-11 cumulative +Rp 337.6B top foreign net-buy across IDX; Fri Dec 11 lone big-4 foreign net-buy +Rp 53.5B on jumbo-net-sell day; LQ45 top-weight defensive safe-haven; BRIDS Dec-2026 top-pick PT 8,600; Mandiri buy-zone 4,800-5,400; BI-RDG DECISION TODAY NIM-compression adverse-skew; universal SKIP crisis-track gate",
-        "url": "https://www.kabarbursa.com/market-hari-ini/asing-borong-saham-bbca-pekan-ini-bmri-rutin-dijual"
-      },
-      {
-        "ticker": "BBRI",
-        "score": 6,
-        "status": "SKIP(gate)",
-        "catalyst": "9M26 NP Rp 47.7T +17% YoY absolute-NP leader; 10M26 bank-only +8% YoY laba paired with BBNI; PB near 2015-16 lows; Fri Dec 11 top foreign net-sell Rp 276B; broker PT 3,470-4,560 BUY consensus; BI-RDG DECISION TODAY NIM-compression adverse-skew; universal SKIP crisis-track gate",
-        "url": "https://snips.stockbit.com/snips-terbaru/-laba-bersih-bank-only-bbri-bbni-tumbuh-8-yoy-selama-10m26"
-      }
+    "as_of_label": "Thu Dec 24 pre-market fire 07:00 WIB \u2014 IDX CLOSED (Cuti Bersama Natal)",
+    "ihsg_last": 5191.83,
+    "ihsg_last_label": "Mon Dec 21 2026 reconciled close 7+-source (CNBC+Bisnis+Katadata+CNN+rctiplus+metrotvnews+databoks) FRESHEST Day-3-stale carry; Tue Dec 22 + Wed Dec 23 closes STILL PENDING at Thu 07:00 WIB fire (DQG-Day-221 outage; 2-day Tue+Wed backlog carries into 4-day holiday gap Thu Dec 24 \u2192 Sun Dec 27; next reconcile Mon Dec 28 pre-market)",
+    "candidates_scored_ge_6": 0,
+    "top_candidates": [],
+    "risks": [
+      "IDX-closed holiday gap 4-day Thu Dec 24 \u2192 Sun Dec 27: no fresh IHSG/Jisdor/foreign-flow data until Mon Dec 28; signal-blackout on criterion (c)(d) re-evaluation",
+      "Thin-liquidity Wk 37 abbreviated 3-day Mon Dec 28 - Wed Dec 30 (Thu Dec 31 + Fri Jan 1 closed) \u2014 2nd consecutive abbreviated 3-day week; year-end book-closing + MSCI STANDALONE Day T+74 overlay amplifies volatility",
+      "IDR Stage 5 Day-53 pierced structural continuation (Mon Jisdor 18,396.3 Day-3-stale carry); sub-17,750 criterion (a) 3-of-3 reversal structurally impossible under HAWKISH-HIKE-DOUBLE",
+      "DQG-Day-221 outage persistence: yfinance 403-blocked + GoAPI unset + 2-day Tue+Wed close backlog carries into holiday gap",
+      "2026 YTD foreign net-sell Rp 105.966T structural magnitude signal; no near-term criterion (d) re-arm path visible"
     ],
-    "last_updated": "2026-12-16",
-    "last_entry_date": "2026-12-16",
-    "last_entry_summary": "Wk 35 Day 3 pre-market; 50-ticker scan; 2 candidates \u22656 (BBCA 6, BBRI 6) both SKIP(gate) under crisis-track engagement gate FURTHER-ESCALATED BINDING (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5) + BI-RDG T-0 Day 2 DECISION TODAY ~14:00 WIB dual-central-bank-binary cluster leg-2 resolution day",
-    "tickers_scanned": 50
+    "plan": [
+      "IDX CLOSED \u2014 no /market-open routine fires today; next market-open Mon Dec 28 09:15 WIB",
+      "NO-OP: no broker reconcile, no trades, no stop updates \u2014 all trading-mode operations N/A today",
+      "HOLD cash 100% (IDR 9,716,207,500) through 4-day holiday gap Thu Dec 24 \u2192 Sun Dec 27",
+      "36TH consecutive zero-trade week FULL-CLOSE confirmed mechanically (3-day abbreviated Wk 36 Mon-Wed Dec 21-23 completed 0 trades)",
+      "Mon Dec 28 07:00 WIB pre-market: reconcile Tue Dec 22 + Wed Dec 23 close backlog + Mon Dec 28 Jisdor + holiday-gap foreign-flow + HSC-removal Day T+7 absorption"
+    ]
   },
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "market": {
     "ihsg_close": 5200.12,
     "ihsg_close_basis": "Mon Dec 21 2026 sesi I provisional +0.17% 4-source cluster; sesi II PENDING",
@@ -49206,14 +49192,14 @@
     "ihsg_source": "Infobanknews + Kumparan + Rmol + Journalarta sesi I cluster convergent; sesi II PENDING"
   },
   "pre_market": {
-    "date": "2026-12-23",
-    "day_label": "Day 185 \u2014 Wk 36 Day 3 PRE (LAST abbreviated-3-day-week session) \u2014 Q4-2026-Week-13-Day-3 \u2014 36TH CONSECUTIVE ZERO-TRADE WEEK target Day 3 PRE \u2014 Day 152 since KLBF hard-cut Jul 6 \u2014 134 consecutive sessions 0.00% daily P&L target \u2014 Destry-HAWKISH-PIVOT-Day-35 \u2014 IDR-Stage-5-pierced-Day-52-band-18,404.5-Day-2-stale-carry \u2014 MSCI-STANDALONE-Day-T+69 \u2014 DQG-Day-220 (3-session sesi II backlog Mon Dec 21 + Tue Dec 22 PENDING at fire) \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-TO-4.00-4.25%-Day-T+14-ABSORPTION \u2014 BI-HIKE-6.25%-DAY-T+7-ABSORPTION-HAWKISH-HIKE-DOUBLE \u2014 NOV-CPI-3.01%-DOVISH-Day-T+22 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+12 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+19 \u2014 **S&P-DJI-HSC-REMOVAL + FTSE-RUSSELL-HSC-PARALLEL + MEDC/BRPT FTSE-GLOBAL-INDICES-REMOVAL Day T+2 ABSORPTION-UNFOLDING** \u2014 MON-DEC-21-SESI-I-5,200.12-provisional-Day-2-stale-FRESHEST-anchor (sesi II + Tue Dec 22 PENDING WebSearch-index-outage) \u2014 FRI-DEC-18-IDR-SPOT-18,404.5-Day-4-stale-carry \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-Day-T+12-absorption \u2014 THU-DEC-25-CHRISTMAS-HOLIDAY-Tomorrow + FRI-DEC-26-CUTI-BERSAMA \u2014 WK-36-WEEKLY-REVIEW-DEFERRED-to-WK-37-FRI-JAN-2",
-    "regime_label": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day-152 \u2014 crisis-track engagement gate FURTHER-ESCALATED STILL-BINDING Wk 36 Day 3 PRE \u2014 aggregate 1.25-1.50/5 vs 5.0/5 DE-ACTIVATION-required \u2014 gap 3.50-3.75/5 STILL BINDING vs 5.00/5 DE-ACTIVATION \u2014 HSC-removal Day-T+2 absorption benign-emerging but criterion (c) MSCI-accessibility re-evaluation window still OPEN pending Wed-full-session + Christmas-break thin-liquidity amplification",
+    "date": "2026-12-24",
+    "day_label": "Day 186 \u2014 Wk 36 Day 4 N/A (IDX CLOSED \u2014 Cuti Bersama Natal) \u2014 Q4-2026-Week-13-Day-4 \u2014 36TH CONSECUTIVE ZERO-TRADE WEEK FULL-CLOSE-POST-ABBREVIATED-3-DAY-WEEK \u2014 Day 153 since KLBF hard-cut Jul 6 \u2014 135th consecutive session 0.00% daily P&L target (no-op) \u2014 Destry-HAWKISH-PIVOT-Day-36 \u2014 IDR-Stage-5-pierced-Day-53-band-18,396.3-18,426 \u2014 MSCI-STANDALONE-Day-T+70 \u2014 DQG-Day-221 \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-TO-4.00-4.25%-Day-T+15-ABSORPTION \u2014 BI-HIKE-6.25%-DAY-T+8-ABSORPTION-HAWKISH-HIKE-DOUBLE \u2014 NOV-CPI-3.01%-DOVISH-Day-T+23 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+13 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+20 \u2014 S&P-DJI-HSC-REMOVAL + FTSE-RUSSELL-HSC + MEDC/BRPT FTSE-GLOBAL-INDICES-REMOVAL Day T+3 ABSORPTION-CONTINUATION \u2014 IHSG-MON-DEC-21-RECONCILED-CLOSE-5,191.83-FRESHEST-Day-3-stale-anchor (Tue+Wed closes PENDING) \u2014 HOLIDAY-DATE-CORRECTION: Thu Dec 24 Cuti Bersama + Fri Dec 25 Christmas (prior logs had Dec 25 Thu / Dec 26 Fri \u2014 calendar-math error corrected) \u2014 WK-37-WEEKLY-REVIEW-DEFERRED-to-FRI-JAN-2",
+    "regime_label": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day-153 \u2014 crisis-track engagement gate FURTHER-ESCALATED STILL-BINDING Wk 36 Day 4 N/A \u2014 aggregate 0.75-1.25/5 vs 5/5 DE-ACTIVATION gap 3.75-4.25/5 BINDING across holiday-closure day",
     "universal_skip": true,
-    "universal_skip_reason": "Crisis-track engagement gate FURTHER-ESCALATED STILL-BINDING Wk 36 Day 3 PRE \u2014 Hard Rule 2026-07-17 forbids all new BUY entries; HSC-removal Day-T+2 absorption trajectory unfolding (Mon sesi I +0.17% partial-benign, Tue sesi PENDING at fire, Wed = LAST full session before Christmas-break for criterion (c) re-evaluation); IDR Stage 5 Day-52 pierced continuation \u2014 sub-17,750 criterion (a) 3-of-3 reversal STRUCTURALLY IMPOSSIBLE under HAWKISH-HIKE-DOUBLE + USD-strength overlay + Prabowo-70% countersignal; Fri Dec 11 jumbo Rp 2.85T net-sell structural reset Day-T+12 absorption criterion (d) 0.25-0.50/5; DQG-Day-220 outage 3-session sesi II backlog (Mon+Tue) + yfinance proxy-blocked + commodity APIs unavailable through tool compounds Data Quality Gate FAIL binding on all entry gates INDEPENDENTLY of crisis-gate; Christmas/NY thin-liquidity compound overlay with Thu Dec 25 + Fri Dec 26 + Thu Jan 1 IDX closures imminent",
+    "universal_skip_reason": "IDX CLOSED (Cuti Bersama Natal Thu Dec 24 + Christmas Day Fri Dec 25); crisis-track engagement gate FURTHER-ESCALATED STILL-BINDING; DQG-Day-221 outage; 36th consecutive zero-trade week FULL-CLOSE post-abbreviated 3-day Wk 36 Mon-Wed; 4-day holiday gap Thu Dec 24 \u2192 Sun Dec 27; next trading Mon Dec 28",
     "tickers_scanned": 50,
-    "candidates_ge_6": [],
-    "top_candidates_snippet": "Zero candidates clear crisis-track engagement gate on Wk 36 Day 3 PRE. Mechanical universal SKIP applied under 4-layer composite: (a) yfinance DQG-Day-220 outage (quotes unavailable through tool); (b) crisis-track gate binding on COMPOUND-SHOCK Day T+2 absorption; (c) 36th consecutive zero-trade week precedent; (d) Christmas/NY thin-liquidity compound overlay. Defensive-Quality Track SUSPENDED (regime remains DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day-152). Plan for /market-open 09:15 WIB: HOLD cash 100% (IDR 9,716,207,500); reconcile Mon Dec 21 sesi II + Tue Dec 22 sesi I+sesi II + Jisdor Mon+Tue backlog at open; no buy/sell orders; observe HSC-absorption Day T+2 last-full-session before Christmas-break."
+    "candidates_ge_6": 0,
+    "top_candidates_snippet": "None \u2014 IDX CLOSED holiday + universal SKIP under 4-layer composite gate; carry-forward prior Dec 23 pre-market scoring (all 2-4/10, zero \u22656)"
   },
   "activity": [
     {
