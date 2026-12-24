@@ -45078,27 +45078,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-19T02:18:13Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed. Crisis-track engagement gate ACTIVATED + MSCI STANDALONE consultation Day T+2 overlay + DQG Day-161 structural FAIL = universal pre-block across all 50 watchlist tickers. 27th consecutive zero-trade week Day 1 OPEN.",
-      "actions": [
-        {
-          "type": "skip",
-          "ticker": "BBRI",
-          "detail": "score 6/10; pre-blocked by crisis-track gate + MSCI consultation + DQG FAIL"
-        },
-        {
-          "type": "warning",
-          "detail": "IHSG Fri Oct 16 -11.57% cascade = deepest single-day since 1998 (28yr); MSCI STANDALONE 2-tier downgrade threat"
-        },
-        {
-          "type": "warning",
-          "detail": "TELEGRAM proxy-403 fallback to stdout per Fri precedent"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-19T04:44:17Z",
       "routine": "midday",
       "status": "success",
@@ -49120,6 +49099,22 @@
         {
           "type": "research",
           "detail": "Mon Dec 21 foreign net-SELL Rp 238.13B full-day reconciled (BBRI top net-sell Rp 175.45B); YTD Rp 105.966T cumulative"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T02:16:34Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed \u2014 IDX CLOSED (Cuti Bersama Natal Thu Dec 24 + Christmas Day Fri Dec 25). Universal no-op; 36th consecutive zero-trade week FULL-CLOSE confirmed. Portfolio 100% cash IDR 9,716,207,500 (0 positions). Next trading session Mon Dec 28.",
+      "actions": [
+        {
+          "type": "warning",
+          "detail": "IDX CLOSED today \u2014 Cuti Bersama Natal; no broker ops possible"
+        },
+        {
+          "type": "warning",
+          "detail": "Telegram proxy blocked HTTP 403 \u2014 notification printed locally only"
         }
       ]
     }
