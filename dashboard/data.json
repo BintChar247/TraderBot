@@ -2991,6 +2991,23 @@
       "trades_today": 0,
       "trades_this_week": 0,
       "notes": "IDX HOLIDAY \u2014 Christmas Day Thu Dec 24 2026 market CLOSED; NO TRADES; 100% cash Day 153 post-KLBF; 135th consecutive zero daily-P&L session (holiday roll-through); Wk 36 abbreviated 3-day week ALREADY FULL-CLOSED Wed Dec 23 \u2192 HOLIDAY-BRIDGE DAY 1 of 4-day gap; crisis-track engagement gate vacuously STILL BINDING across holiday bridge (0.50-1.75/5 vs 5/5 de-arm; gap 3.25-4.50/5); COMPOUND-SHOCK Day-T+3 absorption (S&P-DJI + FTSE-Russell HSC-removal + MEDC/BRPT FTSE-Global) rolling across holiday bridge; Tue Dec 22 close NOW RECONCILED 5,186.45 (-0.10% vs Mon Dec 21 close 5,191.83) via 5-source cluster; Wed Dec 23 close STILL PENDING \u2014 folds into Mon Dec 29 pre-market; peak equity unchanged 10,026,617,500; drawdown from peak -3.10% (deeply within -15% cap); daily P&L 0.00% (>-2% cap OK); weekly Wk 36 FULL-CLOSED 0.00% (>-5% cap OK \u2014 36th consecutive zero-weekly-P&L week lock-in CONFIRMED-FULL); NO halt triggers; env BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING but paper mode self-contained per scheduler override; next scheduled routine Mon Dec 29 07:00 WIB pre-market (Wk 37 Day 1 PRE after 4-day Christmas+Cuti-Bersama+weekend holiday gap)."
+    },
+    {
+      "date": "2026-12-25",
+      "day_label": "Day 187 \u2014 Wk 36 HOLIDAY BRIDGE DAY 2 / IDX CLOSED (Fri Dec 25 \u2014 Christmas Day actual) \u2014 Q4-2026-Week-13-Holiday-Day-5 \u2014 36TH CONSECUTIVE ZERO-TRADE WEEK HOLIDAY-BRIDGE LOCK-IN \u2014 Day 154 since KLBF hard-cut Jul 6 \u2014 136 consecutive sessions 0.00% daily P&L \u2014 Destry-HAWKISH-PIVOT-Day-37 \u2014 IDR-Stage-5-pierced-Day-54-vacuous \u2014 MSCI-STANDALONE-Day-T+71 \u2014 DQG-Day-222 \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-Day-T+16-ABSORPTION-vacuous \u2014 BI-HIKE-6.25%-DAY-T+9-ABSORPTION-HAWKISH-HIKE-DOUBLE-vacuous \u2014 NOV-CPI-3.01%-DOVISH-Day-T+24 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+14-2-WEEK-MILESTONE \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+21 \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-STRUCTURAL-RESET-Day-T+14 \u2014 S&P-DJI-HSC-REMOVAL + FTSE-RUSSELL-HSC + MEDC + BRPT FTSE-GLOBAL-INDICES-REMOVAL-COMPOUND-SHOCK-DAY-T+4-ABSORPTION-ACROSS-HOLIDAY-BRIDGE \u2014 IHSG-TUE-DEC-22-RECONCILED-CLOSE-5,186.45-FRESHEST-anchor-Day-3-stale-carry-across-holiday \u2014 IHSG-WED-DEC-23-close-STILL-PENDING \u2014 HOLIDAY-BRIDGE-DAY-2-of-4 (Thu Dec 24 Cuti Bersama + Fri Dec 25 Christmas + Sat-Sun Dec 26-27) \u2014 Mon Dec 28 first available session Wk 37 Day 1 \u2014 US markets CLOSED today Christmas Day \u2014 PRIOR-LOG-DATE-ERROR-CORRECTED (Thu Dec 24 Cuti Bersama Natal + Fri Dec 25 actual Christmas Day confirmed via multi-source Bisnis/Ajaib/Tempo/tradinghours/calendarlabs/ebc/katadata)",
+      "portfolio_value": 9716207500,
+      "cash": 9716207500,
+      "daily_pnl_idr": 0,
+      "daily_pnl_pct": 0.0,
+      "cumulative_pnl_pct": -2.84,
+      "ihsg_close": null,
+      "ihsg_close_basis": "IDX MARKET CLOSED Fri Dec 25 2026 \u2014 Christmas Day holiday (actual) per calendarlabs 2026 IDX holiday calendar + ebc.com 2026 trading hours (Christmas Day 25 Dec 2026 closed) + katadata nataru 2026 schedule citing BEI announcement + tempo.co 'IDX Stock Trade Closed During Christmas Mass Leave'. No trading session took place; no IHSG close print exists for today. Alpha carry basis Tue Dec 22 reconciled close 5,186.45 Day-3-stale across holiday bridge. Wed Dec 23 close STILL PENDING multi-source surface at 07:00 WIB fire; folds into Mon Dec 28 pre-market reconcile after 4-day holiday gap.",
+      "ihsg_cumulative_pct": -32.06,
+      "alpha_pct": 29.22,
+      "positions_count": 0,
+      "trades_today": 0,
+      "trades_this_week": 0,
+      "notes": "IDX HOLIDAY \u2014 Christmas Day Fri Dec 25 2026 market CLOSED (actual Christmas Day; prior logs had calendar-math error stating Thu Dec 25 \u2014 corrected to Fri Dec 25 Christmas + Thu Dec 24 Cuti Bersama Natal, confirmed via Bisnis/Ajaib/Tempo/tradinghours multi-source). NO TRADES; 100% cash Day 154 post-KLBF; 136th consecutive zero daily-P&L session (holiday roll-through Day 2 of 4-day gap); Wk 36 abbreviated 3-day week FULL-CLOSED Wed Dec 23 \u2192 HOLIDAY-BRIDGE DAY 2 of 4; crisis-track engagement gate vacuously STILL BINDING across holiday bridge (0.75-1.50/5 vs 5/5 de-arm; gap 3.50-4.25/5); COMPOUND-SHOCK Day-T+4 absorption (S&P-DJI + FTSE-Russell HSC-removal + MEDC/BRPT FTSE-Global) rolling vacuously across holiday bridge; Tue Dec 22 reconciled 5,186.45 FRESHEST anchor Day-3-stale carry across holiday; Wed Dec 23 close STILL PENDING WebSearch surface \u2014 folds into Mon Dec 28 pre-market; peak equity unchanged 10,026,617,500; drawdown from peak -3.10% (deeply within -15% cap); daily P&L 0.00% (>-2% cap OK); weekly Wk 36 FULL-CLOSED 0.00% (>-5% cap OK \u2014 36th consecutive zero-weekly-P&L week lock-in); NO halt triggers; US markets also CLOSED today (Christmas Day); env BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING but paper mode self-contained per scheduler override; next scheduled routine Mon Dec 28 07:00 WIB pre-market (Wk 37 Day 1 PRE after 4-day holiday gap)."
     }
   ],
   "positions": [],
@@ -45095,27 +45112,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-20T00:06:50Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Wk 27 Day 2 OPEN scan: 50 tickers screened; 1 candidate scoring \u22656 (BBRI); ALL pre-blocked by crisis-track engagement gate + MSCI STANDALONE consultation Day T+3 + DQG-Day-162 + BI RDG Day 1 TODAY. Book 100% cash maintained; alpha ~+32.09pp Fri Oct 16 provisional.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned"
-        },
-        {
-          "type": "research",
-          "detail": "1 candidate scored \u22656 (BBRI pre-blocked)"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 6/10 \u2014 Big-4 banking + BI RDG Day 1 TODAY; pre-blocked by crisis-track + MSCI + DQG"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-20T02:16:46Z",
       "routine": "market-open",
       "status": "warning",
@@ -49146,6 +49142,30 @@
           "detail": "No alerts: DD -3.10% from peak (within -15%); daily 0%; weekly 0%; no halt triggers"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-25T00:05:34Z",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "IDX CLOSED Christmas Day (Fri Dec 25, holiday-bridge Day 2 of 4); 50-ticker scan universal SKIP by definition; 0 candidates \u22656; portfolio 100% cash IDR 9.716B (0 positions); 36th consecutive zero-trade week lock-in; crisis-track engagement gate STILL BINDING (0.75-1.50/5 vs 5/5 de-arm); Tue Dec 22 reconciled 5,186.45 FRESHEST anchor Day-3-stale; next session Mon Dec 28.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned (vacuous \u2014 IDX closed Christmas Day)"
+        },
+        {
+          "type": "research",
+          "detail": "0 candidates scored \u22656 (universal SKIP; holiday-bridge Day 2 of 4)"
+        },
+        {
+          "type": "research",
+          "detail": "regime DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day154 \u2014 crisis-track engagement gate binding"
+        },
+        {
+          "type": "research",
+          "detail": "portfolio 100% cash IDR 9,716,207,500 \u2014 0 positions"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49182,31 +49202,12 @@
     "regime_summary": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day-147 \u2014 crisis-track gate FURTHER-ESCALATED BINDING \u2014 BI-HIKE-6.25% Day-T+2 absorption + FOMC-Dec-9-Warsh-HAWKISH-HIKE Day-T+9 HAWKISH-HIKE-DOUBLE; 35th consecutive zero-trade week target Day 5 LOCK-IN"
   },
   "research": {
-    "date": "2026-12-24",
-    "holiday": true,
-    "as_of_date": "2026-12-24",
-    "as_of_time": "07:00",
-    "as_of_label": "Thu Dec 24 pre-market fire 07:00 WIB \u2014 IDX CLOSED (Cuti Bersama Natal)",
-    "ihsg_last": 5191.83,
-    "ihsg_last_label": "Mon Dec 21 2026 reconciled close 7+-source (CNBC+Bisnis+Katadata+CNN+rctiplus+metrotvnews+databoks) FRESHEST Day-3-stale carry; Tue Dec 22 + Wed Dec 23 closes STILL PENDING at Thu 07:00 WIB fire (DQG-Day-221 outage; 2-day Tue+Wed backlog carries into 4-day holiday gap Thu Dec 24 \u2192 Sun Dec 27; next reconcile Mon Dec 28 pre-market)",
-    "candidates_scored_ge_6": 0,
-    "top_candidates": [],
-    "risks": [
-      "IDX-closed holiday gap 4-day Thu Dec 24 \u2192 Sun Dec 27: no fresh IHSG/Jisdor/foreign-flow data until Mon Dec 28; signal-blackout on criterion (c)(d) re-evaluation",
-      "Thin-liquidity Wk 37 abbreviated 3-day Mon Dec 28 - Wed Dec 30 (Thu Dec 31 + Fri Jan 1 closed) \u2014 2nd consecutive abbreviated 3-day week; year-end book-closing + MSCI STANDALONE Day T+74 overlay amplifies volatility",
-      "IDR Stage 5 Day-53 pierced structural continuation (Mon Jisdor 18,396.3 Day-3-stale carry); sub-17,750 criterion (a) 3-of-3 reversal structurally impossible under HAWKISH-HIKE-DOUBLE",
-      "DQG-Day-221 outage persistence: yfinance 403-blocked + GoAPI unset + 2-day Tue+Wed close backlog carries into holiday gap",
-      "2026 YTD foreign net-sell Rp 105.966T structural magnitude signal; no near-term criterion (d) re-arm path visible"
-    ],
-    "plan": [
-      "IDX CLOSED \u2014 no /market-open routine fires today; next market-open Mon Dec 28 09:15 WIB",
-      "NO-OP: no broker reconcile, no trades, no stop updates \u2014 all trading-mode operations N/A today",
-      "HOLD cash 100% (IDR 9,716,207,500) through 4-day holiday gap Thu Dec 24 \u2192 Sun Dec 27",
-      "36TH consecutive zero-trade week FULL-CLOSE confirmed mechanically (3-day abbreviated Wk 36 Mon-Wed Dec 21-23 completed 0 trades)",
-      "Mon Dec 28 07:00 WIB pre-market: reconcile Tue Dec 22 + Wed Dec 23 close backlog + Mon Dec 28 Jisdor + holiday-gap foreign-flow + HSC-removal Day T+7 absorption"
-    ]
+    "date": "2026-12-25",
+    "scanned": 50,
+    "candidates_ge_6": 0,
+    "status": "HOLIDAY \u2014 IDX CLOSED (Christmas Day) \u2014 mechanical universal SKIP"
   },
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25T07:00:00+07:00",
   "market": {
     "ihsg_close": 5200.12,
     "ihsg_close_basis": "Mon Dec 21 2026 sesi I provisional +0.17% 4-source cluster; sesi II PENDING",
@@ -49216,14 +49217,12 @@
     "ihsg_source": "Infobanknews + Kumparan + Rmol + Journalarta sesi I cluster convergent; sesi II PENDING"
   },
   "pre_market": {
-    "date": "2026-12-24",
-    "day_label": "Day 186 \u2014 Wk 36 Day 4 N/A (IDX CLOSED \u2014 Cuti Bersama Natal) \u2014 Q4-2026-Week-13-Day-4 \u2014 36TH CONSECUTIVE ZERO-TRADE WEEK FULL-CLOSE-POST-ABBREVIATED-3-DAY-WEEK \u2014 Day 153 since KLBF hard-cut Jul 6 \u2014 135th consecutive session 0.00% daily P&L target (no-op) \u2014 Destry-HAWKISH-PIVOT-Day-36 \u2014 IDR-Stage-5-pierced-Day-53-band-18,396.3-18,426 \u2014 MSCI-STANDALONE-Day-T+70 \u2014 DQG-Day-221 \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-TO-4.00-4.25%-Day-T+15-ABSORPTION \u2014 BI-HIKE-6.25%-DAY-T+8-ABSORPTION-HAWKISH-HIKE-DOUBLE \u2014 NOV-CPI-3.01%-DOVISH-Day-T+23 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+13 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+20 \u2014 S&P-DJI-HSC-REMOVAL + FTSE-RUSSELL-HSC + MEDC/BRPT FTSE-GLOBAL-INDICES-REMOVAL Day T+3 ABSORPTION-CONTINUATION \u2014 IHSG-MON-DEC-21-RECONCILED-CLOSE-5,191.83-FRESHEST-Day-3-stale-anchor (Tue+Wed closes PENDING) \u2014 HOLIDAY-DATE-CORRECTION: Thu Dec 24 Cuti Bersama + Fri Dec 25 Christmas (prior logs had Dec 25 Thu / Dec 26 Fri \u2014 calendar-math error corrected) \u2014 WK-37-WEEKLY-REVIEW-DEFERRED-to-FRI-JAN-2",
-    "regime_label": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day-153 \u2014 crisis-track engagement gate FURTHER-ESCALATED STILL-BINDING Wk 36 Day 4 N/A \u2014 aggregate 0.75-1.25/5 vs 5/5 DE-ACTIVATION gap 3.75-4.25/5 BINDING across holiday-closure day",
-    "universal_skip": true,
-    "universal_skip_reason": "IDX CLOSED (Cuti Bersama Natal Thu Dec 24 + Christmas Day Fri Dec 25); crisis-track engagement gate FURTHER-ESCALATED STILL-BINDING; DQG-Day-221 outage; 36th consecutive zero-trade week FULL-CLOSE post-abbreviated 3-day Wk 36 Mon-Wed; 4-day holiday gap Thu Dec 24 \u2192 Sun Dec 27; next trading Mon Dec 28",
-    "tickers_scanned": 50,
-    "candidates_ge_6": 0,
-    "top_candidates_snippet": "None \u2014 IDX CLOSED holiday + universal SKIP under 4-layer composite gate; carry-forward prior Dec 23 pre-market scoring (all 2-4/10, zero \u22656)"
+    "date": "2026-12-25",
+    "status": "idx_closed_christmas_day",
+    "candidates_count": 0,
+    "top_candidates": [],
+    "regime": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY154",
+    "note": "IDX CLOSED Christmas Day (holiday-bridge Day 2 of 4); universal SKIP; next session Mon Dec 28"
   },
   "activity": [
     {
