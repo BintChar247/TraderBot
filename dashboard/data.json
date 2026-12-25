@@ -45112,12 +45112,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-20T04:35:11Z",
-      "routine": "midday",
-      "status": "success",
-      "summary": "No open positions; nothing to cut or tighten. 27th consecutive zero-trade week continues."
-    },
-    {
       "timestamp": "2026-10-20T08:19:43Z",
       "routine": "daily-summary",
       "status": "warning",
@@ -49161,6 +49155,12 @@
           "detail": "Notification channel BLOCKED (Telegram 403 via agent proxy; message printed to stdout)"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-25T04:34:47Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "IDX closed Thu Dec 25 (Christmas Day holiday). 0 positions; no cuts, no stop tightenings, no thesis checks required. Market-closed holiday-bridge Day 2 inside Christmas + Cuti Bersama cluster."
     }
   ],
   "exposure": {

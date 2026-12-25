@@ -18931,3 +18931,14 @@ _(none — book fully de-risked Day 120 since Mon Jul 6 KLBF hard-cut; 100% cash
 - **RISK-STATE.json updated per STEP 5b:** daily_pnl_pct 0.0 / weekly_pnl_pct 0.0 / current_equity 9,716,207,500 / peak_equity 10,026,617,500 (unchanged) / drawdown_from_peak_pct -3.10 / trading_halted false / halt_reason null / updated 2026-12-24.
 - **Notification path:** scripts/notify.sh EOD summary dispatched per scheduler-mandated format; TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID exported inline per scheduler prompt.
 - **Next scheduled touchpoint:** Mon Dec 29 07:00 WIB pre-market (Wk 37 Day 1 PRE after 4-day Christmas + Cuti Bersama + weekend holiday gap; reconcile Wed Dec 23 close backlog + Jisdor spot + HSC-removal Day-T+6 absorption continuation; observe criterion-c/d re-evaluation window across holiday overlay).
+
+### 2026-12-25 11:30 WIB — MIDDAY SCAN (Day 187, Thu — Wk 36 HOLIDAY BRIDGE DAY 2 / IDX CLOSED — CHRISTMAS DAY)
+
+- **Fire context:** Scheduler cron `30 4 * * 1-5` fired on IDX-closed Christmas Day (cron doesn't know holidays). Routine template Step 8 "notification only if action was taken" overridden by scheduler prompt directive "If no actions taken: notify all healthy".
+- **Positions:** 0 (broker.sh positions → count=0; portfolio equity 9,716,207,500 / cash 9,716,207,500 / realised_pnl -294,172,500 / unrealised_pnl 0 — reconciled OK with Wed Dec 23 EOD + Thu Dec 24 holiday-bridge carry).
+- **Actions:** none. No -7% hard cuts (no positions). No +15/+20% stop tightenings (no positions). No thesis-break exits (no positions, no live market). STEP 2-7 all vacuous.
+- **Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING in process env**, but paper mode is self-contained per scheduler override ("broker.sh works in paper mode without API keys"); routine proceeded.
+- **Market context:** IDX CLOSED — Christmas Day holiday Thu Dec 25 2026. Fri Dec 26 Cuti Bersama continues cluster. 4-day market gap through weekend. Next trading session: Mon Dec 29 2026.
+- **Notification path:** scripts/notify.sh send dispatched per scheduler-mandated "all healthy" format ("📊 Midday 2026-12-25: All positions healthy. No action taken."). TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID exported inline per scheduler prompt; api.telegram.org:443 blocked by agent-proxy HTTP 403 — script fallback printed to stdout (designed behavior).
+- **Risk alerts:** none (vacuous — no positions). Daily P&L 0.00%, Weekly P&L 0.00% (36th consecutive zero-weekly-P&L week lock-in holiday-bridge carry), DD -3.10% from peak. No halt flags.
+- **Next scheduled touchpoint:** Fri Dec 26 cron fires fall through holiday the same way; Mon Dec 29 07:00 WIB pre-market is the first material next run (Wk 37 Day 1 PRE after 4-day holiday + weekend gap).
