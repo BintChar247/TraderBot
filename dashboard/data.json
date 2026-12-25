@@ -2994,20 +2994,20 @@
     },
     {
       "date": "2026-12-25",
-      "day_label": "Day 187 \u2014 Wk 36 HOLIDAY BRIDGE DAY 2 / IDX CLOSED (Fri Dec 25 \u2014 Christmas Day actual) \u2014 Q4-2026-Week-13-Holiday-Day-5 \u2014 36TH CONSECUTIVE ZERO-TRADE WEEK HOLIDAY-BRIDGE LOCK-IN \u2014 Day 154 since KLBF hard-cut Jul 6 \u2014 136 consecutive sessions 0.00% daily P&L \u2014 Destry-HAWKISH-PIVOT-Day-37 \u2014 IDR-Stage-5-pierced-Day-54-vacuous \u2014 MSCI-STANDALONE-Day-T+71 \u2014 DQG-Day-222 \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-Day-T+16-ABSORPTION-vacuous \u2014 BI-HIKE-6.25%-DAY-T+9-ABSORPTION-HAWKISH-HIKE-DOUBLE-vacuous \u2014 NOV-CPI-3.01%-DOVISH-Day-T+24 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+14-2-WEEK-MILESTONE \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+21 \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-STRUCTURAL-RESET-Day-T+14 \u2014 S&P-DJI-HSC-REMOVAL + FTSE-RUSSELL-HSC + MEDC + BRPT FTSE-GLOBAL-INDICES-REMOVAL-COMPOUND-SHOCK-DAY-T+4-ABSORPTION-ACROSS-HOLIDAY-BRIDGE \u2014 IHSG-TUE-DEC-22-RECONCILED-CLOSE-5,186.45-FRESHEST-anchor-Day-3-stale-carry-across-holiday \u2014 IHSG-WED-DEC-23-close-STILL-PENDING \u2014 HOLIDAY-BRIDGE-DAY-2-of-4 (Thu Dec 24 Cuti Bersama + Fri Dec 25 Christmas + Sat-Sun Dec 26-27) \u2014 Mon Dec 28 first available session Wk 37 Day 1 \u2014 US markets CLOSED today Christmas Day \u2014 PRIOR-LOG-DATE-ERROR-CORRECTED (Thu Dec 24 Cuti Bersama Natal + Fri Dec 25 actual Christmas Day confirmed via multi-source Bisnis/Ajaib/Tempo/tradinghours/calendarlabs/ebc/katadata)",
+      "day_label": "Day 187 Fri \u2014 Wk 36 HOLIDAY BRIDGE DAY 2 / IDX CLOSED (Christmas Day actual) \u2014 EOD 15:15 WIB fire \u2014 136 consecutive sessions 0.00% daily P&L \u2014 36TH CONSECUTIVE ZERO-TRADE WEEK HOLIDAY-BRIDGE \u2014 Day 154 since KLBF hard-cut Jul 6 \u2014 Destry-HAWKISH-PIVOT-Day-37 \u2014 IDR-Stage-5-pierced-Day-54-vacuous \u2014 MSCI-STANDALONE-Day-T+71 \u2014 DQG-Day-222 \u2014 FOMC-WARSH-HAWKISH-HIKE-25BP-Day-T+16-ABSORPTION-vacuous \u2014 BI-HIKE-6.25%-Day-T+9-ABSORPTION-HAWKISH-HIKE-DOUBLE-vacuous \u2014 NOV-CPI-3.01%-DOVISH-Day-T+24 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+14-2-WEEK-MILESTONE \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+21 \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-STRUCTURAL-RESET-Day-T+14 \u2014 S&P-DJI-HSC-REMOVAL + FTSE-RUSSELL-HSC + MEDC + BRPT FTSE-GLOBAL-INDICES-REMOVAL-COMPOUND-SHOCK-DAY-T+4-ABSORPTION-ACROSS-HOLIDAY-BRIDGE \u2014 IHSG-TUE-DEC-22-RECONCILED-5,186.45-FRESHEST-anchor-Day-3-stale-carry-across-holiday \u2014 IHSG-WED-DEC-23-close-STILL-PENDING-at-15:15-WIB-EOD-fire \u2014 HOLIDAY-BRIDGE-DAY-2-of-4 (Thu Dec 24 Cuti Bersama Natal + Fri Dec 25 Christmas + Sat-Sun Dec 26-27) \u2014 Mon Dec 28 first available session Wk 37 Day 1 \u2014 US markets ALSO CLOSED today Christmas Day",
       "portfolio_value": 9716207500,
       "cash": 9716207500,
       "daily_pnl_idr": 0,
       "daily_pnl_pct": 0.0,
       "cumulative_pnl_pct": -2.84,
       "ihsg_close": null,
-      "ihsg_close_basis": "IDX MARKET CLOSED Fri Dec 25 2026 \u2014 Christmas Day holiday (actual) per calendarlabs 2026 IDX holiday calendar + ebc.com 2026 trading hours (Christmas Day 25 Dec 2026 closed) + katadata nataru 2026 schedule citing BEI announcement + tempo.co 'IDX Stock Trade Closed During Christmas Mass Leave'. No trading session took place; no IHSG close print exists for today. Alpha carry basis Tue Dec 22 reconciled close 5,186.45 Day-3-stale across holiday bridge. Wed Dec 23 close STILL PENDING multi-source surface at 07:00 WIB fire; folds into Mon Dec 28 pre-market reconcile after 4-day holiday gap.",
+      "ihsg_close_basis": "IDX MARKET CLOSED Fri Dec 25 2026 \u2014 Christmas Day holiday (actual) per multi-source calendarlabs/ebc.com/katadata/tempo.co/Bisnis/Ajaib/tradinghours. No trading session; alpha carry basis Tue Dec 22 reconciled close 5,186.45 Day-3-stale across holiday bridge. Wed Dec 23 close STILL PENDING multi-source surface at 15:15 WIB EOD fire; folds into Mon Dec 28 pre-market reconcile after 4-day holiday gap.",
       "ihsg_cumulative_pct": -32.06,
       "alpha_pct": 29.22,
       "positions_count": 0,
       "trades_today": 0,
       "trades_this_week": 0,
-      "notes": "IDX HOLIDAY \u2014 Christmas Day Fri Dec 25 2026 market CLOSED (actual Christmas Day; prior logs had calendar-math error stating Thu Dec 25 \u2014 corrected to Fri Dec 25 Christmas + Thu Dec 24 Cuti Bersama Natal, confirmed via Bisnis/Ajaib/Tempo/tradinghours multi-source). NO TRADES; 100% cash Day 154 post-KLBF; 136th consecutive zero daily-P&L session (holiday roll-through Day 2 of 4-day gap); Wk 36 abbreviated 3-day week FULL-CLOSED Wed Dec 23 \u2192 HOLIDAY-BRIDGE DAY 2 of 4; crisis-track engagement gate vacuously STILL BINDING across holiday bridge (0.75-1.50/5 vs 5/5 de-arm; gap 3.50-4.25/5); COMPOUND-SHOCK Day-T+4 absorption (S&P-DJI + FTSE-Russell HSC-removal + MEDC/BRPT FTSE-Global) rolling vacuously across holiday bridge; Tue Dec 22 reconciled 5,186.45 FRESHEST anchor Day-3-stale carry across holiday; Wed Dec 23 close STILL PENDING WebSearch surface \u2014 folds into Mon Dec 28 pre-market; peak equity unchanged 10,026,617,500; drawdown from peak -3.10% (deeply within -15% cap); daily P&L 0.00% (>-2% cap OK); weekly Wk 36 FULL-CLOSED 0.00% (>-5% cap OK \u2014 36th consecutive zero-weekly-P&L week lock-in); NO halt triggers; US markets also CLOSED today (Christmas Day); env BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING but paper mode self-contained per scheduler override; next scheduled routine Mon Dec 28 07:00 WIB pre-market (Wk 37 Day 1 PRE after 4-day holiday gap)."
+      "notes": "EOD 15:15 WIB \u2014 IDX HOLIDAY Christmas Day Fri Dec 25 2026 market CLOSED (actual). NO TRADES; 100% cash Day 154 post-KLBF; 136th consecutive zero daily-P&L session (holiday roll-through Day 2 of 4-day gap). Wk 36 abbreviated 3-day week FULL-CLOSED Wed Dec 23 \u2192 HOLIDAY-BRIDGE DAY 2 of 4. Crisis-track engagement gate STILL BINDING vacuously across holiday bridge (0.75-1.50/5 vs 5/5 de-arm; gap 3.50-4.25/5). COMPOUND-SHOCK Day-T+4 absorption (S&P-DJI + FTSE-Russell HSC-removal + MEDC/BRPT FTSE-Global) rolling vacuously across holiday bridge. Tue Dec 22 reconciled 5,186.45 FRESHEST anchor Day-3-stale carry across holiday. Wed Dec 23 close STILL PENDING WebSearch surface \u2014 folds into Mon Dec 28 pre-market. Peak equity unchanged 10,026,617,500; drawdown from peak -3.10% (deeply within -15% cap). Daily P&L 0.00% (>-2% cap OK); weekly Wk 36 FULL-CLOSED 0.00% (>-5% cap OK \u2014 36th consecutive zero-weekly-P&L week lock-in). NO halt triggers. US markets ALSO CLOSED today Christmas Day (no overnight US seed for Mon Dec 28). Next material routine: Mon Dec 28 07:00 WIB pre-market after 4-day Cuti Bersama+Christmas+weekend holiday gap."
     }
   ],
   "positions": [],
@@ -45103,7 +45103,7 @@
     "max_positions": 6,
     "trades_this_week": 0,
     "max_new_trades_week": 3,
-    "updated": "2026-12-23",
+    "updated": "2026-12-25",
     "crisis_track_gate_active": true,
     "crisis_track_score": "1.0/5",
     "crisis_track_required": "5.00/5",
@@ -45111,18 +45111,6 @@
     "crisis_track_note": "FURTHER-ESCALATED Wk 36 Day 1 CLOSE COMPOUND-SHOCK Day-T+0 \u2014 BI-HIKE-6.25% Day T+5 absorption; FOMC-Warsh-HAWKISH-HIKE 25bp to 4.00-4.25% Day T+12 absorption; HAWKISH-HIKE-DOUBLE compound; Fri Dec 11 ASING-KABUR Rp 2.85T structural-reset Day T+10 absorption + Mon Dec 21 sesi I asing Rp 246.53B jual-bersih reinforcement; IDR-Stage-5-pierced-Day-50; S&P-DJI HSC-removal Day-T+0; FTSE Russell parallel HSC + MEDC + BRPT Day-T+0; Hard Rule 2026-07-17 binding"
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-20T08:19:43Z",
-      "routine": "daily-summary",
-      "status": "warning",
-      "summary": "EOD 2026-10-20 Wk 27 Day 2 CLOSE: equity IDR 9,716,207,500 unchanged; day P&L 0.00% (87 consecutive zero-P&L sessions); 0 positions 100% cash Day 93; IHSG Tue Oct 20 close PENDING multi-source cluster not surfaced at 15:15 WIB fire (Mon Oct 19 ALSO still pending = 2-day backlog; Fri Oct 16 single-source 5,185.11 provisional carry); alpha provisional +32.09pp Fri Oct 16 basis \u2014 approaches/surpasses prior trial high water +24.91% by ~+7pp pending reconciliation; 27TH CONSECUTIVE ZERO-TRADE WEEK Day 2 CLOSE; crisis-track engagement gate FURTHER-ESCALATED 0.00-0.50/5 persists + MSCI STANDALONE consultation Day T+3 + DQG-Day-162 outage + BI RDG Day 1 TODAY binary catalyst same-day; no risk alerts (daily 0.00% / weekly 0.00% / DD -3.10% / no halt flags)",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "Day 134 EOD snapshot committed; IHSG Tue Oct 20 close PENDING multi-source (Mon Oct 19 also pending; 2-day backlog); dashboard+RISK-STATE updated"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-20T08:20:00Z",
       "routine": "daily-summary",
@@ -49161,6 +49149,30 @@
       "routine": "midday",
       "status": "success",
       "summary": "IDX closed Thu Dec 25 (Christmas Day holiday). 0 positions; no cuts, no stop tightenings, no thesis checks required. Market-closed holiday-bridge Day 2 inside Christmas + Cuti Bersama cluster."
+    },
+    {
+      "timestamp": "2026-12-25T08:19:04Z",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD 2026-12-25 (Christmas Day \u2014 IDX CLOSED): IDR 9,716,207,500 (0.00% day; -2.84% cum). Alpha +29.22pp Day-3-stale carry vs IHSG -32.06% (Tue Dec 22 reconciled anchor). 0 positions, 100% cash, 0/3 trades Wk 36 (abbreviated 3-day week full-closed Wed Dec 23). 136th consecutive zero daily-P&L session. DD -3.10% from peak. No halt flags. Holiday-bridge Day 2 of 4.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 187 holiday-bridge EOD snapshot committed"
+        },
+        {
+          "type": "event",
+          "detail": "IDX CLOSED Fri Dec 25 Christmas Day actual (prior Dec 24 Christmas label corrected via multi-source Bisnis/Ajaib/Tempo/tradinghours)"
+        },
+        {
+          "type": "risk",
+          "detail": "No halt triggers; crisis-track gate STILL BINDING vacuously across holiday bridge"
+        },
+        {
+          "type": "process",
+          "detail": "Telegram api.telegram.org:443 proxy-blocked HTTP 403 \u2014 script stdout fallback dispatched"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49202,7 +49214,7 @@
     "candidates_ge_6": 0,
     "status": "HOLIDAY \u2014 IDX CLOSED (Christmas Day) \u2014 mechanical universal SKIP"
   },
-  "last_updated": "2026-12-25T07:00:00+07:00",
+  "last_updated": "2026-12-25T15:15:00+07:00",
   "market": {
     "ihsg_close": 5200.12,
     "ihsg_close_basis": "Mon Dec 21 2026 sesi I provisional +0.17% 4-source cluster; sesi II PENDING",
