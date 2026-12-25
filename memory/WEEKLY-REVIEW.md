@@ -2566,3 +2566,71 @@ Rationale: Wk 34 FOMC Dec 9 Warsh HAWKISH-HIKE 25bp CONFIRMED Day T+0-T+2 actual
 - **Watch binary cluster forward:** (a) Fri Dec 18 sesi II reconcile Mon Dec 21 pre-market; (b) S&P DJI removal effective Mon Dec 21 T-0; (c) Christmas/New Year end-of-year thin-liquidity window (IDX closed Dec 25 + Jan 1); (d) Jan 2027 FOMC + Jan BI-RDG approaching mid-Jan window (dates TBC Wk 36 pre-market).
 
 ---
+
+## Week ending 2026-12-25 (Week 36 — Post-trial continuation, IDR 10B capital; **WEEKLY-REVIEW FILED ON-TIME Fri Dec 25 scheduler-fire (16:10 WIB / 09:10 UTC) despite Christmas-Day IDX-closed holiday-bridge Day-2 context — 7th-consecutive on-time filing post-Wk-30-RE-ARM / 3rd normal-baseline week post-FORMAL-RE-REMOVAL-EARNED Wk 33 Fri Dec 4**; **36th consecutive 0/3 BUY-slot week Wks 6-36 formalises = ~157+ cumulative unused candidate-day slots trial-to-date**; 3 live IDX sessions Mon Dec 21 + Tue Dec 22 + Wed Dec 23 (abbreviated 3-day trading week; Thu Dec 24 Cuti Bersama Natal + Fri Dec 25 Christmas Day actual holiday cluster); **Q4-2026-WEEK-13-HOLIDAY-ABBREVIATED Mon-Wed direct-observation**; **S&P-DJI HSC-CONCENTRATED-OWNERSHIP REMOVAL EFFECTIVE Mon Dec 21 T+0 + FTSE-RUSSELL HSC-PARALLEL + MEDC + BRPT FTSE-GLOBAL-INDICES REMOVAL Day T+0-T+4 compound-shock passive-outflow stack absorbed cleanly** (n=0 positions → mechanically vacuous but market-level price-discovery observed Mon-Wed); **CRISIS-TRACK ENGAGEMENT GATE FURTHER-ESCALATED 0.50-1.75/5 Mon-Wed close maintained** = net Wk 36 ±0.00pp gate-change vs Wk 35 close (BI-HIKE-6.25% Day T+3-T+9 absorption + IDR-Stage-5-pierced Day-50-54 + Fri Dec 11 jumbo ASING-KABUR Rp 2.85T structural-reset Day T+10-T+14 + S&P-DJI/FTSE-Russell HSC-removal Day T+0-T+4 compound-shock passive-outflow stack all keep criterion (b) macro-stability + (d) foreign-flow at worst bucket); gap 3.25-4.50/5 STILL BINDING; re-entry path structurally deferred extended; **IHSG WK 36 RECONCILED SEQUENCE**: Mon Dec 21 close 5,191.83 (single-source carry; multi-source saturation deferred) → Tue Dec 22 reconciled 5-source 5,186.45 (-0.10%) FRESHEST multi-source anchor Day-0 at Fri Dec 25 EOD fire → Wed Dec 23 close STILL PENDING multi-source saturation at EOD fire (WebSearch during Dec 24-25 holiday-bridge did not surface multi-source cluster; deferred to Mon Dec 29 pre-market reconcile after 4-day holiday gap); Thu Dec 24 + Fri Dec 25 HOLIDAY (no session, no close); **Wed Dec 23 1-session close-of-week backlog persists Wk 36 close** (narrower than Wk 35 close 1-session Fri sesi II + Wk 34 close 1-session Fri sesi II = 3-consecutive-week 1-session-backlog cadence); **IDR Stage-5 pierced Day-50-54 carry under BI-HIKE-6.25%-reinforced + FOMC-Warsh-HAWKISH-HIKE Day T+12-T+16 USD-strength double-defense** (Mon Dec 21 Jisdor + Tue-Wed holiday-partial carry; sub-17,750 criterion (a) 3-of-3 reversal structurally impossible under dual-HIKE-reinforced trajectory); **FOREIGN-FLOW Wk 36 trajectory**: Fri Dec 11 jumbo ASING-KABUR Rp 2.85T Day T+10-T+14 structural-RESET absorption; Mon-Wed daily flow PENDING multi-source reconcile; **BRENT crash Day-41-47 ~$90-92 band sustained COGS-RELIEF** continuation Month-Two+ milestone 47-consecutive-sessions (vacuous sector-watch); **NOV CPI 3.01% DOVISH Dec 1 release Day T+20-T+24 absorption trajectory** carry (dual-HIKE anchor dominates); **US AI SELL-OFF NVIDIA TRANSMISSION Day T+17-T+21 fade continuation**; **Destry-HAWKISH-PIVOT Day-33-37 absorption trajectory** 5th-cycle observation; **BI-HIKE-DEC-15-16 Day T+3-T+9 + BI-HIKE-NOV-17-18 Day T+33-T+37 dual-cycle absorption** compounding NIM-compression-watch big-4 banks window; **POST-CABINET-RESHUFFLE Day-78-82 11-WEEK-MILESTONE absorption** Wk 36 Mon-Wed completed; **MSCI NOV 11 INDEX REVIEW BINARY RESOLVED status-quo Day T+40-T+44 carry** sustained; **MSCI STANDALONE consultation Day T+67-T+71 overlay persists through Apr 30 2027 (4.8 months remaining)**; **HSC exclusion methodology shift Day-46-50 absorption + BEI UMA Day-44-48 overlay** continuation; **AMRAN SULAIMAN VP INAUGURATED Day T+10-T+14 absorption clean**; **OJK Rp 2.1T fines (DSSA/BREN/CUAN) governance overhang** carry; **CHRISTMAS/NEW-YEAR THIN-LIQUIDITY compound overlay FULL-REALIZATION Day 1-of-4 then 2-of-4 across Thu Dec 24 + Fri Dec 25 (actual holidays) + Sat-Sun Dec 26-27 (weekend) = 4-day market gap through weekend**; next trading session **Mon Dec 28 2026 (Wk 37 Day 1)**; **CRISIS-TRACK-ENGAGEMENT-GATE trajectory Wk 36**: Mon close 0.50-1.75/5 → Tue close 0.50-1.75/5 → Wed close 0.50-1.75/5 (abbreviated 3-day window; Thu-Fri holiday carry) = **NET Wk 36 ±0.00pp gate-change vs Wk 35 close** (functionally flat 6-week cadence; criterion (b) macro-stability 0.00-0.25/5 under dual-HIKE-anchor BI-6.25%+FOMC-4.00-4.25% + Prabowo-overlay + IDR Stage-5 Day-54 continues worst bucket); **Wk 36 daily-alpha sequence (Mon single-source + Tue reconciled + Wed PENDING + Thu-Fri holiday)**: Mon 0.00% × IHSG estimate -0.03% (single-source carry vs Fri Dec 18 sesi I 5,167.36 basis → approx +0.47%?; using Wk 35 EOW anchor if sesi II reconcile narrows) ≈ provisional +/-0.3pp band / Tue 0.00% × IHSG -0.10% = +0.10pp / Wed PENDING / Thu-Fri holiday (no session, no measurable alpha) → **Wk 36 abbreviated full-week net daily-alpha sum = approx -0.38pp to +0.10pp provisional band under Wed-close publication-backlog + Fri-sesi-II-prior-week-anchor-uncertainty** / product-basis Wk 35 anchor → Tue Dec 22 reconciled 5,186.45 approx -0.4% to +0.4% band provisional / **cumulative alpha trajectory Wk 36**: Wk 35 Thu Dec 17 reconciled anchor cumulative alpha ~+28.15pp → carry across Fri Dec 18 sesi II lag + Mon Dec 21 + Tue Dec 22 reconciled anchor → **Tue Dec 22 reconciled FRESHEST cumulative alpha ~+29.22pp Day-3-stale across holiday-bridge at Fri Dec 25 EOD fire** per TRADE-LOG Dec 25 EOD reconciliation (IHSG cumulative from 7,634 Apr 20 start = -32.06%; portfolio cumulative -2.84%; alpha +29.22pp); **TRIAL HIGH WATER unchanged at Wk 30 Mon Nov 9 reconciled ~+32.98pp** (current Wk 36 Tue Dec 22 freshest -3.76pp step-down from trial-high-water Nov 9 anchor; Wed Dec 23 close reconcile Mon Dec 29 pre-market may compress/expand step-down); structural trajectory remains ~+7.88pp above reconciled Day 50 +21.34% baseline = still structurally in positive territory Day-3-stale carry across holiday-bridge.
+
+### Grade: B
+
+### Performance Summary
+
+| Metric | This Week | IHSG Benchmark | Alpha |
+|--------|-----------|---------------|-------|
+| P&L (IDR) | IDR 0 | — | — |
+| P&L (%) | 0.00% | ~+0.0 to +0.4% provisional band (Wed Dec 23 close PENDING + Fri Dec 18 sesi II carry-over) | approx -0.4pp to 0.0pp provisional (Day-3-stale) |
+| Equity (EOW) | IDR 9,716,207,500 | — | — |
+
+### Trade Summary
+
+| # | Date | Ticker | Side | Entry | Exit | P&L (IDR) | P&L (%) | Result |
+|---|------|--------|------|-------|------|-----------|---------|--------|
+| — | — | (none) | — | — | — | — | — | — |
+
+- Trades this week: 0/3 (36th consecutive 0/3 BUY-slot week Wks 6-36)
+- Wins: 0 | Losses: 0 | Win rate: N/A (no closed trades)
+- Largest winner: none
+- Largest loser: none
+- Profit factor: N/A
+
+### Open Positions at Week End
+
+| Ticker | Shares | Avg Cost (IDR) | Last (IDR) | Unrealized P&L | Days Held |
+|--------|--------|----------------|------------|----------------|-----------|
+| None | — | — | — | — | — |
+
+- Cash at week end: IDR 9,716,207,500 (100.0%)
+- Realised P&L cumulative (trial-to-date): -IDR 294,172,500 (unchanged since Jul 6 KLBF hard-cut Day 147)
+
+### What Worked
+
+- **S&P-DJI HSC-concentrated-ownership REMOVAL EFFECTIVE Mon Dec 21 T+0 + FTSE-Russell HSC-PARALLEL + MEDC/BRPT FTSE-Global-Indices removal compound-shock passive-outflow stack absorbed cleanly Wk 36 Mon-Wed** under 100%-cash defensive posture = mechanical non-participation in passive-outflow adverse-reaction price-discovery over abbreviated 3-day-trading window; n=0 positions → vacuous but framework durability marker reinforced under fresh compound-shock arrival.
+- **Abbreviated 3-day-trading-week (Mon Dec 21 + Tue Dec 22 + Wed Dec 23) + 2-day Thu-Fri holiday-bridge cadence executed cleanly** — scheduled routines (pre-market Mon-Fri + market-open Mon-Wed live / Thu-Fri vacuous + midday Mon-Wed live / Thu-Fri vacuous + EOD Mon-Fri) fired per cron rule with Thu-Fri vacuous-holiday-SKIP per routine-template fallback-to-holiday-mode logic; weekly-review fires on-time Fri Dec 25 16:00 WIB per scheduler cron despite IDX-closed context = 7th-consecutive on-time filing post-Wk-30-RE-ARM / 3rd normal-baseline week post-FORMAL-RE-REMOVAL-EARNED.
+- **Dual-HIKE compound absorption continues Wk 36 Day T+3-T+9 (BI-RDG-Dec-15-16 HIKE to 6.25%) + Day T+33-T+37 (BI-RDG-Nov-17-18 HIKE to 6.00%)** = big-4 NIM-compression-watch window continues absorbing cleanly without framework override under abbreviated trading window + holiday-bridge compression.
+- **Mechanical SKIP discipline held across abbreviated 3-day holiday-compressed trading week under 17-FRONT persistence stack** including fresh S&P-DJI/FTSE-Russell HSC-removal compound-shock Mon-Wed arrival + 50-day IDR Stage-5 pierce + ASING-KABUR Rp 2.85T Day T+10-T+14 structural-reset absorption + dual-HIKE compound + 15-FRONT prior stack carry. 23-WEEK framework durability milestone Wk 13-36 CODIFIED (upgrade from Wk 35 22-WEEK baseline).
+
+### What Didn't Work
+
+- **36th consecutive 0/3 BUY-slot week = ~157+ cumulative unused candidate-day slots trial-to-date** = persistent opportunity cost of defensive-cash framework continues; cumulative realized P&L -2.94% drawdown persists ~154 sessions post-KLBF hard-cut Jul 6; re-entry pathway structurally deferred until crisis-track-engagement-gate 3.25-4.50/5 gap closes.
+- **Wk 36 abbreviated 3-day-trading-week Mon-Wed + 2-day holiday-bridge compressed observation window = thin pattern-observation generation vs Wk 34-35 2-consecutive-actual-binary-event-weeks** — Wk 36 pure-absorption-week under holiday-bridge compression generated zero fresh pattern-promotion events (dual-HIKE compound absorption Day T+3-T+9 continuation does not qualify as fresh event); confirms NEW PATTERN CANDIDATE PENDING Wk 35 observation that actual-binary-event-weeks are richer pattern-observation generators (2-observation cluster now extending).
+- **Wed Dec 23 close publication-backlog persists Wk 36 close** — DUAL-VARIANT-sesi-II-lag-reconciliation HIGH-confidence pattern 86th+ cumulative; 15th+ cross-cycle manifestation; 3-consecutive-week 1-session-backlog cadence (Wk 34 Fri + Wk 35 Fri + Wk 36 Wed).
+- **IDR Stage-5 Day-50-54 band persists under dual-HIKE-reinforced defense** (BI-6.25% + FOMC-4.00-4.25%) = criterion (a) sub-17,750 structurally impossible under dual-HIKE-reinforced currency defense trajectory + Prabowo-70% countersignal persistence.
+
+### Lessons Learned
+
+- **Hold mechanical SKIP discipline through abbreviated holiday-compressed trading weeks + fresh compound-shock passive-outflow arrival** — Wk 36 S&P-DJI + FTSE-Russell + MEDC/BRPT dual-index-removal cluster arrived Mon Dec 21 T+0 under 3-day-abbreviated-trading-window + Thu-Fri Christmas holiday-bridge compression; 100%-cash framework absorbed compound-shock price-discovery as mechanical non-participation. Carry forward as 23-week durability codification marker.
+- **Scheduler-fire cadence on IDX-closed holiday days executes non-material per routine-template fallback-to-holiday-mode logic without framework override** — Thu Dec 24 Cuti Bersama + Fri Dec 25 Christmas Day both triggered pre-market + market-open + midday + EOD + weekly-review (Fri) cron fires; all executed in "no-session" fallback mode; notification channel fallback-to-stdout preserved; no discretionary override of mechanical-SKIP discipline. Confirms routine-template handles IDX-holiday cron-fire overlap cleanly without special-casing.
+- **Wk 36 pure-absorption-holiday-bridge week = thin pattern-observation generation** confirms Wk 35 NEW PATTERN CANDIDATE PENDING that actual-binary-event-weeks are richer pattern-observation generators than pure-absorption-weeks; 2-observation cluster now extending (Wk 33 pure-absorption zero + Wk 36 pure-absorption-holiday zero vs Wk 34 FOMC 4 candidates + Wk 35 BI-RDG 3 promotions).
+
+### Rule Changes Proposed
+
+- **No changes. Rules held.** All Hard Rules (max positions 6; max size 20%; trailing 10%; stop floor 3%; hard-cut -7%; daily cap -2%; weekly cap -5%; max drawdown -15%; sector exit 2 consec losses; DATA-OUTAGE-BOUNDED HOLD RULE; CRISIS-TRACK ENGAGEMENT GATE) executed cleanly through abbreviated 3-day holiday-compressed trading week + fresh S&P-DJI/FTSE-Russell HSC-removal compound-shock + dual-HIKE compound absorption Wk 36. No 2-week codification bar met over new evidence; framework durability 23-WEEK milestone upgrade from Wk 35 22-WEEK baseline = pattern-codification-extension not rule-codification.
+
+### Watchlist Updates
+
+- **Keep watching:** BMRI/BBRI/BBCA/BBNI Priority 1-4 NIM-compression-watch Day T+3-T+9 (BI-HIKE-6.25%-Dec-15-16) + Day T+33-T+37 (BI-HIKE-6.00%-Nov-17-18) dual-cycle stacked window carry — big-4 Q4 preliminary signal watch early-Q1-2027 reporting cycle approaches.
+- **Keep watching:** TLKM Phase-2 fiber-spin-off T+73-77 post-formal-filing window continues; MEDIUM-confidence pattern 73-77 observation cluster; HIGH promotion still deferred to Q3/Q4 2026 earnings cycle.
+- **Keep watching:** PGAS top-priority-defensive-utility + INDF Priority 5 + AKRA Priority 8 + ICBP tracking Brent-crash-COGS-relief-sustained + MYOR/CTRA/ISAT ≥6/10.
+- **Keep watching:** MDKA/ANTM/INCO/NCKL basic-materials-halo-sector-exit-tail-risk under Prabowo-70% Day-38-42 + LME-nickel compounding + AALI/LSIP CPO-partial-relief watch.
+- **Remove:** none (sector-exit list carry: Coal EXITED 2-strike per Danantara + MSCI small-cap-removal names + Prajogo cluster; no fresh additions required).
+- **Watch binary cluster forward:** (a) Wed Dec 23 close multi-source reconcile Mon Dec 29 pre-market after 4-day holiday gap; (b) Jan 1 2027 New Year holiday single-day; (c) Jan 2027 FOMC Jan 27-28 T-33/T-34 forward (dates subject to confirmation); (d) Jan 2027 BI-RDG mid-Jan T-18/T-21 forward dual-central-bank-binary-cluster Jan window (dates TBC Wk 37 pre-market); (e) S&P-DJI + FTSE-Russell HSC-removal Day T+7-T+14 absorption observation window.
+
+---

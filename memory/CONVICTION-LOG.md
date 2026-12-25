@@ -209,4 +209,19 @@ _(Weekly review appends observations here when patterns emerge)_
 - **Candidate-day SKIP log Wk 34**: Mon Dec 7 BBCA + BBRI 6/10 score universally gate-blocked; Tue-Fri no fresh ≥6 candidates surfaced; cumulative Wks 6-34 ~149+ unused slot-days
 - **Framework durability 21-WEEK milestone Wk 13-34** validates non-amendment discipline under FIRST ACTUAL materialized central-bank-binary-event absorption (FOMC Dec 9 Warsh HAWKISH-HIKE 25bp CONFIRMED Day T+0-T+2) = calibration data structurally frozen at 3 historical hard-cuts until framework de-escalation or forward entry resumption; no new HIGH/MEDIUM/LOW tier observations possible under 0/3 BUY-slot continuation
 
+## Week 35 (2026-12-18) — Weekly Review Entry
+
+- **0 closed trades Wk 35**: 35th consecutive zero-trade week; no individual call log rows to append
+- **Calibration summary unchanged**: 3 closed samples trial-to-date (BBRI MEDIUM -8.28%; ADRO MEDIUM -7.84%; KLBF HIGH -21.16%); 0% HIGH win rate on 1/1; 0% MEDIUM win rate on 2/2; insufficient sample for statistical calibration inference (need ≥3 closes per tier)
+- **Candidate-day SKIP log Wk 35**: all Mon-Fri sessions universally gate-blocked under BI-RDG Dec 15-16 HIKE to 6.25% T-1/T-2/T+0/T+1/T+2 + dual-HIKE compound + IDR Stage-5 Day-45-49 + crisis-track gate FURTHER-ESCALATED 0.50-1.75/5; cumulative Wks 6-35 ~154+ unused slot-days
+- **Framework durability 22-WEEK milestone Wk 13-35** validates non-amendment discipline under DUAL actual materialized central-bank-binary events in 7-session window (FOMC Dec 9 + BI-RDG Dec 15-16); calibration data structurally frozen
+
+## Week 36 (2026-12-25) — Weekly Review Entry
+
+- **0 closed trades Wk 36**: 36th consecutive zero-trade week; no individual call log rows to append
+- **Calibration summary unchanged**: 3 closed samples trial-to-date (BBRI MEDIUM -8.28%; ADRO MEDIUM -7.84%; KLBF HIGH -21.16%); 0% HIGH win rate on 1/1; 0% MEDIUM win rate on 2/2; insufficient sample for statistical calibration inference (need ≥3 closes per tier)
+- **Candidate-day SKIP log Wk 36**: 3 live sessions Mon Dec 21 + Tue Dec 22 + Wed Dec 23 (abbreviated 3-day trading week; Thu-Fri Christmas holiday); all 3 sessions universally gate-blocked under S&P-DJI/FTSE-Russell HSC-removal compound-shock Day T+0-T+2 + BI-HIKE-6.25% Day T+3-T+9 + IDR Stage-5 Day-50-54 + ASING-KABUR Rp 2.85T Day T+10-T+14 structural-reset + crisis-track gate FURTHER-ESCALATED 0.50-1.75/5 Mon-Wed close maintained. Cumulative Wks 6-36 ~157+ unused slot-days
+- **Framework durability 23-WEEK milestone Wk 13-36** validates non-amendment discipline under abbreviated 3-day holiday-compressed trading week + fresh S&P-DJI/FTSE-Russell HSC-removal compound-shock passive-outflow stack Mon Dec 21 T+0; calibration data structurally frozen at 3 historical hard-cuts; no new HIGH/MEDIUM/LOW tier observations possible under 0/3 BUY-slot continuation
+- **HIGH vs MEDIUM calibration gap monitoring**: 1-sample HIGH (KLBF -21.16%) vs 2-sample MEDIUM (BBRI -8.28%, ADRO -7.84%); HIGH win rate 0% ≤ MEDIUM win rate 0% — insufficient resolution to flag calibration issue; structural flag per Wk 12 DATA-OUTAGE-BOUNDED HOLD RULE codification mitigates KLBF-class failure mode going forward; 3+-week calibration-issue bar not met (requires MEDIUM > HIGH over 3+ weeks with populated samples both tiers)
+
 ---

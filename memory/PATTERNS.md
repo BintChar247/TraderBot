@@ -155,3 +155,31 @@ _Purpose: give the bot institutional memory about how IDX instruments actually b
 **FRAMEWORK DURABILITY MARKER PATTERNS.md Wk 35 = 22-WEEK durability Wk 13-35** with zero discretionary drift under DUAL actual central-bank-binary materialization within 7-session window (FOMC Dec 9 + BI-RDG Dec 15-16) + 35th consecutive 0/3 BUY-slot week + 17-FRONT persistence stack + weekly-review FILED ON-TIME 6th-consecutive post-Wk-30-RE-ARM. 22-WEEK milestone codification UPGRADE from Wk 34 21-WEEK baseline.
 
 ---
+
+## Week 36 (2026-12-25) — Weekly Review Entry
+
+**Status: 0 pattern-promotion events this review + HIGH-maintenance extensions + carry-forward of all MEDIUM/HIGH patterns + 1 pattern-candidate extension**
+
+- **DUAL-VARIANT-sesi-II-lag-reconciliation HIGH-confidence pattern Wk 36 observations 86th-88th cumulative**: 3 Wk 36 daily close-publication-lag occurrences Mon-Wed (abbreviated 3-day trading week) = cumulative +3 extending 85+ cumulative Wk 35 to 88+ cumulative trial-to-date. Pattern HIGH-confidence maintained as 15th+ cross-cycle manifestation. Backlog magnitude Wk 36 close (1-session Wed Dec 23 close PENDING at EOD fire) EQUALS Wk 35 close + Wk 34 close = 3-consecutive-week 1-session-backlog cadence consolidating post-Wk-32 UNPRECEDENTED 6-day backlog saturation recovery trajectory.
+
+- **TLKM-FADE-ON-BEAT-vs-EBITDA-BEAT MEDIUM-confidence pattern 69th-71st observations Wk 36 Days 107-109**: TLKM-EGM-Sep-30-approved Phase-2 fiber-spin-off T+69-71 post-formal-filing window continues (abbreviated 3-day trading week); MEDIUM confidence unchanged; HIGH promotion still deferred to Q3/Q4 2026 earnings cycle cross-cycle confirmation.
+
+- **DEAD-CAT-BOUNCE-vs-SUSTAINED-INFLECTION resolution candidate carry Wk 36**: Wk 27 low → Wk 36 Tue Dec 22 reconciled 5,186.45 Day-0 (below Wk 35 Thu Dec 17 5,061.28 freshest by +2.47% partial recovery leg but above Wk 27 low 4,996.61 by material margin); provisional resolution path carries forward; pattern resolution deferred until trajectory re-stabilises post-dual-HIKE-absorption + S&P-DJI/FTSE-Russell HSC-removal compound-shock absorption.
+
+- **broad-based-risk-off-vindication HIGH-confidence MAINTAINED Wk 36 observations 18th-19th cumulative**: Tue Dec 22 -0.10% sub-threshold -1.0% (not a strict observation) + Wed Dec 23 PENDING multi-source reconcile = 0 strict observations added Wk 36 (abbreviated 3-day window). 18th strict observation count maintained from Wk 35 close.
+
+- **CASCADE-SCALE-RISK-OFF-vindication HIGH-confidence 6-observation anchor MAINTAINED Wk 36**: zero fresh cascade-scale ≥-1.50% full-day observations Wk 36 Mon-Wed (abbreviated 3-day trading week + holiday compression); 6-observation anchor from Wk 35 Fri Dec 11 sesi II -2.22% reconciled maintained Day-14; HIGH-confidence continues.
+
+- **CENTRAL-BANK-SURPRISE-HAWKISH-HIKE-ADVERSE-REACTION MEDIUM-confidence 2-observation cluster MAINTAINED Wk 36**: zero fresh central-bank-binary events Wk 36 (abbreviated 3-day trading window + holiday compression; next BI-RDG Jan 2027 mid-month T-18/T-21 forward); 2-observation cluster from Wk 31 BI-HIKE + Wk 35 BI-HIKE maintained Day-9; MEDIUM-confidence continues; HIGH-promotion deferred to 3rd cross-cycle observation under distinct central-bank context (e.g. subsequent FOMC-hawkish-surprise Wk 37+ Jan FOMC Jan 27-28 or 3rd BI-HIKE mid-Jan 2027).
+
+- **POLITICAL-SHOCK-INTRADAY-SESI-II-SELLOFF MEDIUM-confidence 2-observation cluster MAINTAINED Wk 36**: zero fresh political-shock events Wk 36 Mon-Wed abbreviated trading window + holiday compression; 2-observation cluster from Wk 24 Thu Oct 1 Cabinet-Reshuffle + Wk 34 Fri Dec 11 MPR-vote maintained Day-14; MEDIUM-confidence continues; HIGH-promotion deferred to 3rd cross-cycle observation.
+
+- **NEW PATTERN CANDIDATE EXTENSION — actual-binary-event-weeks vs pure-absorption-weeks as pattern-observation generators**: Wk 36 pure-absorption-holiday-bridge-abbreviated-3-day-week generated **0 fresh pattern-promotion events** (only passive-maintenance extensions of existing MEDIUM/HIGH clusters). Combined with prior data: Wk 33 pure-absorption (0 fresh) + Wk 36 pure-absorption-holiday-abbreviated (0 fresh) = 2-observation cluster for pure-absorption-week-category vs Wk 34 FOMC (4 candidates) + Wk 35 BI-RDG (3 promotions) = 2-observation cluster for actual-binary-event-week-category. **Candidate 2-observation-cluster-both-sides threshold MET; CANDIDATE PROMOTION LOW → MEDIUM pending Wk 37+ validation of cross-cycle 3rd observation each side**. Actual-binary-event-weeks 7× pattern-observation rate (7 vs 0) over pure-absorption-weeks confirmed 2-observation cluster. Deferred to Wk 37+ for 3-observation formal codification both sides.
+
+- **NEW PATTERN CANDIDATE PENDING Wk 37+ — Sesi-I-rally-erases-prior-Mon-Thu-downside-cluster single-observation Wk 35 Fri Dec 18 anchor**: Wk 36 abbreviated 3-day trading week + Thu-Fri holiday = no fresh observation opportunity; 1-observation candidate from Wk 35 maintained; pending Wk 37+ 2nd observation under full-5-day trading-week with identical Mon-Thu downside-cluster → Fri-sesi-I-rally pattern.
+
+- **NEW PATTERN CANDIDATE PENDING Wk 37+ — Compound-shock passive-outflow absorption under 100%-cash defensive posture during abbreviated holiday-compressed trading windows**: Wk 36 Mon Dec 21 T+0 S&P-DJI HSC-removal + FTSE-Russell parallel + MEDC/BRPT FTSE-Global-Indices-removal triple-index-removal compound absorbed mechanically under 100%-cash framework across abbreviated 3-day trading window + Thu-Fri Christmas holiday-bridge; n=0 positions → mechanically vacuous but price-discovery observed Mon-Wed. 1-observation candidate (compound-shock-passive-outflow-under-holiday-abbreviated-window) pending Wk 37+ 2nd observation.
+
+**FRAMEWORK DURABILITY MARKER PATTERNS.md Wk 36 = 23-WEEK durability Wk 13-36** with zero discretionary drift under abbreviated 3-day holiday-compressed trading week + fresh S&P-DJI/FTSE-Russell HSC-removal compound-shock passive-outflow stack Mon Dec 21 T+0 arrival + dual-HIKE Day T+3-T+9 compound absorption + 17-FRONT persistence stack carry + 36th consecutive 0/3 BUY-slot week + weekly-review FILED ON-TIME 7th-consecutive post-Wk-30-RE-ARM. 23-WEEK milestone codification UPGRADE from Wk 35 22-WEEK baseline.
+
+---
