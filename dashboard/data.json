@@ -45112,31 +45112,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-20T02:16:46Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed. Crisis-track engagement gate ACTIVATED + MSCI STANDALONE consultation Day T+3 + DQG-Day-162 structural FAIL + BI RDG Day 1 binary catalyst same-day = universal pre-block all 50 watchlist tickers. 100% cash maintained IDR 9,716,207,500. 27th consecutive zero-trade week Day 2 OPEN.",
-      "actions": [
-        {
-          "type": "skip",
-          "ticker": "BBRI",
-          "detail": "score 6 \u2014 pre-blocked by crisis-track gate + MSCI consultation + DQG"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG-Day-162 outage persists (yfinance 403-blocked 162 sessions)"
-        },
-        {
-          "type": "warning",
-          "detail": "Crisis-track engagement gate ACTIVATED \u2014 0.00-0.50/5 scoring, 4.50-5.00/5 gap BINDING"
-        },
-        {
-          "type": "warning",
-          "detail": "MSCI STANDALONE consultation overlay Day T+3 (window through Apr 30 2027)"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-20T04:35:11Z",
       "routine": "midday",
       "status": "success",
@@ -49164,6 +49139,26 @@
         {
           "type": "research",
           "detail": "portfolio 100% cash IDR 9,716,207,500 \u2014 0 positions"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-25T02:16:38Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed. IDX CLOSED (Christmas Day holiday). Scheduler fired on closed-market day per Mon-Fri cron rule; universal SKIP vacuous \u2014 no market to trade.",
+      "actions": [
+        {
+          "type": "info",
+          "detail": "IDX CLOSED Christmas Day \u2014 mechanical no-op"
+        },
+        {
+          "type": "info",
+          "detail": "36th consecutive zero-trade week lock-in continues"
+        },
+        {
+          "type": "warning",
+          "detail": "Notification channel BLOCKED (Telegram 403 via agent proxy; message printed to stdout)"
         }
       ]
     }
