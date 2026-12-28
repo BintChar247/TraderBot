@@ -45112,27 +45112,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-21T00:09:22Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Pre-market Wk 27 Day 3 OPEN (Wed Oct 21). BI RDG Day 2 TODAY press conf ~14:00 WIB BINARY CATALYST. MSCI STANDALONE Day T+4. IHSG Mon-Tue closes STILL PENDING = 3-day backlog; Fri Oct 16 5,185.11 provisional carry. Universal SKIP all 50 tickers under crisis-track + MSCI + DQG-Day-163 + BI RDG binary stack. BBRI 6 sole >=6 candidate pre-blocked. 100% cash maintained.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned (universal SKIP under crisis-track engagement gate + MSCI STANDALONE consultation + DQG Day-163 outage + BI RDG Day 2 binary same-day)"
-        },
-        {
-          "type": "research",
-          "detail": "1 candidate scoring >=6 pre-blocked"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 6/10 - BI RDG Day 2 TODAY press conf ~14:00 WIB binary catalyst; PRE-BLOCKED under crisis-track gate"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-21T02:18:14Z",
       "routine": "market-open",
       "status": "warning",
@@ -49187,6 +49166,12 @@
           "detail": "score 6/10 \u2014 Rp 400B active buyback + RSPO re-admission + MPOC Jan 2027 CPO RM 4,350-4,650 bullish"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-28T04:35:32Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "No positions; Wk 37 Day 1 post-holiday first session. Pre-market HOLD outcome persisted (2 gate-blocked candidates MEDC/AALI). No cuts, no stops tightened, no thesis-break exits."
     }
   ],
   "exposure": {
