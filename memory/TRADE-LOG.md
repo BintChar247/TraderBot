@@ -18999,3 +18999,41 @@ _(none — book fully de-risked Day 120 since Mon Jul 6 KLBF hard-cut; 100% cash
 - **Risk alerts:** none (vacuous — no positions). Daily P&L 0.00% (>-2% cap OK). Weekly P&L 0.00% (37th consecutive zero-weekly-P&L week lock-in holiday-bridge carry — >-5% cap OK). DD -3.10% from peak (>-12% alert threshold OK; deeply within -15% max drawdown cap). No halt flags.
 - **Notification path:** scripts/notify.sh send dispatched per scheduler-mandated "all healthy" format ("📊 Midday 2026-12-28: All positions healthy. No action taken."). TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID exported inline per scheduler prompt; api.telegram.org:443 likely blocked by agent-proxy (prior-session pattern) — script fallback printed to stdout if so (designed behavior).
 - **Next scheduled touchpoint:** Mon Dec 28 15:15 WIB EOD (first EOD after holiday bridge; reconcile live Mon IHSG close + Jisdor spot + HSC-removal Day-T+10 absorption + any foreign-flow re-arm signal).
+
+### 2026-12-28 EOD (Day 189, Mon — Wk 37 Day 1 CLOSE — Q4-2026-WEEK-14-DAY-1 — POST-CABINET-RESHUFFLE-Day-85 — DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY-157 — MSCI-STANDALONE-OVERLAY-Day-T+74 (through Apr 30 2027) — MSCI-NOV-11-BINARY-RESOLVED-STATUS-QUO-Day-T+47 — POST-BI-RDG-NOV-17-18-DAY-T+40-ABSORPTION — BI-HIKE-6.25%-Day-T+12-ABSORPTION-HAWKISH-HIKE-DOUBLE — DESTRY-HAWKISH-PIVOT-Day-40 — 37TH CONSECUTIVE ZERO-TRADE WEEK Day 1 CLOSE — Day 157 since KLBF hard-cut Jul 6 — HSC-EXCLUSION-METHODOLOGY-SHIFT-Day-53 — BEI-NEW-SUSPENSION-UMA-RULES-Nov-2026-Day-51 — IDR-STAGE-5-PIERCED-Day-55 — OJK-Rp-2.1T-fines-DSSA/BREN/CUAN-structural-overhang-carry — S&P-DJI-HSC-REMOVAL-DAY-T+7-ABSORPTION-POST-HOLIDAY-BRIDGE — FTSE-RUSSELL-HSC-PARALLEL + MEDC + BRPT FTSE-GLOBAL-INDICES-REMOVAL-DAY-T+7 — IHSG-MON-DEC-28-SESI-I-5,185.58--0.07%-PROVISIONAL (8-source cluster: RRI, infobanknews, beritasatu, journalarta, koranmanado, sultramedia, disway, qoo10 convergent 5,185-5,186 band; intraday range 5,174-5,208; breadth 456 down / 198 up / 179 flat; sector transportasi -1.37% deepest, teknologi -0.65%) — SESI II CLOSE PENDING at 15:15 WIB fire (publication window 15:00-17:00 WIB still live; WebSearch not multi-source surfaced sesi II yet) — WED-DEC-23 close still unreconciled multi-source (anchor macro.ihsg_last 5,189.21 Day-5-stale carry) — DQG-Day-225-outage-persists — FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-CONFIRMED-to-4.00-4.25%-Day-T+19-ABSORPTION — NOV-CPI-3.01%-DOVISH-Dec-1-Day-T+27 — AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+17 — US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+24 — FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-criterion-d-STRUCTURAL-RESET-Day-T+17-absorption — 137 CONSECUTIVE ZERO DAILY P&L SESSIONS LOCK-IN)
+
+- **Fire context:** Scheduler cron `15 8 * * 1-5` fired on Mon Dec 28 2026 08:15 UTC (15:15 WIB) — first EOD after 4-day Cuti Bersama + Christmas + weekend holiday bridge. IDX re-opened today Wk 37 Day 1. Pre-market (07:00 WIB) + market-open (09:15 WIB) + midday (11:30 WIB) all fired upstream; midday vacuous (0 positions).
+- **STEP 1 — Yesterday equity:** IDR 9,716,207,500 (from Fri Dec 25 EOD holiday-bridge carry; also == Mon Dec 28 midday snapshot — unchanged across 4-day gap, consistent with 0 positions & 100% cash).
+- **STEP 2 — Broker portfolio/positions:** equity 9,716,207,500 / cash 9,716,207,500 / buying_power 9,716,207,500 / realised_pnl -294,172,500 / unrealised_pnl 0 / positions=[] count=0 (paper mode self-contained; BROKER_API_* env MISSING but paper broker.sh self-contained per scheduler override).
+- **STEP 3 — Reconciliation:** Broker (0 positions) vs TRADE-LOG Active Positions (0; last close KLBF Jul 6 at -21.16%). No discrepancy.
+- **STEP 4 — Metrics:**
+  - Daily P&L (IDR): IDR 0 (today equity 9,716,207,500 − yesterday equity 9,716,207,500 = 0)
+  - Daily P&L (%): 0.00% (137th consecutive zero-daily-P&L session)
+  - Phase-to-date P&L: IDR -283,792,500 (-2.84%) from 10,000,000,000 start (realised -294,172,500 + dividends received +10,380,000 net)
+  - Trades today: 0
+  - Trades this week: 0/3 (Wk 37 Day 1 first session)
+  - IHSG Mon Dec 28 sesi I provisional: 5,185.58 (-0.07% vs prior ref) — SESI II CLOSE PENDING; carry vs macro.ihsg_last 5,189.21 Wed-Dec-23-Day-5-stale: 5,185.58 / 5,189.21 − 1 ≈ −0.07% (also consistent with outlet-reported -0.07% sesi I print)
+  - IHSG daily: approximately **-0.07%** provisional sesi I anchor pending full-day reconcile
+  - Daily alpha: 0.00% − (−0.07%) ≈ **+0.07pp** provisional
+- **STEP 5 — EOD snapshot appended** (this section).
+- **STEP 5b — RISK-STATE.json updated per spec** (daily_pnl_pct 0.0, weekly_pnl_pct 0.0, current_equity 9,716,207,500, peak_equity 10,026,617,500 unchanged, drawdown_from_peak_pct -3.10, trading_halted false, halt_reason null, updated 2026-12-28; regime label refreshed Day-157/Wk37-Day1/HSC-Day-T+7/HOLIDAY-BRIDGE-RESOLVED).
+- **STEP 6 — Notification:** EOD summary dispatched via `scripts/notify.sh send` per scheduler-mandated multi-line format with 📈 banner; TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID exported inline. api.telegram.org:443 likely gated by agent-proxy (prior-session pattern) — script fallback prints to stdout (designed).
+- **STEP 7 — log-activity.sh invoked** with routine=daily-summary, status=success, summary="EOD Mon Dec 28 2026 Wk 37 Day 1 first post-holiday close — IDR 9,716,207,500 (0.00% daily / -2.84% cum / +~29.25pp cumulative alpha). 0 positions. 37th consecutive zero-trade week target Day 1 CLOSE. IHSG sesi I 5,185.58 (-0.07%) provisional; sesi II pending."
+- **STEP 8 — Commit + push mandatory:** memory/TRADE-LOG.md + memory/RISK-STATE.json + dashboard/data.json — this is the critical persistence step for Tue Dec 29 pre-market delta anchor.
+
+#### Open Positions
+
+| Ticker | Shares | Avg Cost (IDR) | Last (IDR) | Unrealized P&L | Days Held |
+|--------|--------|----------------|------------|----------------|-----------|
+| _(none)_ | — | — | — | — | — |
+
+#### Notes
+
+- **Zero-position lock-in continues:** 37th consecutive zero-trade week target Day 1 CLOSE locked in. 157 days since KLBF hard-cut Jul 6 2026. Mechanical sell-side rules (hard cut −7%, +15%/+20% stop tightenings, −10% trailing) all vacuous.
+- **Crisis-track engagement gate STILL BINDING** on Wk 37 Day 1 with COMPOUND-SHOCK Day-T+7 absorption resumed across holiday bridge: BI-HIKE-6.25% Day T+12, FOMC-Warsh-HAWKISH-HIKE Day T+19, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11 ASING-KABUR Rp 2.85T structural-reset Day T+17 absorption, IDR-Stage-5-pierced-Day-55 band 18,434 Jisdor Dec 24 carry, S&P-DJI HSC-removal Day T+7, FTSE-Russell HSC parallel + MEDC + BRPT FTSE-global-indices removal Day T+7. Aggregate crisis-track score 0.50–1.75/5 vs 5.00/5 de-arm (gap 3.25–4.50/5 BINDING). Hard Rule 2026-07-17 engagement-gate binding.
+- **Pre-market carry:** 2 candidates scored ≥6 this morning (MEDC, AALI) both BLOCKED by crisis-track engagement gate. Market-open vacuous (0 buys / 0 sells). Midday vacuous. EOD vacuous — fully consistent chain.
+- **IHSG anchor note:** Sesi I provisional 5,185.58 (-0.07%) 8-source multi-outlet cluster convergent 5,185–5,186 band. Sesi II close publication window 15:00–17:00 WIB still live at 15:15 fire; final EOD print carries to Tue Dec 29 pre-market reconcile. Wed Dec 23 close also still unreconciled multi-source — macro.ihsg_last 5,189.21 Day-5-stale anchor retained pending next WebSearch surface.
+- **Cumulative alpha carry:** portfolio cumulative -2.84%; IHSG cumulative from 7,634 Apr 20 start: 5,185.58 / 7,634 − 1 ≈ -32.07% provisional sesi I; cumulative alpha ≈ **+29.23pp** provisional (vs prior +29.22pp Dec 25 EOD).
+- **Risk alerts (none fired):** Daily P&L 0.00% (>-2% cap OK). Weekly P&L 0.00% (>-5% cap OK — 37th-consecutive zero-weekly-P&L week target Day 1 CLOSE). DD -3.10% from peak (>-12% alert threshold OK; deeply within -15% max drawdown hard cap). No positions at -6% or worse (0 positions). No halt flags.
+- **Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING** in process env; paper mode self-contained per scheduler override.
+- **Next scheduled touchpoint:** Tue Dec 29 07:00 WIB pre-market (Wk 37 Day 2 PRE; reconcile Mon Dec 28 sesi II close + Jisdor Mon spot + HSC-removal Day-T+8 absorption continuation + any foreign-flow re-arm signal).
