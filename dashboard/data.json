@@ -45062,6 +45062,110 @@
         null,
         false
       ]
+    },
+    {
+      "ticker": "MEDC",
+      "action": "SKIP",
+      "date": "2026-12-29",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "score": 6,
+      "thesis": "MEDC upstream oil/gas + AMMN-stake embedded-value (BRIDS TP Rp 2,200) and Brent $88 band post-$94 peak \u2014 SKIP blocked by crisis-track engagement gate Day-56 ACTIVE per Hard Rule 2026-07-17 + FTSE Global Indices removal Day T+8 passive-outflow magnet overlay + DQG-Day-226 outage blocks fresh multi-source entry cluster convergence.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Score 6/10 \u2014 BRIDS BUY TP Rp 2,200; Brent $88 band off $94 peak; Q4 production update late-Jan 2027 forward"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-Day-158 + IDR Stage-5 PIERCED Day-56 + BI-HIKE 6.25% Day T+13 + FOMC-Warsh HAWKISH-HIKE Day T+20 + S&P-DJI/FTSE-Russell HSC-removal Day T+8 absorption + Foreign-flow criterion-d STRUCTURAL-RESET Day T+18 + DQG-Day-226 outage"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track engagement gate FURTHER-ESCALATED BINDING 0.50-1.75/5 vs 5.00/5 DE-ACTIVATION (gap 3.25-4.50/5); IDR sub-17,750 criterion-a 3-of-3 reversal structurally impossible; MEDC FTSE Global Indices removal Day T+8 passive-outflow magnet"
+        },
+        {
+          "type": "sizing",
+          "label": "0% \u2014 crisis-track gate ACTIVE; 37th consecutive zero-trade week target Day 2; max_position_pct 0.05 under RISK-STATE.json"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-226 outage persists (yfinance 403 + GoAPI unset); manual WebSearch cluster the only data path"
+        }
+      ],
+      "reasoning": "SKIP: crisis-track engagement gate FURTHER-ESCALATED BINDING per Hard Rule 2026-07-17. 5-criteria status Day 190: (a) IDR sub-17,750 = FAIL Stage-5 Day-56 band 18,434 structurally impossible under dual-HIKE-reinforced defense; (b) multi-source \u22644% cluster = FAIL under DQG-Day-226 outage; (c) MSCI accessibility overhang Day T+75 = partial; (d) foreign-flow 2+ consecutive net-BUY = FAIL structural RESET Day T+18; (e) R:R achievable = theoretical 11:1 but blocked. 37th consecutive zero-trade week mechanical universal SKIP continuation.",
+      "routine": "market-open",
+      "timestamp": "2026-12-29T02:15:00Z",
+      "gate_results": [
+        true,
+        true,
+        null,
+        true,
+        true,
+        true,
+        null,
+        true,
+        null,
+        true,
+        true,
+        true,
+        null,
+        null,
+        false
+      ]
+    },
+    {
+      "ticker": "AALI",
+      "action": "SKIP",
+      "date": "2026-12-29",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "score": 6,
+      "thesis": "AALI plantation leader with active Rp 400B buyback (through Feb 28 2027) + RSPO re-admission + MPOC Jan 2027 CPO RM 4,350-4,650 bullish outlook \u2014 SKIP blocked by crisis-track engagement gate Day-56 ACTIVE + near 52-wk high (Rp 9,475 vs high 10,100) reduces margin-of-safety + DQG-Day-226 outage blocks multi-source cluster convergence.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Score 6/10 \u2014 Rp 400B buyback active through Feb 28 2027 + RSPO re-admission Sep 18 + MPOC Jan 2027 CPO RM 4,350-4,650 outlook"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-Day-158 + IDR Stage-5 PIERCED Day-56 + BI-HIKE 6.25% Day T+13 + FOMC-Warsh HAWKISH-HIKE Day T+20 + S&P-DJI/FTSE-Russell HSC-removal Day T+8 absorption + Foreign-flow criterion-d STRUCTURAL-RESET Day T+18 + DQG-Day-226 outage"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track engagement gate FURTHER-ESCALATED BINDING 0.50-1.75/5 vs 5.00/5 DE-ACTIVATION (gap 3.25-4.50/5); 94% of 52-wk high reduces margin-of-safety; DQG-Day-226 blocks fresh cluster"
+        },
+        {
+          "type": "sizing",
+          "label": "0% \u2014 crisis-track gate ACTIVE; 37th consecutive zero-trade week target Day 2; max_position_pct 0.05"
+        },
+        {
+          "type": "warning",
+          "label": "DQG-Day-226 outage persists; most ticker prices show stale single-source references"
+        }
+      ],
+      "reasoning": "SKIP: crisis-track engagement gate FURTHER-ESCALATED BINDING per Hard Rule 2026-07-17. 5-criteria status Day 190: (a) IDR sub-17,750 = FAIL Stage-5 Day-56 structurally impossible; (b) multi-source \u22644% = FAIL DQG-Day-226; (c) MSCI accessibility = partial; (d) foreign-flow 2+ net-BUY = FAIL structural RESET Day T+18; (e) R:R theoretical 3:1 but blocked. 37th consecutive zero-trade week mechanical universal SKIP continuation.",
+      "routine": "market-open",
+      "timestamp": "2026-12-29T02:15:00Z",
+      "gate_results": [
+        true,
+        true,
+        null,
+        true,
+        true,
+        true,
+        null,
+        true,
+        null,
+        true,
+        true,
+        true,
+        null,
+        null,
+        false
+      ]
     }
   ],
   "stats": {
@@ -45128,37 +45232,6 @@
     "crisis_track_note": "POST-HOLIDAY-BRIDGE-RESOLVED Wk 37 Day 1 CLOSE \u2014 COMPOUND-SHOCK Day-T+7 absorption: BI-HIKE-6.25% T+12, FOMC-Warsh-HAWKISH-HIKE T+19, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11-ASING-KABUR Rp 2.85T structural-reset T+17, IDR-Stage-5-pierced-Day-55, S&P-DJI HSC-removal T+7, FTSE Russell HSC parallel + MEDC + BRPT FTSE-global-indices T+7. Hard Rule 2026-07-17 binding."
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-22T00:07:19Z",
-      "routine": "pre-market",
-      "status": "success",
-      "summary": "Scanned 50 tickers. 1 candidate >=6: BBRI 6 (sole; pre-blocked). Triple-stack universal SKIP (crisis+MSCI+DQG-Day-164). 27th consecutive zero-trade week Day 4 OPEN. Mon Oct 19 IHSG 4,996.61 confirmed sub-5,000 break; Tue+Wed pending. Alpha +34.56pp provisional new trial high water.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 tickers scanned"
-        },
-        {
-          "type": "research",
-          "detail": "1 candidate scored >=6 (BBRI 6) - pre-blocked under crisis-track + MSCI + DQG-Day-164 triple-stack"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 6/10 - H1 +17.5% YoY Rp 31.18T; consensus target Rp 3,857; BI RDG Day 2 absorption Day 1"
-        },
-        {
-          "type": "research",
-          "detail": "Mon Oct 19 IHSG CONFIRMED 4,996.61 (-3.64%) sub-5,000 break"
-        },
-        {
-          "type": "research",
-          "detail": "Alpha +34.56pp Mon reconciled basis NEW TRIAL HIGH WATER PROVISIONAL"
-        }
-      ],
-      "commit_hash": "05cc44a",
-      "commit_message": ""
-    },
     {
       "timestamp": "2026-10-22T02:18:25Z",
       "routine": "market-open",
@@ -49170,6 +49243,32 @@
         {
           "type": "process",
           "detail": "DQG-Day-226 outage persists; yfinance 403 continues"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-29T02:17:06Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed Wk 37 Day 2. Both score-6 candidates (MEDC, AALI) BLOCKED by crisis-track engagement gate FURTHER-ESCALATED BINDING (0.50-1.75/5 vs 5.0/5) under IDR Stage-5 Day-56 + dual-HIKE anchor (BI 6.25% + FOMC 4.00-4.25%) + S&P-DJI/FTSE-Russell HSC-removal Day T+8 + foreign-flow criterion-d STRUCTURAL-RESET Day T+18. 37th consecutive zero-trade week target.",
+      "actions": [
+        {
+          "type": "skip",
+          "ticker": "MEDC",
+          "detail": "score 6 \u2014 crisis-track gate blocks; FTSE Global Indices removal Day T+8 passive-outflow magnet overlay"
+        },
+        {
+          "type": "skip",
+          "ticker": "AALI",
+          "detail": "score 6 \u2014 crisis-track gate blocks; 94% of 52-wk high reduces margin-of-safety"
+        },
+        {
+          "type": "warning",
+          "detail": "DQG-Day-226 outage persists (yfinance 403 + GoAPI unset)"
+        },
+        {
+          "type": "warning",
+          "detail": "Crisis-track engagement gate FURTHER-ESCALATED BINDING Day-56 under IDR Stage-5 pierce \u2014 all new BUY entries forbidden"
         }
       ]
     }
