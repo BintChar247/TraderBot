@@ -19037,3 +19037,16 @@ _(none — book fully de-risked Day 120 since Mon Jul 6 KLBF hard-cut; 100% cash
 - **Risk alerts (none fired):** Daily P&L 0.00% (>-2% cap OK). Weekly P&L 0.00% (>-5% cap OK — 37th-consecutive zero-weekly-P&L week target Day 1 CLOSE). DD -3.10% from peak (>-12% alert threshold OK; deeply within -15% max drawdown hard cap). No positions at -6% or worse (0 positions). No halt flags.
 - **Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING** in process env; paper mode self-contained per scheduler override.
 - **Next scheduled touchpoint:** Tue Dec 29 07:00 WIB pre-market (Wk 37 Day 2 PRE; reconcile Mon Dec 28 sesi II close + Jisdor Mon spot + HSC-removal Day-T+8 absorption continuation + any foreign-flow re-arm signal).
+
+### 2026-12-29 11:30 WIB — MIDDAY SCAN (Day 190, Tue — Wk 37 Day 2 / IDX OPEN — pre-lunch session)
+
+- **Fire context:** Scheduler cron `30 4 * * 1-5` fired on Tue Dec 29 2026 04:33 UTC (11:33 WIB) — Wk 37 Day 2 second trading session post-holiday-bridge. IDX OPEN; pre-break session (lunch 12:00–13:30 WIB).
+- **Positions:** 0 (broker.sh positions → count=0; portfolio equity 9,716,207,500 / cash 9,716,207,500 / realised_pnl -294,172,500 / unrealised_pnl 0 — reconciled OK with Mon Dec 28 EOD carry + Tue Dec 29 pre-market HOLD + no market-open fills).
+- **Actions:** none. No -7% hard cuts (no positions). No +15/+20% stop tightenings (no positions). No thesis-break exits (no positions). STEP 2–7 all vacuous.
+- **Pre-market carry:** MEDC (score 6) + AALI (CPO buyback catalyst) both CANDIDATE-BLOCKED-BY-GATE — crisis-track engagement gate STILL BINDING (0.50-1.75/5 vs 5.00/5 de-arm; gap 3.25-4.50/5). IDR Stage-5 Day-56 pierce + foreign-flow criterion-d structural RESET Day T+18 continue to block all new entries per Hard Rule 2026-07-17.
+- **Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING** in process env, but paper mode is self-contained per scheduler override ("broker.sh works in paper mode without API keys"); routine proceeded.
+- **Market context:** Wk 37 Day 2 live session; pre-break AM session ongoing at fire time. HSC-removal Day T+8 passive-outflow rolling continuation. No live intraday price-discovery relevant to a zero-position book — STEP 6 (sharp-mover scan) vacuous.
+- **Alpha carry:** IHSG Mon Dec 28 sesi I provisional 5,185.58 (-0.07%) 8-source anchor; cumulative from 7,634 (Apr 20 start) ≈ -32.07%; portfolio cumulative -2.84%; cumulative alpha ≈ +29.23pp provisional. Live Tue Dec 29 IHSG print pending EOD reconcile.
+- **Risk alerts:** none (vacuous — no positions). Daily P&L 0.00% (>-2% cap OK). Weekly P&L 0.00% (37th consecutive zero-weekly-P&L week lock-in Day 2 — >-5% cap OK). DD -3.10% from peak (>-12% alert threshold OK; deeply within -15% max drawdown cap). No halt flags.
+- **Notification path:** scripts/notify.sh send dispatched per scheduler-mandated "all healthy" format ("📊 Midday 2026-12-29: All positions healthy. No action taken."). TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID exported inline per scheduler prompt; api.telegram.org:443 likely blocked by agent-proxy (prior-session pattern) — script fallback printed to stdout if so (designed behavior).
+- **Next scheduled touchpoint:** Tue Dec 29 15:15 WIB EOD (Wk 37 Day 2 EOD; reconcile live Tue IHSG close + Jisdor spot + HSC-removal Day-T+8 close + any foreign-flow re-arm signal).
