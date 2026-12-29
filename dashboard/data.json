@@ -45129,30 +45129,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-21T08:20:39Z",
-      "routine": "daily-summary",
-      "status": "success",
-      "summary": "EOD Wk 27 Day 3 CLOSE (Wed Oct 21). Equity IDR 9,716,207,500 unchanged; daily 0.00%; cumulative -2.84%; alpha +32.09pp provisional Fri Oct 16 basis; DD -3.10% from peak; 100% cash; 0 positions. BI RDG Day 2 outcome PENDING at EOD. IHSG Wed+Mon+Tue closes ALL PENDING = 3-day backlog restored. DQG-Day-163 outage persists. 27th consec zero-trade week Day 3 CLOSE. 88 consec 0.00% daily P&L sessions. No risk alerts.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "Day 135 EOD snapshot committed to TRADE-LOG.md + RISK-STATE.json + dashboard/data.json"
-        },
-        {
-          "type": "research",
-          "detail": "IHSG Wed Oct 21 close + Mon-Tue closes PENDING multi-source cluster (DQG-Day-163; 40th+ sesi II lag); 3-day backlog restored"
-        },
-        {
-          "type": "research",
-          "detail": "BI RDG Day 2 outcome PENDING at EOD fire; absorption deferred to Thu Oct 22 pre-market"
-        },
-        {
-          "type": "research",
-          "detail": "No risk alerts: daily/weekly 0.00%, DD -3.10% within -15% cap, no halt flags"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-22T00:07:19Z",
       "routine": "pre-market",
       "status": "success",
@@ -49150,6 +49126,52 @@
           "detail": "Day 189 EOD snapshot committed; RISK-STATE & dashboard updated; Telegram proxy-blocked fallback to stdout."
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-29T00:06:35Z",
+      "routine": "pre-market",
+      "status": "warning",
+      "summary": "Scanned 50 LQ45/quality tickers. 2 candidates \u22656 (MEDC score 6, AALI score 6) \u2014 both BLOCKED by crisis-track engagement gate Day-56. Gate score 0.50-1.75/5 vs 5.00/5 required. IDR Stage-5 pierce Day-56 persistence under BI-HIKE-6.25% T+13 + FOMC-Warsh-HAWKISH T+20 + foreign-flow structural reset T+18 + HSC-removal compound T+8. Universal SKIP continues; 37th consecutive 0-trade-week target Day 2.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned"
+        },
+        {
+          "type": "research",
+          "detail": "2 candidates scored \u22656 both blocked by gate"
+        },
+        {
+          "type": "research",
+          "ticker": "MEDC",
+          "detail": "score 6/10 \u2014 Brent $88-94 + BRIDS TP 2,200 + 9M26 production beat; blocked by gate"
+        },
+        {
+          "type": "research",
+          "ticker": "AALI",
+          "detail": "score 6/10 \u2014 Rp 400B buyback + RSPO + MPOC Jan 2027 outlook; blocked by gate"
+        },
+        {
+          "type": "macro",
+          "detail": "IHSG Mon Dec 28 sesi I 5,185.58 (-0.07%) 8-source provisional; sesi II pending"
+        },
+        {
+          "type": "macro",
+          "detail": "IDR 18,434 Dec 24 Jisdor; Stage-5 pierce Day-56"
+        },
+        {
+          "type": "macro",
+          "detail": "Newcastle coal $157 3-yr high; Brent $88 off $94 peak; LME nickel $14,805 band"
+        },
+        {
+          "type": "risk",
+          "detail": "Crisis-track gate 0.50-1.75/5 STILL BINDING; universal SKIP Day-56"
+        },
+        {
+          "type": "process",
+          "detail": "DQG-Day-226 outage persists; yfinance 403 continues"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49162,27 +49184,27 @@
     "equity_pct": 0.0
   },
   "macro": {
-    "regime_label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY157-Wk37-Day1-CLOSE-POST-HOLIDAY-BRIDGE-RESOLVED-HSC-REMOVAL-DAY-T+7",
+    "regime_label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY158-Wk37-Day2-PRE-HSC-REMOVAL-DAY-T+8",
     "ihsg_last": 5185.58,
     "ihsg_last_date": "2026-12-28",
     "ihsg_change_pct": -0.07,
     "ihsg_ytd_pct": -32.07,
-    "ihsg_stale_days": 0,
+    "ihsg_stale_days": 1,
     "idr_usd": 18434,
     "idr_last_date": "2026-12-24",
-    "idr_stage_5_pierced_day": 55,
-    "brent_usd": 94,
-    "newcastle_coal_usd": null,
-    "cpo_myr": 4080,
+    "idr_stage_5_pierced_day": 56,
+    "brent_usd": 88,
+    "newcastle_coal_usd": 157,
+    "cpo_myr": 4020,
     "lme_nickel_usd": 14805,
     "us_10y_pct": 5.03,
-    "us_sp500": 7430.93,
-    "us_sp500_date": "2026-12-24",
+    "us_sp500": 7378.44,
+    "us_sp500_date": "2026-12-23",
     "crisis_track_gate_score": "0.50-1.75/5 (vs 5.00/5 required; gap 3.25-4.50/5 STILL BINDING)",
     "foreign_flow_regular_last": -152.27,
     "foreign_flow_all_market_last": 31.16,
     "foreign_flow_ytd_billion_IDR": -106660,
-    "updated": "2026-12-28T15:15+07:00"
+    "updated": "2026-12-29T07:00+07:00"
   },
   "research": {
     "date": "2026-12-28",
@@ -49190,7 +49212,7 @@
     "candidates_ge_6": 2,
     "status": "2 CANDIDATES scored \u22656 (MEDC 6, AALI 6) \u2014 ALL BLOCKED BY CRISIS-TRACK ENGAGEMENT GATE under IDR Stage-5 Day-55 pierce + foreign-flow criterion-d structural RESET Day T+17; mechanical universal SKIP continues"
   },
-  "last_updated": "2026-12-28T15:15+07:00",
+  "last_updated": "2026-12-29T07:00+07:00",
   "market": {
     "ihsg_close": 5185.58,
     "ihsg_close_basis": "Mon Dec 28 2026 sesi I provisional -0.07% to 5,185.58 \u2014 8-source cluster convergent; sesi II PENDING at 15:15 WIB fire",
@@ -49200,23 +49222,23 @@
     "ihsg_source": "RRI + infobanknews + beritasatu + journalarta + koranmanado + sultramedia + disway + qoo10 sesi I cluster convergent 5,185-5,186; sesi II PENDING"
   },
   "pre_market": {
-    "date": "2026-12-28",
-    "status": "wk37_day1_open_post_holiday_gap_crisis_track_gate_active",
+    "date": "2026-12-29",
+    "status": "wk37_day2_open_crisis_track_gate_active_day_56",
     "candidates_count": 2,
     "top_candidates": [
       {
         "ticker": "MEDC",
         "score": 6,
-        "catalyst": "Brent $94 re-leverage + BRIDS BUY TP Rp 2,200 + 9M26 production +14% YoY beat; BLOCKED by crisis-track gate"
+        "catalyst": "Brent $88-94 band + BRIDS BUY TP Rp 2,200 + 9M26 production +14% YoY beat; BLOCKED by crisis-track gate Day-56"
       },
       {
         "ticker": "AALI",
         "score": 6,
-        "catalyst": "Rp 400B active buyback through Feb 28 2027 + RSPO re-admission + MPOC Jan 2027 CPO RM 4,350-4,650 outlook; BLOCKED by crisis-track gate"
+        "catalyst": "Rp 400B active buyback through Feb 28 2027 + RSPO re-admission + MPOC Jan 2027 CPO RM 4,350-4,650 outlook; BLOCKED by crisis-track gate Day-56"
       }
     ],
-    "regime": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY155",
-    "note": "First live trading session after 4-day Cuti Bersama+Christmas+weekend holiday gap; 37th consecutive 0-trade-week target; crisis-track gate ACTIVE Day-55; 2 candidates \u22656 blocked by gate; universal SKIP"
+    "regime": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY158",
+    "note": "Wk 37 Day 2 OPEN; 37th consecutive 0-trade-week target; crisis-track gate ACTIVE Day-56; 2 candidates \u22656 blocked by gate; universal SKIP; Mon Dec 28 sesi II close pending multi-source"
   },
   "activity": [
     {
