@@ -3025,6 +3025,23 @@
       "trades_today": 0,
       "trades_this_week": 0,
       "notes": "EOD 15:15 WIB \u2014 Wk 37 Day 1 first live session post-4-day-holiday-bridge. 0 positions / 100% cash / 0 trades Wk 37 target. 137th consecutive zero daily-P&L session lock-in. Crisis-track engagement gate STILL BINDING (score 0.50-1.75/5 vs 5.00/5 de-arm; gap 3.25-4.50/5). COMPOUND-SHOCK Day-T+7 post-holiday-bridge absorption: BI-HIKE-6.25% T+12, FOMC-Warsh-HAWKISH-HIKE T+19, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11-ASING-KABUR Rp 2.85T structural-reset T+17, IDR-Stage-5-Day-55, S&P-DJI HSC-removal T+7, FTSE-Russell HSC parallel + MEDC + BRPT FTSE-global-indices removal T+7. Pre-market 2 candidates (MEDC, AALI) scored \u22656 \u2014 both BLOCKED by gate. No risk-alert thresholds breached (daily 0.00% >-2%; weekly 0.00% >-5%; DD -3.10% >-12%). Cum alpha +29.23pp provisional sesi I."
+    },
+    {
+      "date": "2026-12-29",
+      "day_label": "Day 190 Tue \u2014 Wk 37 Day 2 CLOSE / IDX OPEN \u2014 EOD 15:15 WIB fire \u2014 138 consecutive sessions 0.00% daily P&L \u2014 37TH CONSECUTIVE ZERO-TRADE WEEK target Day 2 CLOSE \u2014 Day 158 since KLBF hard-cut Jul 6 \u2014 Destry-HAWKISH-PIVOT-Day-41 \u2014 IDR-Stage-5-pierced-Day-56-vacuous \u2014 MSCI-STANDALONE-Day-T+75 \u2014 DQG-Day-226 \u2014 FOMC-WARSH-HAWKISH-HIKE-25BP-Day-T+20-ABSORPTION-vacuous \u2014 BI-HIKE-6.25%-Day-T+13-ABSORPTION-HAWKISH-HIKE-DOUBLE-vacuous \u2014 NOV-CPI-3.01%-DOVISH-Day-T+28 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+18 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+25 \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-STRUCTURAL-RESET-Day-T+18 \u2014 S&P-DJI-HSC-REMOVAL + FTSE-RUSSELL-HSC + MEDC + BRPT FTSE-GLOBAL-INDICES-REMOVAL-COMPOUND-SHOCK-DAY-T+8-ABSORPTION \u2014 IHSG-MON-DEC-28-SESI-I-5,185.58-anchor-Day-1-stale-carry \u2014 IHSG-TUE-DEC-29-sesi-II-close-PENDING multi-source at 15:15 WIB fire",
+      "portfolio_value": 9716207500,
+      "cash": 9716207500,
+      "daily_pnl_idr": 0,
+      "daily_pnl_pct": 0.0,
+      "cumulative_pnl_pct": -2.84,
+      "ihsg_close": 5185.58,
+      "ihsg_close_basis": "Mon Dec 28 2026 sesi I provisional 5,185.58 (-0.07% vs prior ref) 8-source cluster convergent anchor Day-1-stale carry; Tue Dec 29 sesi II close PENDING multi-source at 15:15 WIB fire (publication window 15:00-17:00 WIB still live; 2 WebSearch attempts EN+ID did not surface \u2014 carries to Wed Dec 30 pre-market reconcile)",
+      "ihsg_cumulative_pct": -32.07,
+      "alpha_pct": 29.23,
+      "positions_count": 0,
+      "trades_today": 0,
+      "trades_this_week": 0,
+      "notes": "EOD 15:15 WIB \u2014 Wk 37 Day 2 CLOSE. 0 positions / 100% cash / 0 trades Wk 37 target. 138th consecutive zero daily-P&L session lock-in. Crisis-track engagement gate STILL BINDING (score 0.50-1.75/5 vs 5.00/5 de-arm; gap 3.25-4.50/5). COMPOUND-SHOCK Day-T+8 absorption: BI-HIKE-6.25% T+13, FOMC-Warsh-HAWKISH-HIKE T+20, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11-ASING-KABUR Rp 2.85T structural-reset T+18, IDR-Stage-5-Day-56, S&P-DJI HSC-removal T+8, FTSE-Russell HSC parallel + MEDC + BRPT FTSE-global-indices removal T+8. Pre-market 2 candidates (MEDC, AALI) scored \u22656 \u2014 both BLOCKED by gate. No risk-alert thresholds breached (daily 0.00% >-2%; weekly 0.00% >-5%; DD -3.10% >-12%). Cum alpha +29.23pp provisional carry pending Tue Dec 29 sesi II surface."
     }
   ],
   "positions": [],
@@ -45224,7 +45241,7 @@
     "max_positions": 6,
     "trades_this_week": 0,
     "max_new_trades_week": 3,
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "crisis_track_gate_active": true,
     "crisis_track_score": "0.50-1.75/5",
     "crisis_track_required": "5.00/5",
@@ -45232,12 +45249,6 @@
     "crisis_track_note": "POST-HOLIDAY-BRIDGE-RESOLVED Wk 37 Day 1 CLOSE \u2014 COMPOUND-SHOCK Day-T+7 absorption: BI-HIKE-6.25% T+12, FOMC-Warsh-HAWKISH-HIKE T+19, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11-ASING-KABUR Rp 2.85T structural-reset T+17, IDR-Stage-5-pierced-Day-55, S&P-DJI HSC-removal T+7, FTSE Russell HSC parallel + MEDC + BRPT FTSE-global-indices T+7. Hard Rule 2026-07-17 binding."
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-22T04:35:27Z",
-      "routine": "midday",
-      "status": "success",
-      "summary": "All positions healthy. 0 positions; no cuts, no stop tightens, no thesis exits. 27th consecutive zero-trade week Day 4 midday."
-    },
     {
       "timestamp": "2026-10-22T08:15:00Z",
       "routine": "daily-summary",
@@ -49252,6 +49263,18 @@
       "routine": "midday",
       "status": "success",
       "summary": "Midday Tue Dec 29 2026 Wk 37 Day 2 \u2014 0 positions; no -7% cuts, no +15/+20% tightenings, no thesis exits. Crisis-track gate STILL BINDING (MEDC/AALI pre-market candidates remain blocked). 138th consecutive zero-daily-P&L session target intact."
+    },
+    {
+      "timestamp": "2026-12-29T08:18:23Z",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD Tue Dec 29 2026 Wk 37 Day 2 CLOSE \u2014 IDR 9,716,207,500 (0.00% daily / -2.84% cum / +29.23pp cumulative alpha provisional carry). 0 positions. 37th consecutive zero-trade week target Day 2 CLOSE. 138th consecutive zero-daily-P&L session lock-in. IHSG Tue Dec 29 close PENDING multi-source \u2014 Mon Dec 28 sesi I 5,185.58 anchor Day-1-stale carry. No risk alerts (daily 0% >-2%; weekly 0% >-5%; DD -3.10% >-12%).",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 190 EOD snapshot appended to TRADE-LOG; RISK-STATE.json + dashboard/data.json updated; committed"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49292,7 +49315,7 @@
     "candidates_ge_6": 2,
     "status": "2 CANDIDATES scored \u22656 (MEDC 6, AALI 6) \u2014 ALL BLOCKED BY CRISIS-TRACK ENGAGEMENT GATE under IDR Stage-5 Day-55 pierce + foreign-flow criterion-d structural RESET Day T+17; mechanical universal SKIP continues"
   },
-  "last_updated": "2026-12-29T07:00+07:00",
+  "last_updated": "2026-12-29T08:15:00Z",
   "market": {
     "ihsg_close": 5185.58,
     "ihsg_close_basis": "Mon Dec 28 2026 sesi I provisional -0.07% to 5,185.58 \u2014 8-source cluster convergent; sesi II PENDING at 15:15 WIB fire",
