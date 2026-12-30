@@ -19107,3 +19107,24 @@ _(none — book fully de-risked Day 120 since Mon Jul 6 KLBF hard-cut; 100% cash
 - **Alpha carry:** portfolio cumulative -2.84%; IHSG Mon Dec 28 sesi I 5,185.58 Day-2-stale anchor (Tue Dec 29 close PENDING multi-source carry); cumulative alpha ≈ +29.23pp provisional.
 - **Risk alerts (none fired):** Daily P&L 0.00% (138+1 = 139th consecutive zero-daily-P&L session). Weekly P&L 0.00% (37th consecutive zero-weekly-P&L week Day 3). DD -3.10% from peak (>-12% alert threshold OK; deeply within -15% hard cap). No halt flags.
 - **Next scheduled touchpoint:** Wed Dec 30 11:30 WIB midday scan (Wk 37 Day 3 MID; vacuous expected — 0 positions).
+
+### 2026-12-30 11:30 WIB — MIDDAY SCAN (Day 191, Wed — Wk 37 Day 3 / IDX OPEN — pre-lunch session)
+
+- **Fire context:** Scheduler cron `30 4 * * 1-5` fired on Wed Dec 30 2026 04:33 UTC (11:33 WIB) — Wk 37 Day 3 pre-lunch session post-holiday-bridge. IDX OPEN; pre-break session (lunch 12:00–13:30 WIB).
+- **Positions:** 0 (broker.sh positions → count=0; portfolio equity 9,716,207,500 / cash 9,716,207,500 / buying_power 9,716,207,500 / realised_pnl -294,172,500 / unrealised_pnl 0 — reconciled OK with Wed Dec 30 market-open carry + 37th consecutive zero-trade week Day 3).
+- **STEP 2 (per-ticker quotes):** vacuous (0 positions).
+- **STEP 3 (hard-cut -7% check):** vacuous (0 positions).
+- **STEP 4 (+15%/+20% stop tightening):** vacuous (0 positions).
+- **STEP 5 (thesis break WebSearch):** vacuous (0 positions).
+- **STEP 6 (sharp-mover >3% intraday):** vacuous (0 positions).
+- **STEP 7 (TRADE-LOG update):** this section.
+- **Actions:** none. No -7% hard cuts (no positions). No +15%/+20% stop tightenings (no positions). No thesis-break exits (no positions). No midday addendum to RESEARCH-LOG (no sharp movers to document).
+- **Pre-market carry (from 07:00 WIB pre-market Wed Dec 30):** MEDC (score 6) + AALI (CPO buyback catalyst) both CANDIDATE-BLOCKED-BY-GATE — crisis-track engagement gate STILL BINDING (0.50-1.75/5 vs 5.00/5 de-arm; gap 3.25-4.50/5). Market-open 09:15 WIB vacuous (0 buys / 0 sells per scheduler-fired market-open entry above). Midday vacuous — fully consistent chain.
+- **Crisis-track gate BINDING carry:** IDR-Stage-5-pierced-Day-57 + foreign-flow criterion-d structural RESET Day T+19 + BI-HIKE-6.25% Day T+14 + FOMC-Warsh-HAWKISH-HIKE Day T+21 + HAWKISH-HIKE-DOUBLE compound + Fri-Dec-11 ASING-KABUR Rp 2.85T Day T+19 absorption + S&P-DJI HSC-removal Day T+9 + FTSE-Russell HSC parallel + MEDC + BRPT FTSE-global-indices removal Day T+9. Hard Rule 2026-07-17 engagement-gate binding → all new BUY entries FORBIDDEN.
+- **Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING** in process env, but paper mode self-contained per scheduler override ("broker.sh works in paper mode without API keys"); routine proceeded.
+- **Market context:** Wk 37 Day 3 live session; pre-break AM session ongoing at fire time. HSC-removal Day T+9 passive-outflow rolling continuation. No live intraday price-discovery relevant to a zero-position book — STEP 6 (sharp-mover scan) vacuous.
+- **Alpha carry:** portfolio cumulative -2.84%; IHSG Mon Dec 28 sesi I 5,185.58 Day-2-stale anchor (Tue Dec 29 sesi II close + Wed Dec 30 live print both PENDING multi-source carry); cumulative alpha ≈ +29.23pp provisional. Live Wed Dec 30 sesi I/II prints pending EOD reconcile.
+- **Risk alerts (none fired):** Daily P&L 0.00% (139th consecutive zero-daily-P&L session continuing). Weekly P&L 0.00% (37th consecutive zero-weekly-P&L week Day 3 mid-session — >-5% cap OK). DD -3.10% from peak (>-12% alert threshold OK; deeply within -15% max drawdown hard cap). No positions at -6% or worse (0 positions). No halt flags.
+- **Notification path:** `scripts/notify.sh send` dispatched per scheduler-mandated "all healthy" format ("📊 Midday 2026-12-30: All positions healthy. No action taken."). TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID exported inline per scheduler prompt; api.telegram.org:443 confirmed blocked by agent-proxy (HTTP 403 connect_rejected per [agent-proxy] line); script fallback printed to stdout as designed.
+- **log-activity.sh invoked** with routine=midday, status=success, actions=[].
+- **Next scheduled touchpoint:** Wed Dec 30 15:15 WIB EOD (Wk 37 Day 3 EOD; reconcile Wed Dec 30 sesi II close + Jisdor Wed spot + HSC-removal Day-T+9 close + any foreign-flow re-arm signal).
