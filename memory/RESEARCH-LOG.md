@@ -41526,3 +41526,216 @@ Both candidates below are **blocked by the crisis-track engagement gate** per Ha
 - [ ] No deep-dive candidate progresses to entry under gate; MEDC + AALI remain CANDIDATE-blocked-by-gate reference for forward-arm watch.
 
 ---
+
+## 2026-12-30 (Wednesday) — PRE-MARKET (Day 191, Wk 37 Day 3 OPEN — Q4-2026-WEEK-14-DAY-3 — POST-CABINET-RESHUFFLE-Day-87 — DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY-159 — MSCI-STANDALONE-OVERLAY-Day-T+76 — MSCI-NOV-11-BINARY-RESOLVED-STATUS-QUO-Day-T+49 — POST-BI-RDG-NOV-17-18-DAY-T+42-ABSORPTION — BI-HIKE-6.25%-Day-T+14-ABSORPTION-HAWKISH-HIKE-DOUBLE — DESTRY-HAWKISH-PIVOT-Day-42 — 37TH CONSECUTIVE ZERO-TRADE WEEK Day 3 OPEN — Day 159 since KLBF hard-cut Jul 6 — HSC-EXCLUSION-METHODOLOGY-SHIFT-Day-55 — BEI-NEW-SUSPENSION-UMA-RULES-Nov-2026-Day-53 — IDR-STAGE-5-PIERCED-Day-57 — S&P-DJI-HSC-REMOVAL-DAY-T+9-ABSORPTION — FTSE-RUSSELL-HSC-PARALLEL + MEDC + BRPT FTSE-GLOBAL-INDICES-REMOVAL-DAY-T+9 — IHSG-TUE-DEC-29-CLOSE-PENDING-MULTI-SOURCE (2 WebSearch attempts EN+ID at 07:00 WIB fire did not surface — carries Mon Dec 28 sesi I 5,185.58 -0.07% 8-source anchor Day-2-stale + Wed Dec 23 5,189.21 reconciled Day-7-stale as fallback) — DQG-Day-227-outage-persists (yfinance proxy-403 + GoAPI key unset confirmed this session) — FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-CONFIRMED-to-4.00-4.25%-Day-T+21-ABSORPTION — NOV-CPI-3.01%-DOVISH-Dec-1-Day-T+29 — US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+26 — FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-criterion-d-STRUCTURAL-RESET-Day-T+19-absorption — 139 CONSECUTIVE ZERO DAILY P&L SESSIONS LOCK-IN)
+
+### Global Overnight
+
+| Market | Close | Change | Note |
+|--------|-------|--------|------|
+| S&P 500 | ~7,378.44 (Dec 23) | +0.8% | Dec 23 last reconciled; Mon Dec 29 close not surfaced at 07:00 WIB fire — AI-rally-fade Dec 22 NVDA transmission noted Day T+26 |
+| Nasdaq | ~25,028.96 (Dec 23) | +1.1% | Dec 23 reconciled; post-Christmas trading likely thin |
+| Dow Jones | ~50,106.46 (Dec 23) | +0.7% | Dec 23 reconciled |
+| Shanghai Composite | n/a | n/a | Not surfaced at 07:00 WIB fire — DQG overlay |
+| Hang Seng | n/a | n/a | Not surfaced |
+| Nikkei 225 | n/a | n/a | Not surfaced |
+| VIX | n/a | n/a | Carry mid-teens estimate; no fresh 2026 surface |
+
+### Macro Snapshot
+
+| Indicator | Value | Change | Note |
+|-----------|-------|--------|------|
+| IHSG | 5,185.58 (Mon Dec 28 sesi I) / 5,189.21 (Wed Dec 23 reconciled fallback) | -0.07% (Mon Dec 28 sesi I) | Tue Dec 29 close PENDING multi-source Day-1-stale carry; Mon Dec 28 sesi I anchor 8-source convergent (RRI, infobanknews, beritasatu, journalarta, koranmanado, sultramedia, disway, qoo10 cluster 5,185-5,186); Wed Dec 23 5,189.21 reconciled Day-7-stale fallback |
+| IDR/USD | ~18,434 | marginal weakness | Thu Dec 24 Jisdor freshest (databoks); Dec 25 spot 18,416.6; Dec 23 strengthened 18,417.6; Mon Dec 28 + Tue Dec 29 Jisdor not surfaced at 07:00 WIB fire — carries; Stage-5-pierced-Day-57 band (sustained ≥18,050 56+ consecutive sessions) |
+| Indo 10Y SUN yield | n/a | n/a | Not surfaced; carry from prior cluster ~7.2-7.4% band |
+| US 10Y yield | ~5.02% | flat | Dec 24 Stocktwits cite 5.02%; Dec 21 Babypips 5.018%; Day-76 breakout-persistence >5.00% |
+| Indo-US spread | n/a | — | Pending SUN print |
+| Newcastle coal (USD/ton) | ~$157.25 | 3-yr high sustained | Dec 26 journalarta multi-source + Wood Mackenzie $153/t Dec monthly avg + Dec 15 futures peak $160.65 (crux); sector-EXITED mechanical SKIP continues (2-consec-loss-rule locked) |
+| CPO palm oil (MYR/ton) | ~RM 4,020 physical / ~4,500 futures | sideways | Dec physical carry; MPOC Jan 2027 outlook RM 4,350-4,650 bullish |
+| LME nickel (USD/ton) | ~$14,800 | 51-wk low band | Dec 23 tradingeconomics $14,800 sideways; Dec 22 fell sub-$15,000 again (metal.com SMM); subdued downstream demand + oversupply persists |
+| Brent crude (USD/bbl) | ~$93.90 | +3.63% Dec 23 vs $90.61 Dec 22 | Dec 23 Feb Brent $93.90 near-3-week-high ME-tension re-rally reverses Dec 24 Trump-no-immediate-Iran-strikes $88.31 pullback; range $88-94 current volatile band |
+
+### Flow & Positioning
+
+| Metric | Value | Note |
+|--------|-------|------|
+| Foreign net buy/sell (IDX) | Dec 21-23 regular -Rp 137.62B (3-day) | kabarbursa Dec 24; Dec 23 all-market +Rp 31.16B modest net-buy (investortrust); Mon Dec 28 + Tue Dec 29 PENDING multi-source |
+| Foreign flow streak (regular) | STRUCTURAL RESET persists (Fri Dec 11 jumbo Rp 2.85T net-SELL Day T+19) | criterion-d at 0.50-0.75/5 WORST BUCKET; no 3-consec net-BUY sequence visible |
+| Weekly foreign flow Wk 36 (Dec 21-23 3-day) | -Rp 697.8B regular | Bisnis Dec 24; weekly sell concentrated BREN/BRPT post-HSC-removal |
+| YTD foreign cumulative | -Rp 106.66T (-Rp 105.966T Wk 36 close) | Investortrust YTD; magnitude signal structurally negative |
+| Top net-SELL (Dec 19 anchor) | BBRI ~Rp 120B; BBNI ~Rp 45B | Kontan Dec 19 |
+| Top net-BUY (Dec 19/23 anchor) | BBCA +Rp 17B (Dec 19); SMMA, BBCA recurring Dec 23 | Investortrust; BBCA defensive-compounder pattern persists Day-T+9 post-HSC |
+
+### Sector Momentum
+
+| Sector | Trend | Key Driver | Watchlist Ticker |
+|--------|-------|------------|------------------|
+| Banking | DOWN | BI 6.25% hawkish + NIM compression (BBCA Rp5,600, BBRI Rp2,860, BMRI Rp3,760 Dec 17 close) + FOMC-Warsh HAWKISH-HIKE USD-strength + ASING regular-sell carry (BBRI/BBNI top net-sell Dec 19) | BBCA (foreign flow magnet exception) |
+| Coal / Energy | SECTOR-EXITED | Newcastle $157 3-yr high but sector-EXITED carry (2-consec-loss-rule locked); RKAB 2027 cut Bisnis Dec 25 "ADRO/ADMR beneficiaries" partial-positive but gate blocks | ITMG/ADRO/PTBA SKIP |
+| Nickel / Mining | DOWN DEEP | LME $14,800 band 51-wk low + Prabowo 70% directive + smelter oversupply; ANTM -1.94% Wk 36; metal.com SMM confirms oversupply pressure | all SKIP |
+| CPO / Agri | NEUTRAL-POSITIVE | CPO RM 4,020-4,500 band; MPOC Jan 2027 outlook RM 4,350-4,650 bullish; AALI buyback Rp 400B active through Feb 28 2027 | AALI (buyback catalyst) |
+| Property | DOWN DEEP | BI 6.25% hawkish + sector YTD -48.21%; CTRA -46.51%, BSDE -57.57% YTD (Bisnis/Investortrust Dec 17) + CTRA Rp 9.5T marketing-sales target intact | all SKIP |
+| Consumer | NEUTRAL | Brent $93.90 Dec 23 reverses margin relief (vs $88 Dec 24 pullback); Nataru post-climax; CPI 3.01% DOVISH; MYOR/ICBP analyst top-pick continuing | ICBP/MYOR/INDF watch |
+| Telco | NEUTRAL | TLKM 28-subs-streamline + 10% div yield; ISAT 8% div yield; valuations compressed | TLKM/ISAT |
+| Infrastructure | DOWN | JSMR tariff-adjustment potential upside offset by high interest-cost burden; BUMN Karya persistent weakness | JSMR SKIP |
+| Tech | DEEP DOWN | GOTO Q3 NP +59% QoQ bear-rally; IDX Tech -61.7% YTD; US-NVDA AI-fade transmission Day T+26 | GOTO/BUKA/EMTK SKIP |
+| Auto/Industrial | NEUTRAL-POSITIVE | ASII/AADI/TLKM foreign-BUY pattern; Dec 21 IHSG-support recurring | ASII/UNTR watch |
+| Construction | DOWN + SUSPENDED | WSKT SUSPENDED carry; PTPP+ADHI merger pending 2027 | all SKIP |
+
+### Corporate Calendar Today
+
+| Event | Ticker | Time | Expected Impact |
+|-------|--------|------|-----------------|
+| Wk 37 Day 3 live session | IDX-wide | 09:00 WIB | HSC-removal Day T+9 passive-outflow absorption rolling continuation |
+| AALI buyback program active (through Feb 28 2027) | AALI | all-day | up to Rp 400B buyback capacity structural bid support |
+| No scheduled LQ45 earnings release today | — | — | Q4 2026 earnings cluster starts late Jan 2027 (BBCA/BBNI historical late-Jan-early-Feb pattern per BCAS 2026 data) |
+| Jisdor spot re-prints | — | 15:15 WIB | Mon Dec 28 + Tue Dec 29 Jisdor surface pending |
+| Forward Jan 2027 FOMC T-28 (Jan 27-28) + Jan 2027 BI-RDG T-16 (mid-Jan) | — | Jan 2027 | dual-central-bank-binary cluster forward arrival |
+| Forward Dec 31 2026 (Thu) year-end + Jan 1 2027 (Fri) New Year IDX holiday | — | Thu-Fri | year-end thin-liquidity + 1-day holiday week closure |
+
+### Watchlist Scan — All 50 Tickers
+
+Score 1-10 (10 = strongest buy setup). **Crisis-track engagement gate ACTIVE Day-57 under IDR Stage 5 pierce → all new BUY entries FORBIDDEN per Hard Rule 2026-07-17 regardless of score.** Prices from last-known multi-source cluster (Dec 15-23 range); DQG-Day-227 outage blocks fresh same-day convergence (yfinance proxy-403 + GoAPI key unset confirmed this session).
+
+| # | Ticker | Sector | Price (last-known IDR) | Score | Key Catalyst / Note | Status |
+|---|--------|--------|------------------------|-------|---------------------|--------|
+| 1 | BBCA | Banking | ~5,600 (Dec 17); recurring ~5,975 Dec 23 | 5 | Foreign net-BUY recurring defensive-compounder Dec 19/23; BI-HIKE NIM overhang | WATCH |
+| 2 | BBRI | Banking | ~2,860 (Dec 17); Dec 19 top net-SELL Rp 120B | 4 | Foreign net-SELL Dec 19 -Rp 120B; 10M26 bank-only profit +8% YoY but BI-HIKE pressure | WATCH |
+| 3 | BMRI | Banking | ~3,760 (Dec 17); Dec 23 modest +Rp 29.8B net-buy | 4 | Kontan analyst top pick +15.8% YTD profit growth | WATCH |
+| 4 | BBNI | Banking | ~3,280 (Dec 22); Dec 19 top net-SELL Rp 45B | 4 | Continued foreign selling; BI-HIKE drag | WATCH |
+| 5 | BNGA | Banking | n/a | 3 | Low coverage; BI-HIKE drag | SKIP |
+| 6 | NISP | Banking | ~1,455 stale | 3 | Low coverage; tier-2 bank | SKIP |
+| 7 | BBTN | Banking | ~1,270 stale | 3 | Property-linked funding vulnerable | SKIP |
+| 8 | ADRO | Coal | ~2,570 (Dec 7) | 3 | Sector-EXITED carry; RKAB 2027 cut partial-positive but gate blocks | SKIP |
+| 9 | ITMG | Coal | ~24,350 undated; TP Rp 29,500 | 3 | Sector-EXITED carry; IMA Dec 9 2027 prospects positive but gate blocks | SKIP |
+| 10 | PTBA | Coal | n/a; TP Rp 3,700 | 3 | Sector-EXITED; IMA Dec 15 3 IDIA 2026 Awards | SKIP |
+| 11 | BUMI | Coal | ~170 undated | 2 | Sector-EXITED carry | SKIP |
+| 12 | HRUM | Coal | ~800 undated | 2 | Sector-EXITED carry | SKIP |
+| 13 | MEDC | Energy/Oil&Gas | ~1,125 (Dec 22 Ajaib ref) | 6 | Brent $93.90 Dec 23 re-rally reinforces re-leverage vs $88 Dec 24 pullback; BRIDS BUY TP Rp 2,200; FTSE Global Indices removal Day T+9 passive-outflow + crisis-track gate blocks entry | CANDIDATE-blocked-by-gate |
+| 14 | PGAS | Gas/Energy | n/a | 3 | Weak coverage | SKIP |
+| 15 | ANTM | Nickel | n/a; -1.94% Wk 36 | 3 | H1 2026 NP +34% YoY but nickel band $14,800 + Prabowo 70% overhang | SKIP |
+| 16 | INCO | Nickel | ~3,610 (Dec 7) | 3 | Nickel-cycle bottom not confirmed | SKIP |
+| 17 | MDKA | Nickel | n/a; TP Rp 1,905-2,840 | 3 | H1 2026 revenue +64% YoY but LME overhang | SKIP |
+| 18 | NCKL | Nickel | n/a | 3 | Sector-wide headwind | SKIP |
+| 19 | MBMA | Nickel | n/a | 3 | Sector-wide headwind | SKIP |
+| 20 | TINS | Metals/Tin | n/a | 3 | Low coverage | SKIP |
+| 21 | UNVR | Consumer | n/a | 4 | Margin pressure (oil/wheat); Brent $93.90 Dec 23 re-rally reverses margin relief | WATCH |
+| 22 | ICBP | Consumer | n/a | 5 | Nataru post-climax + Brent $93.90 Dec 23 reverses margin relief vs $88 Dec 24; Indo Premier top pick carry | WATCH |
+| 23 | INDF | Consumer | n/a | 4 | Nataru + 9M26 earnings growth; BRI Danareksa BUY recommendation | WATCH |
+| 24 | MYOR | Consumer | n/a | 5 | Indo Premier TOP PICK; Nataru demand; Sinarmas Jul BUY recommendation | WATCH |
+| 25 | SIDO | Consumer | n/a | 4 | Defensive consumer | WATCH |
+| 26 | TLKM | Telco | ~2,550 undated; ~2,290 Sep 30 stale | 5 | 28-subs streamline + 10% dividend yield + target range 2,130-2,900 BUY; Dec 22 top laggard carry | WATCH |
+| 27 | EXCL | Telco | n/a | 4 | 3-brands Rp37k/7GB pricing; M&A narrative | WATCH |
+| 28 | ISAT | Telco | n/a | 4 | 8% dividend yield; target range 1,470-2,250; EXCL/ISAT overweight | WATCH |
+| 29 | MTEL | Telco/Tower | ~448 (Oct) | 3 | YTD -36%; tower-sector down | SKIP |
+| 30 | TOWR | Telco/Tower | ~615 undated | 3 | Tower headwind | SKIP |
+| 31 | BSDE | Property | ~456 (Dec 2); YTD -57.57% | 3 | BI-HIKE drag | SKIP |
+| 32 | CTRA | Property | ~466 (Dec 2); YTD -46.51%; Rp 9.5T marketing-sales target intact | 3 | BI-HIKE drag; mgmt optimistic on target | SKIP |
+| 33 | SMRA | Property | ~284 (Dec 2); YTD -33.51% | 3 | Weakest recovery | SKIP |
+| 34 | PWON | Property | ~324 (Dec 2); YTD -10.65% most resilient | 4 | Recurring mall/hotel; still crisis-track blocked | WATCH |
+| 35 | GOTO | Tech | ~26 (Dec 23 +4.17% LQ45 top gainer) | 3 | Q3 NP +59% QoQ; bear-rally; IDX Tech -61.7% YTD | SKIP |
+| 36 | BUKA | Tech | n/a | 2 | Deep tech rout; no catalyst | SKIP |
+| 37 | EMTK | Tech/Media | n/a | 2 | Deep rout | SKIP |
+| 38 | ASII | Auto/Industrial | ~5,650 (Dec 21) | 5 | Dec 21 IHSG-support ASII +0.89%; ASII/AADI foreign-buy pattern | WATCH |
+| 39 | UNTR | Heavy Equipment | ~25,025 (Dec 22) | 4 | Dec 21 IHSG-support; coal-linked; Dec 22 -2.05% | WATCH |
+| 40 | AKRA | Distribution | n/a | 4 | Dec 23 top gainer sesi I; #2 BCAS energy ranking | WATCH |
+| 41 | AALI | Plantation | ~9,475 (Dec 17) | 6 | Rp 400B buyback through Feb 28 2027 + RSPO Sep 18 re-admission + MPOC Jan 2027 CPO RM 4,350-4,650 bullish outlook; crisis-track gate blocks entry | CANDIDATE-blocked-by-gate |
+| 42 | LSIP | Plantation | n/a | 5 | 9M26 NP +40% YoY / rev +9.4% YoY; sector tailwind weaker catalyst than AALI | WATCH |
+| 43 | JSMR | Infrastructure | n/a | 3 | Tariff-adjustment upside offset by high interest-cost burden | SKIP |
+| 44 | WSKT | Construction | SUSPENDED | 1 | Trading SUSPENDED (delayed debt); 1H26 NL Rp 1.92T | SKIP |
+| 45 | PTPP | Construction | n/a | 2 | 2025 NL Rp 6.07T; ADHI merger pending | SKIP |
+| 46 | ADHI | Construction | n/a | 2 | PTPP merger target; audit delayed | SKIP |
+| 47 | KLBF | Healthcare | n/a; TP Rp 1,700 (Kiwoom 2026 pick); 2026 sales growth est 9-10%; Rp 250B buyback plan | 3 | MISTAKES.md KLBF -21% hard-cut history — elevated caution | SKIP |
+| 48 | MIKA | Healthcare | n/a | 3 | Defensive carry; no catalyst | SKIP |
+| 49 | SMGR | Cement | n/a | 3 | Property-linked demand weak; coverage thin | SKIP |
+| 50 | INTP | Cement | n/a | 3 | Property-linked demand weak | SKIP |
+
+**Scan summary: 2 tickers scored ≥6 (MEDC, AALI) — both CANDIDATE-blocked-by-gate mechanical SKIP under crisis-track engagement gate FURTHER-ESCALATED BINDING (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5 STILL BINDING; IDR Stage-5 Day-57 sub-17,750 criterion-a 3-of-3 reversal structurally impossible).**
+
+---
+
+### Top Candidates (score ≥ 6, deep-dive required)
+
+Both candidates below are **blocked by the crisis-track engagement gate** per Hard Rule 2026-07-17. Deep-dives maintained for forward-reference when gate DE-ACTIVATES (all five re-entry criteria concurrent). NOT eligible for entry today.
+
+#### 1. MEDC — Brent $88-94 volatile band + BRIDS Rp 2,200 TP + 9M26 production beat + FTSE-Global-removal Day T+9 passive-outflow blocker
+
+**Fundamental case:**
+- Thesis: PT Medco Energi Internasional (upstream oil & gas producer with AMMN stake) trades below the per-share value of its AMMN stake alone, providing embedded-asset-value support.
+- Thesis: Brent re-rallied to ~$93.90 Dec 23 (ME-tension; near-3-week-high) vs Dec 24 $88.31 Trump-no-immediate-Iran pullback — volatile band $88-94 reinforces re-leverage thesis at elevated end; BRIDS Dec 2 TP Rp 2,200 intact.
+- Valuation: trades below AMMN-stake-value implying negative EV for core E&P operations.
+- Catalyst: Brent volatility sustainability + Q4 2026 production update expected late-Jan 2027.
+- Analyst view: BRIDS Dec 2 Buy TP Rp 2,200; BCAS Sep Buy TP Rp 2,500; Ajaib Dec 22 Trading Buy 1,125 target 1,155 stop 1,080.
+- Insider activity: n/a — not surfaced.
+
+**Technical context:**
+- Price: IDR ~1,125 (Dec 22 Ajaib reference) | 50-day MA: unknown (DQG) | 200-day MA: unknown
+- Volume: unknown (DQG)
+- Support: ~1,080 (Ajaib stop) | Resistance: ~1,155-1,245 recent range
+- Trend: volatile Brent-driven; Dec 23 Brent rally may extend MEDC bid
+
+**Trade plan (BLOCKED by crisis-track gate):**
+- Entry: n/a (gate ACTIVE) — reference: ~1,125-1,245 | Stop: ~1,046-1,158 (-7%) | Target: ~2,200 (BRIDS TP, +76-96%)
+- R:R ratio: ~10:1 (theoretical)
+- Position size: 0% — gate ACTIVE
+- Conviction: n/a (blocked); if gate lifts → MEDIUM (catalyst strong but FTSE Global Indices removal Day T+9 passive-outflow + oil price volatility + cluster-convergence requirements under DQG-outage)
+- ADV: unknown (DQG); historical ADV ~30-50M shares est
+- **Gate status: BLOCKED by crisis-track engagement gate under IDR Stage-5 Day-57 pierce + foreign-flow criterion-d structural RESET Day T+19**
+
+#### 2. AALI — Active buyback Rp 400B + RSPO re-admission + MPOC Jan 2027 CPO RM 4,350-4,650 bullish outlook
+
+**Fundamental case:**
+- Thesis: PT Astra Agro Lestari (plantation-CPO leader under ASII group) runs active Rp 400B buyback through Feb 28 2027 — structural price support + management under-valuation signal.
+- Thesis: RSPO full-membership restored Sep 18 2026 re-opens sustainability-premium global buyer access; MPOC forecasts CPO rising to RM 4,350-4,650 Jan 2027 vs current RM 4,020-4,500 band.
+- Valuation: trading near 52-wk high range (Rp 9,475 vs high 10,100) — not classic deep-value but buyback signals conviction.
+- Catalyst: buyback execution continuation + MPOC Jan 2027 CPO rally + Q4 2026 earnings Feb 25 2027.
+- Analyst view: n/a specific target surfaced; sector buy-bias (rising CPO + buyback confluence).
+- Insider activity: Rp 400B buyback = de facto corporate-insider accumulation.
+
+**Technical context:**
+- Price: IDR ~9,475 (Dec 17 reference) | 50-day MA: unknown | 200-day MA: unknown
+- Volume: unknown (DQG)
+- Support: ~8,500 recent swing-low est | Resistance: ~10,100 52-wk high
+- Trend: up-trend (bucked market rout; 94% of 52-wk high)
+
+**Trade plan (BLOCKED by crisis-track gate):**
+- Entry: n/a (gate ACTIVE) — reference: ~9,475 | Stop: ~8,812 (-7%) | Target: ~11,500 (CPO-Jan + buyback-support mid-cycle)
+- R:R ratio: ~3:1
+- Position size: 0% — gate ACTIVE
+- Conviction: n/a (blocked); if gate lifts → MEDIUM (near 52-wk high reduces margin-of-safety; buyback floor + CPO tailwind confluence)
+- ADV: unknown (DQG)
+- **Gate status: BLOCKED by crisis-track engagement gate**
+
+### Held Position Updates
+
+- **None (0 open positions since KLBF close Jul 6 Day-159).** Universal SKIP persistence at Wk 37 Day 3 OPEN maintained across 159-day stretch. No overnight news items relevant to held positions. No -6% warnings, no -7% hard-cut triggers, no thesis-break exits possible (no positions).
+
+### Macro Regime Assessment
+
+**Regime: DEFENSIVE — INTENSIFIED — CASCADE-INFLECTION-CONFIRMED-Day-159**
+- Reasoning: Dual-HIKE anchor (BI 6.25% Day-T+14 + FOMC 4.00-4.25% Day-T+21) + IDR Stage 5 pierce Day-57 under sub-17,750 structurally-impossible trajectory + FTSE/S&P-DJI HSC compound-shock passive-outflow absorption Day-T+9 + foreign-flow criterion-d at 0.50-0.75/5 structural RESET Day-T+19 with no near-term re-arm path + 23-WEEK framework durability milestone (Wk 13-36) continuing into Wk 37 Day 3.
+- What would change it: all FIVE re-entry criteria concurrent — (a) IDR sub-17,750 sustained 3-of-3 (structurally impossible near-term); (b) multi-source cluster convergence ≤4% under DQG; (c) MSCI accessibility overhang absorbed neutral; (d) foreign-flow 2+ consecutive net-BUY sessions; (e) R:R ≥2:1 achievable at fresh cluster mark. Current status 0.50-1.75/5 vs 5.00/5 required = gap 3.25-4.50/5 STILL BINDING.
+- Position sizing adjustment: 0% deployed / 100% cash (fully conservative); max_position_pct 0.05 under RISK-STATE.json; defensive-track + catalyst-track both suspended under gate.
+
+### Flagged Risks
+
+- **Brent $93.90 Dec 23 re-rally vs $88 Dec 24 pullback shows elevated volatility** — ME-tension premium re-entering MEDC thesis, but bi-directional swings raise risk-of-adverse-move on entry; any new oil position would carry ±5% gap risk.
+- **Foreign-flow criterion-d still at structural RESET Day T+19** — regular-market net-SELL continuation (Dec 21-23 -Rp 137.62B); no 3-consec net-BUY sequence anywhere in sight; YTD -Rp 106.66T cumulative magnitude signal structurally negative.
+- **IDR Stage 5 pierce Day-57 persistence** — dual-HIKE-reinforced defense (BI 6.25% + FOMC 4.00-4.25%) + Jisdor 18,434 Dec 24 freshest = sub-17,750 criterion-a reversal structurally impossible.
+- **S&P-DJI/FTSE-Russell HSC-removal Day T+9 absorption rolling** — MEDC/BRPT/BREN continue passive-outflow magnet; cross-sector cascade risk if magnitude amplifies.
+- **IHSG Tue Dec 29 close pending at 07:00 WIB fire** — only Mon Dec 28 sesi I 5,185.58 provisional surfaced freshest; 2 WebSearch attempts EN+ID this session did not surface Tue Dec 29 close; market-open to reconcile; directional bias uncertain under HSC-removal + holiday-bridge backlog.
+- **DQG Day-227 outage persists** — yfinance proxy-403 confirmed this session + GoAPI key unset + broker.sh paper-mode stale-entry stub; manual WebSearch cluster the only data path; most ticker prices show "n/a" or stale single-source references.
+- **Year-end thin-liquidity window Dec 31 (Thu) + Jan 1 2027 (Fri) IDX holiday** — Wk 37 Day 3 today + Wk 37 Day 4 Wed Dec 31 year-end session + Thu Jan 1 2027 New Year holiday + Fri Jan 2 2027 half-regular session = abbreviated 2-session week-end structure arriving.
+
+### Plan for /market-open
+
+- [ ] **HOLD — No trades.** 37th consecutive 0/3 BUY-slot week target Day 3; universal SKIP persistence under crisis-track engagement gate FURTHER-ESCALATED BINDING at 0.50-1.75/5 vs 5.00/5 DE-ACTIVATION (gap 3.25-4.50/5).
+- [ ] Reconcile Tue Dec 29 IHSG close multi-source (3+ source cluster target under DQG-Day-227); observe HSC-removal Day T+9 absorption directional-print + any sesi I/II lag pattern (DUAL-VARIANT-sesi-II-lag-reconciliation HIGH-pattern 89th+ observation watch).
+- [ ] Reconcile Mon Dec 28 + Tue Dec 29 Jisdor spot 15:15 WIB vs 18,434 Thu Dec 24 freshest; IDR Stage-5 Day-57 continuation watch.
+- [ ] Observe foreign-flow regular-market direction Mon Dec 28 + Tue Dec 29 — binary re-arm watch (not expected but monitor).
+- [ ] 11:30 WIB midday scan vacuous (no positions) — "all healthy" format expected.
+- [ ] 15:15 WIB EOD: reconcile Wed Dec 30 close multi-source (3+ source cluster target under DQG-Day-227).
+- [ ] No deep-dive candidate progresses to entry under gate; MEDC + AALI remain CANDIDATE-blocked-by-gate reference for forward-arm watch.
+- [ ] Watch Brent volatility ($88-94 band) — if sustained >$92 range extends MEDC bid; if sustained <$88 weakens re-leverage thesis.
+
+---

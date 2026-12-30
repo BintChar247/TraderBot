@@ -45250,18 +45250,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-22T08:15:00Z",
-      "routine": "daily-summary",
-      "status": "warning",
-      "summary": "EOD 2026-10-22 Wk 27 Day 4 CLOSE: equity IDR 9,716,207,500 unchanged; day P&L 0.00% (90 consecutive zero-P&L sessions Day 95); 0 positions 100% cash Day 95; IHSG Thu Oct 22 close PENDING multi-source cluster not surfaced at 15:15 WIB fire (Tue Oct 20 + Wed Oct 21 ALSO still pending; Mon Oct 19 CONFIRMED 4,996.61 = -3.64% sub-5,000 break reconciled anchor; 3-day backlog restored); alpha provisional +34.56pp Mon Oct 19 reconciled basis NEW TRIAL HIGH WATER PROVISIONAL (surpasses prior high +24.91% by ~+10pp); 27TH CONSECUTIVE ZERO-TRADE WEEK Day 4 CLOSE; crisis-track engagement gate FURTHER-ESCALATED 0.00-0.50/5 persists + MSCI STANDALONE consultation Day T+7 + DQG-Day-164 outage + BI RDG Day 2 outcome absorption Day 1 STILL PENDING at 15:15 WIB EOD fire; no risk alerts (daily 0.00% / weekly 0.00% / DD -3.10% / no halt flags)",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "Day 136 EOD snapshot committed; IHSG Thu Oct 22 close PENDING multi-source (Tue-Wed-Thu backlog); BI RDG Day 2 outcome STILL PENDING; dashboard+RISK-STATE updated"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-22T08:20:37Z",
       "routine": "daily-summary",
       "status": "warning",
@@ -49275,6 +49263,32 @@
           "detail": "Day 190 EOD snapshot appended to TRADE-LOG; RISK-STATE.json + dashboard/data.json updated; committed"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-30T00:06:50Z",
+      "routine": "pre-market",
+      "status": "warning",
+      "summary": "Wk 37 Day 3 Wed Dec 30 pre-market: 50-ticker scan complete. 2 candidates scored \u22656 (MEDC 6, AALI 6) \u2014 ALL BLOCKED by crisis-track engagement gate Day-57 (IDR Stage-5 Day-57 + foreign-flow criterion-d structural RESET Day T+19). Universal SKIP persistence. Tue Dec 29 IHSG close pending multi-source.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned"
+        },
+        {
+          "type": "research",
+          "detail": "2 candidates scored \u22656; all blocked by gate"
+        },
+        {
+          "type": "research",
+          "ticker": "MEDC",
+          "detail": "score 6/10 \u2014 Brent $88-94 volatile band + BRIDS TP Rp 2,200; gate-blocked"
+        },
+        {
+          "type": "research",
+          "ticker": "AALI",
+          "detail": "score 6/10 \u2014 Rp 400B buyback + MPOC CPO RM 4,350-4,650 outlook; gate-blocked"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49287,61 +49301,64 @@
     "equity_pct": 0.0
   },
   "macro": {
-    "regime_label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY158-Wk37-Day2-PRE-HSC-REMOVAL-DAY-T+8",
+    "regime_label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY159-Wk37-Day3-PRE-HSC-REMOVAL-DAY-T+9",
     "ihsg_last": 5185.58,
     "ihsg_last_date": "2026-12-28",
     "ihsg_change_pct": -0.07,
     "ihsg_ytd_pct": -32.07,
-    "ihsg_stale_days": 1,
+    "ihsg_stale_days": 2,
     "idr_usd": 18434,
     "idr_last_date": "2026-12-24",
-    "idr_stage_5_pierced_day": 56,
-    "brent_usd": 88,
+    "idr_stage_5_pierced_day": 57,
+    "brent_usd": 93.9,
+    "brent_range_low": 88.31,
+    "brent_range_high": 93.9,
     "newcastle_coal_usd": 157,
     "cpo_myr": 4020,
-    "lme_nickel_usd": 14805,
-    "us_10y_pct": 5.03,
+    "lme_nickel_usd": 14800,
+    "us_10y_pct": 5.02,
     "us_sp500": 7378.44,
     "us_sp500_date": "2026-12-23",
     "crisis_track_gate_score": "0.50-1.75/5 (vs 5.00/5 required; gap 3.25-4.50/5 STILL BINDING)",
-    "foreign_flow_regular_last": -152.27,
+    "foreign_flow_regular_last": -137.62,
+    "foreign_flow_regular_window": "Dec 21-23 2026 3-day regular",
     "foreign_flow_all_market_last": 31.16,
     "foreign_flow_ytd_billion_IDR": -106660,
-    "updated": "2026-12-29T07:00+07:00"
+    "updated": "2026-12-30T07:00+07:00"
   },
   "research": {
-    "date": "2026-12-28",
+    "date": "2026-12-30",
     "scanned": 50,
     "candidates_ge_6": 2,
-    "status": "2 CANDIDATES scored \u22656 (MEDC 6, AALI 6) \u2014 ALL BLOCKED BY CRISIS-TRACK ENGAGEMENT GATE under IDR Stage-5 Day-55 pierce + foreign-flow criterion-d structural RESET Day T+17; mechanical universal SKIP continues"
+    "status": "2 CANDIDATES scored \u22656 (MEDC 6, AALI 6) \u2014 ALL BLOCKED BY CRISIS-TRACK ENGAGEMENT GATE under IDR Stage-5 Day-57 pierce + foreign-flow criterion-d structural RESET Day T+19; mechanical universal SKIP continues; Wk 37 Day 3 OPEN; 37th consecutive 0-trade week target; Tue Dec 29 IHSG close pending multi-source"
   },
-  "last_updated": "2026-12-29T08:15:00Z",
+  "last_updated": "2026-12-30T00:01:00Z",
   "market": {
     "ihsg_close": 5185.58,
-    "ihsg_close_basis": "Mon Dec 28 2026 sesi I provisional -0.07% to 5,185.58 \u2014 8-source cluster convergent; sesi II PENDING at 15:15 WIB fire",
+    "ihsg_close_basis": "Mon Dec 28 2026 sesi I provisional -0.07% to 5,185.58 \u2014 8-source cluster convergent; Tue Dec 29 close PENDING multi-source at 07:00 WIB Dec 30 fire",
     "ihsg_change_pct": -0.07,
     "ihsg_last": 5185.58,
-    "ihsg_last_label": "Mon Dec 28 2026 sesi I -0.07% 5,185.58 provisional",
-    "ihsg_source": "RRI + infobanknews + beritasatu + journalarta + koranmanado + sultramedia + disway + qoo10 sesi I cluster convergent 5,185-5,186; sesi II PENDING"
+    "ihsg_last_label": "Mon Dec 28 2026 sesi I -0.07% 5,185.58 provisional (Day-2-stale); Wed Dec 23 5,189.21 reconciled fallback (Day-7-stale)",
+    "ihsg_source": "RRI + infobanknews + beritasatu + journalarta + koranmanado + sultramedia + disway + qoo10 sesi I cluster convergent 5,185-5,186; Tue Dec 29 close PENDING"
   },
   "pre_market": {
-    "date": "2026-12-29",
-    "status": "wk37_day2_open_crisis_track_gate_active_day_56",
+    "date": "2026-12-30",
+    "status": "wk37_day3_open_crisis_track_gate_active_day_57",
     "candidates_count": 2,
     "top_candidates": [
       {
         "ticker": "MEDC",
         "score": 6,
-        "catalyst": "Brent $88-94 band + BRIDS BUY TP Rp 2,200 + 9M26 production +14% YoY beat; BLOCKED by crisis-track gate Day-56"
+        "catalyst": "Brent $88-94 volatile band ($93.90 Dec 23 re-rally vs $88 Dec 24 pullback) + BRIDS BUY TP Rp 2,200 + 9M26 production beat; BLOCKED by crisis-track gate Day-57"
       },
       {
         "ticker": "AALI",
         "score": 6,
-        "catalyst": "Rp 400B active buyback through Feb 28 2027 + RSPO re-admission + MPOC Jan 2027 CPO RM 4,350-4,650 outlook; BLOCKED by crisis-track gate Day-56"
+        "catalyst": "Rp 400B active buyback through Feb 28 2027 + RSPO re-admission + MPOC Jan 2027 CPO RM 4,350-4,650 outlook; BLOCKED by crisis-track gate Day-57"
       }
     ],
-    "regime": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY158",
-    "note": "Wk 37 Day 2 OPEN; 37th consecutive 0-trade-week target; crisis-track gate ACTIVE Day-56; 2 candidates \u22656 blocked by gate; universal SKIP; Mon Dec 28 sesi II close pending multi-source"
+    "regime": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY159",
+    "note": "Wk 37 Day 3 OPEN; 37th consecutive 0-trade-week target Day 3; crisis-track gate ACTIVE Day-57; 2 candidates \u22656 blocked by gate; universal SKIP; Tue Dec 29 IHSG close pending multi-source at 07:00 WIB fire; 2 WebSearch attempts EN+ID did not surface"
   },
   "activity": [
     {
