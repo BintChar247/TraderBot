@@ -19088,3 +19088,22 @@ _(none — book fully de-risked Day 120 since Mon Jul 6 KLBF hard-cut; 100% cash
 - **Risk alerts (none fired):** Daily P&L 0.00% (>-2% cap OK — no DAILY LOSS CAP HIT). Weekly P&L 0.00% (>-5% cap OK — 37th-consecutive zero-weekly-P&L week target Day 2 CLOSE). DD -3.10% from peak (>-12% alert threshold OK; deeply within -15% max drawdown hard cap — no DRAWDOWN ALERT). No positions at -6% or worse (0 positions — no POSITION WARNING). No halt flags.
 - **Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING** in process env; paper mode self-contained per scheduler override.
 - **Next scheduled touchpoint:** Wed Dec 30 07:00 WIB pre-market (Wk 37 Day 3 PRE; reconcile Tue Dec 29 sesi II close + Jisdor Tue spot + HSC-removal Day-T+9 absorption continuation + any foreign-flow re-arm signal).
+
+### 2026-12-30 09:15 WIB — MARKET-OPEN (Day 191, Wed — Wk 37 Day 3 / IDX OPEN)
+
+- **Fire context:** Scheduler cron `15 2 * * 1-5` fired on Wed Dec 30 2026 02:15 UTC (09:15 WIB) — Wk 37 Day 3 OPEN post-holiday-bridge. IDX OPEN; pre-break session.
+- **Pre-market plan carry:** HOLD — No trades. 37th consecutive 0/3 BUY-slot week target Day 3. Both scored-≥6 candidates (MEDC + AALI) CANDIDATE-BLOCKED-BY-GATE per Hard Rule 2026-07-17.
+- **Positions:** 0 (broker.sh positions → count=0; portfolio equity 9,716,207,500 / cash 9,716,207,500 / realised_pnl -294,172,500 / unrealised_pnl 0 — reconciled OK with Tue Dec 29 EOD carry).
+- **STEP 1-2 (reads + live data):** done — broker portfolio = 0 positions, 9,716,207,500 cash. Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING in process env, paper mode self-contained per scheduler override. DQG-Day-227 outage persists (yfinance proxy-403 + GoAPI key unset); MEDC + AALI quotes PENDING under DQG.
+- **STEP 3 (9-gate buy-side checklist):** not reached — all candidates pre-blocked at Gate-P10 crisis-track engagement gate (0.50-1.75/5 vs 5.00/5 DE-ACTIVATION; gap 3.25-4.50/5 STILL BINDING). Hard Rule 2026-07-17: all new BUY entries FORBIDDEN under IDR Stage-5 Day-57 pierce + foreign-flow criterion-d structural RESET Day T+19.
+- **STEP 4-5 (execute buys + place stops):** vacuous (0 fills).
+- **STEP 6 (append to TRADE-LOG):** this section.
+- **STEP 6b (dashboard decisions):** appended 2 SKIP entries (MEDC + AALI) to dashboard/data.json decisions[].
+- **STEP 7 (notification):** per scheduler-mandated "no trades placed" format — `scripts/notify.sh send "📊 Market-open 2026-12-30: No trades placed. 37th consecutive 0/3 BUY-slot week Day 3; crisis-track gate BINDING blocks MEDC + AALI."`. TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID exported inline; api.telegram.org:443 historically gated by agent-proxy — script fallback printed to stdout if so (designed).
+- **STEP 8 (log-activity):** invoked with routine=market-open, status=warning, summary="No trades placed. All candidates (MEDC + AALI) blocked by crisis-track engagement gate."
+- **Eagerness check:** performed — no eagerness drift; mechanical SKIP discipline held.
+- **MISTAKES.md cross-check:** no planned trade matches any prior mistake (0 planned trades).
+- **Macro regime applied:** DEFENSIVE-INTENSIFIED Day-159; 0% deployed / 100% cash; max_position_pct 0.05 under RISK-STATE.json; defensive-track + catalyst-track both suspended under gate.
+- **Alpha carry:** portfolio cumulative -2.84%; IHSG Mon Dec 28 sesi I 5,185.58 Day-2-stale anchor (Tue Dec 29 close PENDING multi-source carry); cumulative alpha ≈ +29.23pp provisional.
+- **Risk alerts (none fired):** Daily P&L 0.00% (138+1 = 139th consecutive zero-daily-P&L session). Weekly P&L 0.00% (37th consecutive zero-weekly-P&L week Day 3). DD -3.10% from peak (>-12% alert threshold OK; deeply within -15% hard cap). No halt flags.
+- **Next scheduled touchpoint:** Wed Dec 30 11:30 WIB midday scan (Wk 37 Day 3 MID; vacuous expected — 0 positions).
