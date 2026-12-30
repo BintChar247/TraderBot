@@ -19128,3 +19128,41 @@ _(none — book fully de-risked Day 120 since Mon Jul 6 KLBF hard-cut; 100% cash
 - **Notification path:** `scripts/notify.sh send` dispatched per scheduler-mandated "all healthy" format ("📊 Midday 2026-12-30: All positions healthy. No action taken."). TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID exported inline per scheduler prompt; api.telegram.org:443 confirmed blocked by agent-proxy (HTTP 403 connect_rejected per [agent-proxy] line); script fallback printed to stdout as designed.
 - **log-activity.sh invoked** with routine=midday, status=success, actions=[].
 - **Next scheduled touchpoint:** Wed Dec 30 15:15 WIB EOD (Wk 37 Day 3 EOD; reconcile Wed Dec 30 sesi II close + Jisdor Wed spot + HSC-removal Day-T+9 close + any foreign-flow re-arm signal).
+
+### 2026-12-30 EOD (Day 191, Wed — Wk 37 Day 3 CLOSE — Q4-2026-WEEK-14-DAY-3 — POST-CABINET-RESHUFFLE-Day-87 — DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY-159 — MSCI-STANDALONE-OVERLAY-Day-T+76 (through Apr 30 2027) — MSCI-NOV-11-BINARY-RESOLVED-STATUS-QUO-Day-T+49 — POST-BI-RDG-NOV-17-18-DAY-T+42-ABSORPTION — BI-HIKE-6.25%-Day-T+14-ABSORPTION-HAWKISH-HIKE-DOUBLE — DESTRY-HAWKISH-PIVOT-Day-42 — 37TH CONSECUTIVE ZERO-TRADE WEEK Day 3 CLOSE — Day 159 since KLBF hard-cut Jul 6 — HSC-EXCLUSION-METHODOLOGY-SHIFT-Day-55 — BEI-NEW-SUSPENSION-UMA-RULES-Nov-2026-Day-53 — IDR-STAGE-5-PIERCED-Day-57 — OJK-Rp-2.1T-fines-DSSA/BREN/CUAN-structural-overhang-carry — S&P-DJI-HSC-REMOVAL-DAY-T+9-ABSORPTION — FTSE-RUSSELL-HSC-PARALLEL + MEDC + BRPT FTSE-GLOBAL-INDICES-REMOVAL-DAY-T+9 — IHSG-MON-DEC-28-RECONCILED-CLOSE-5,173.86--0.30%-FRESHEST-anchor-Day-2-stale-carry (CNBC Indonesia + databoks katadata + Liputan6 + CNN Indonesia + Bisnis + kontan multi-source cluster surfaced this session) — IHSG-WED-DEC-23-RECONCILED-CLOSE-5,189.21-+0.05%-backfill-prior-ref-anchor — IHSG-TUE-DEC-29-sesi-II-close-STILL-PENDING-multi-source at 15:15 WIB fire — IHSG-WED-DEC-30-sesi-II-close-PENDING at 15:15 WIB fire (publication window 15:00-17:00 WIB still live) — DQG-Day-227-outage-persists — FOMC-DEC-9-WARSH-HAWKISH-HIKE-25BP-CONFIRMED-to-4.00-4.25%-Day-T+21-ABSORPTION — NOV-CPI-3.01%-DOVISH-Dec-1-Day-T+29 — AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+19 — US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+26 — FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-criterion-d-STRUCTURAL-RESET-Day-T+19-absorption — 139 CONSECUTIVE ZERO DAILY P&L SESSIONS)
+
+- **Fire context:** Scheduler cron `15 8 * * 1-5` fired on Wed Dec 30 2026 08:15 UTC (15:15 WIB) — Wk 37 Day 3 third trading session post-holiday-bridge. Upstream chain: pre-market 07:00 WIB + market-open 09:15 WIB + midday 11:30 WIB all vacuous (0 positions). This EOD consolidates.
+- **STEP 1 — Yesterday equity:** IDR 9,716,207,500 (from Tue Dec 29 EOD snapshot).
+- **STEP 2 — Broker portfolio/positions:** equity 9,716,207,500 / cash 9,716,207,500 / buying_power 9,716,207,500 / realised_pnl -294,172,500 / unrealised_pnl 0 / positions=[] count=0 (paper mode self-contained; BROKER_API_* env MISSING but paper broker.sh self-contained per scheduler override).
+- **STEP 3 — Reconciliation:** Broker (0 positions) vs TRADE-LOG Active Positions (0; last close KLBF Jul 6 at -21.16%). No discrepancy.
+- **STEP 4 — Metrics:**
+  - Daily P&L (IDR): IDR 0 (today equity 9,716,207,500 − yesterday equity 9,716,207,500 = 0)
+  - Daily P&L (%): 0.00% (139th consecutive zero-daily-P&L session)
+  - Phase-to-date P&L: IDR -283,792,500 (-2.84%) from 10,000,000,000 start (realised -294,172,500 + dividends received +10,380,000 net)
+  - Trades today: 0
+  - Trades this week: 0/3 (Wk 37 Day 3 CLOSE — abbreviated 3-day truncated-week-pre-Fri-Jan-1-holiday pattern depending on New Year schedule)
+  - IHSG Wed Dec 30 close: PENDING multi-source at 15:15 WIB fire; freshest anchor now Mon Dec 28 reconciled 5,173.86 (-0.30%) Day-2-stale carry (multi-source: CNBC Indonesia, databoks katadata, Liputan6, CNN Indonesia, Bisnis, kontan convergent). Tue Dec 29 close STILL PENDING multi-source at fire.
+  - IHSG daily: PENDING (Wed Dec 30 sesi II publication window 15:00-17:00 WIB still live; 2 WebSearch attempts EN+ID this session did not surface sesi II)
+  - Daily alpha: PENDING (contingent on Wed Dec 30 close surface; carry basis Mon Dec 28 reconciled 5,173.86 anchor)
+- **STEP 5 — EOD snapshot appended** (this section).
+- **STEP 5b — RISK-STATE.json updated per spec** (daily_pnl_pct 0.0, weekly_pnl_pct 0.0, current_equity 9,716,207,500, peak_equity 10,026,617,500 unchanged, drawdown_from_peak_pct -3.10, trading_halted false, halt_reason null, updated 2026-12-30).
+- **STEP 6 — Notification:** EOD summary dispatched via `scripts/notify.sh send` per scheduler-mandated multi-line format with 📈 banner; TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID exported inline. api.telegram.org:443 confirmed gated by agent-proxy (HTTP 403 pattern this session) — script fallback prints to stdout (designed).
+- **STEP 7 — log-activity.sh invoked** with routine=daily-summary, status=success.
+- **STEP 8 — Commit + push mandatory:** memory/TRADE-LOG.md + memory/RISK-STATE.json + dashboard/data.json.
+
+#### Open Positions
+
+| Ticker | Shares | Avg Cost (IDR) | Last (IDR) | Unrealized P&L | Days Held |
+|--------|--------|----------------|------------|----------------|-----------|
+| _(none)_ | — | — | — | — | — |
+
+#### Notes
+
+- **Zero-position lock-in continues:** 37th consecutive zero-trade week target Day 3 CLOSE locked in. 159 days since KLBF hard-cut Jul 6 2026. Mechanical sell-side rules (hard cut −7%, +15%/+20% stop tightenings, −10% trailing) all vacuous.
+- **Crisis-track engagement gate STILL BINDING** on Wk 37 Day 3: COMPOUND-SHOCK Day-T+9 absorption continuing: BI-HIKE-6.25% Day T+14, FOMC-Warsh-HAWKISH-HIKE Day T+21, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11 ASING-KABUR Rp 2.85T structural-reset Day T+19 absorption, IDR-Stage-5-pierced-Day-57, S&P-DJI HSC-removal Day T+9, FTSE-Russell HSC parallel + MEDC + BRPT FTSE-global-indices removal Day T+9. Aggregate crisis-track score 0.50–1.75/5 vs 5.00/5 de-arm (gap 3.25–4.50/5 BINDING). Hard Rule 2026-07-17 engagement-gate binding.
+- **Pre-market carry:** MEDC (score 6) + AALI (CPO buyback catalyst) both CANDIDATE-BLOCKED-BY-GATE. Market-open vacuous. Midday vacuous. EOD vacuous — fully consistent chain.
+- **IHSG anchor update:** This session surfaced Mon Dec 28 2026 reconciled close 5,173.86 (-0.30% vs prior ref 5,189.21) via multi-source (CNBC Indonesia + databoks katadata + Liputan6 + CNN Indonesia + Bisnis + kontan convergent); backfill also confirms Wed Dec 23 close 5,189.21 (+0.05%) as prior reference. Freshest anchor advances from Dec 28 sesi I 5,185.58 PROVISIONAL to Dec 28 CLOSE 5,173.86 RECONCILED. Tue Dec 29 + Wed Dec 30 sesi II closes still PENDING multi-source at 15:15 WIB fire; publication window 15:00-17:00 WIB still live; 2 WebSearch attempts EN+ID did not surface sesi II for either day. Reconciliation carries to Thu Dec 31 pre-market (if open — may be truncated for New Year).
+- **Cumulative alpha carry (updated):** portfolio cumulative -2.84%; IHSG cumulative from 7,634 Apr 20 start = 5,173.86 / 7,634 − 1 ≈ -32.23% (Day-2-stale carry); cumulative alpha ≈ **+29.39pp** provisional (improved +0.16pp vs Dec 29 EOD due to IHSG anchor backfill from 5,185.58 sesi I to 5,173.86 reconciled close).
+- **Risk alerts (none fired):** Daily P&L 0.00% (>-2% cap OK — no DAILY LOSS CAP HIT). Weekly P&L 0.00% (>-5% cap OK — 37th-consecutive zero-weekly-P&L week target Day 3 CLOSE). DD -3.10% from peak (>-12% alert threshold OK; deeply within -15% max drawdown hard cap — no DRAWDOWN ALERT). No positions at -6% or worse (0 positions — no POSITION WARNING). No halt flags.
+- **Env vars BROKER_API_KEY/SECRET/ACCOUNT_ID/ENDPOINT MISSING** in process env; paper mode self-contained per scheduler override.
+- **Next scheduled touchpoint:** Thu Dec 31 07:00 WIB pre-market (Wk 37 Day 4 PRE if IDX open; reconcile Tue Dec 29 + Wed Dec 30 sesi II closes + Jisdor Wed spot + HSC-removal Day-T+10 absorption continuation + any foreign-flow re-arm signal + any new-year market-schedule catalyst).

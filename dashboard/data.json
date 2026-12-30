@@ -3042,6 +3042,23 @@
       "trades_today": 0,
       "trades_this_week": 0,
       "notes": "EOD 15:15 WIB \u2014 Wk 37 Day 2 CLOSE. 0 positions / 100% cash / 0 trades Wk 37 target. 138th consecutive zero daily-P&L session lock-in. Crisis-track engagement gate STILL BINDING (score 0.50-1.75/5 vs 5.00/5 de-arm; gap 3.25-4.50/5). COMPOUND-SHOCK Day-T+8 absorption: BI-HIKE-6.25% T+13, FOMC-Warsh-HAWKISH-HIKE T+20, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11-ASING-KABUR Rp 2.85T structural-reset T+18, IDR-Stage-5-Day-56, S&P-DJI HSC-removal T+8, FTSE-Russell HSC parallel + MEDC + BRPT FTSE-global-indices removal T+8. Pre-market 2 candidates (MEDC, AALI) scored \u22656 \u2014 both BLOCKED by gate. No risk-alert thresholds breached (daily 0.00% >-2%; weekly 0.00% >-5%; DD -3.10% >-12%). Cum alpha +29.23pp provisional carry pending Tue Dec 29 sesi II surface."
+    },
+    {
+      "date": "2026-12-30",
+      "day_label": "Day 191 Wed \u2014 Wk 37 Day 3 CLOSE / IDX OPEN \u2014 EOD 15:15 WIB fire \u2014 139 consecutive sessions 0.00% daily P&L \u2014 37TH CONSECUTIVE ZERO-TRADE WEEK target Day 3 CLOSE \u2014 Day 159 since KLBF hard-cut Jul 6 \u2014 Destry-HAWKISH-PIVOT-Day-42 \u2014 IDR-Stage-5-pierced-Day-57-vacuous \u2014 MSCI-STANDALONE-Day-T+76 \u2014 DQG-Day-227 \u2014 FOMC-WARSH-HAWKISH-HIKE-25BP-Day-T+21-ABSORPTION-vacuous \u2014 BI-HIKE-6.25%-Day-T+14-ABSORPTION-HAWKISH-HIKE-DOUBLE-vacuous \u2014 NOV-CPI-3.01%-DOVISH-Day-T+29 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+19 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+26 \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-STRUCTURAL-RESET-Day-T+19 \u2014 S&P-DJI-HSC-REMOVAL + FTSE-RUSSELL-HSC + MEDC + BRPT FTSE-GLOBAL-INDICES-REMOVAL-COMPOUND-SHOCK-DAY-T+9-ABSORPTION \u2014 IHSG-MON-DEC-28-RECONCILED-CLOSE-5,173.86--0.30%-FRESHEST-anchor-Day-2-stale-carry (6-source cluster surfaced this session) \u2014 IHSG-WED-DEC-23-RECONCILED-CLOSE-5,189.21-+0.05%-backfill-prior-ref \u2014 IHSG-TUE-DEC-29-sesi-II-close-STILL-PENDING multi-source at 15:15 WIB fire \u2014 IHSG-WED-DEC-30-sesi-II-close-PENDING at 15:15 WIB fire",
+      "portfolio_value": 9716207500,
+      "cash": 9716207500,
+      "daily_pnl_idr": 0,
+      "daily_pnl_pct": 0.0,
+      "cumulative_pnl_pct": -2.84,
+      "ihsg_close": 5173.86,
+      "ihsg_close_basis": "Mon Dec 28 2026 RECONCILED close 5,173.86 (-0.30% vs prior ref 5,189.21) \u2014 6-source cluster convergent (CNBC Indonesia + databoks katadata + Liputan6 + CNN Indonesia + Bisnis + kontan) surfaced this EOD session; backfill also confirms Wed Dec 23 close 5,189.21 (+0.05%) as prior reference. Freshest anchor advances from Dec 28 sesi I 5,185.58 PROVISIONAL (Dec 28 EOD / Dec 29 EOD snapshots) to Dec 28 CLOSE 5,173.86 RECONCILED (this session). Tue Dec 29 + Wed Dec 30 sesi II closes STILL PENDING multi-source at 15:15 WIB fire (publication window 15:00-17:00 WIB still live; 2 WebSearch attempts EN+ID did not surface for either day); carries to Thu Dec 31 pre-market (if open).",
+      "ihsg_cumulative_pct": -32.23,
+      "alpha_pct": 29.39,
+      "positions_count": 0,
+      "trades_today": 0,
+      "trades_this_week": 0,
+      "notes": "EOD 15:15 WIB \u2014 Wk 37 Day 3 CLOSE. 0 positions / 100% cash / 0 trades Wk 37 target. 139th consecutive zero daily-P&L session lock-in. Crisis-track engagement gate STILL BINDING (score 0.50-1.75/5 vs 5.00/5 de-arm; gap 3.25-4.50/5). COMPOUND-SHOCK Day-T+9 absorption: BI-HIKE-6.25% T+14, FOMC-Warsh-HAWKISH-HIKE T+21, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11-ASING-KABUR Rp 2.85T structural-reset T+19, IDR-Stage-5-Day-57, S&P-DJI HSC-removal T+9, FTSE-Russell HSC parallel + MEDC + BRPT FTSE-global-indices removal T+9. Pre-market 2 candidates (MEDC, AALI) scored \u22656 \u2014 both BLOCKED by gate. No risk-alert thresholds breached (daily 0.00% >-2%; weekly 0.00% >-5%; DD -3.10% >-12%). Cum alpha +29.39pp provisional (improved +0.16pp vs Dec 29 due to IHSG Dec 28 reconcile backfill 5,185.58 sesi I \u2192 5,173.86 close). IHSG multi-source surfaced this session: Mon Dec 28 close 5,173.86 (6-source cluster); Wed Dec 23 close 5,189.21 backfill. Tue Dec 29 + Wed Dec 30 sesi II still PENDING."
     }
   ],
   "positions": [],
@@ -45348,36 +45365,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-23T02:18:32Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "No trades placed. 27th consecutive zero-trade week Day 5 OPEN. Universal SKIP all 50 tickers under triple-stack pre-block (crisis-track engagement gate FURTHER-ESCALATED + MSCI STANDALONE consultation Day T+8 + DQG-Day-165 structural outage) + BI RDG Day 2 outcome absorption Day 2 pending.",
-      "actions": [
-        {
-          "type": "skip",
-          "ticker": "BBRI",
-          "detail": "sole score-6 candidate pre-blocked under triple-stack + BI RDG Day 2 absorption"
-        },
-        {
-          "type": "skip",
-          "ticker": "UNIVERSAL",
-          "detail": "50/50 watchlist tickers mechanical SKIP"
-        },
-        {
-          "type": "warning",
-          "detail": "BI RDG Day 2 outcome absorption Day 2 pending \u2014 hawkish 25bp hike risk per Kontan pre-RDG"
-        },
-        {
-          "type": "warning",
-          "detail": "MSCI STANDALONE consultation Day T+8 structural overhang through Apr 30 2027"
-        },
-        {
-          "type": "warning",
-          "detail": "DQG-Day-165 cluster NOT CONVERGED; yfinance 403-blocked 165 sessions"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-23T04:35:33Z",
       "routine": "midday",
       "status": "success",
@@ -49374,6 +49361,18 @@
       "routine": "midday",
       "status": "success",
       "summary": "All positions healthy (0 positions). No cuts, no tightens, no thesis exits. 37th consecutive zero-trade week Day 3."
+    },
+    {
+      "timestamp": "2026-12-30T08:18:26Z",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "EOD: IDR 9.72B (0.00%). Alpha pending Dec 30 close surface; +29.39pp carry vs Dec 28 reconciled 5,173.86. 0 positions / 100% cash. 37th consecutive zero-trade week Day 3 CLOSE. Trades this week: 0/3.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 191 EOD snapshot committed; IHSG Mon Dec 28 reconciled 5,173.86 6-source backfill"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49417,7 +49416,7 @@
     "candidates_ge_6": 2,
     "status": "2 CANDIDATES scored \u22656 (MEDC 6, AALI 6) \u2014 ALL BLOCKED BY CRISIS-TRACK ENGAGEMENT GATE under IDR Stage-5 Day-57 pierce + foreign-flow criterion-d structural RESET Day T+19; mechanical universal SKIP continues; Wk 37 Day 3 OPEN; 37th consecutive 0-trade week target; Tue Dec 29 IHSG close pending multi-source"
   },
-  "last_updated": "2026-12-30T00:01:00Z",
+  "last_updated": "2026-12-30T15:15:00+07:00",
   "market": {
     "ihsg_close": 5185.58,
     "ihsg_close_basis": "Mon Dec 28 2026 sesi I provisional -0.07% to 5,185.58 \u2014 8-source cluster convergent; Tue Dec 29 close PENDING multi-source at 07:00 WIB Dec 30 fire",
