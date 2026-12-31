@@ -45347,6 +45347,55 @@
         null,
         null
       ]
+    },
+    {
+      "ticker": "AALI",
+      "action": "SKIP",
+      "date": "2026-12-31",
+      "time": "09:15 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "AALI Rp 400B active buyback thru Feb 28 2027 + MPOC Jan 2027 CPO RM 4,350-4,650 bullish + methane-capture Rp 400B expansion; blocked by crisis-track gate at market-open re-validation.",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Rp 400B buyback active + CPO Jan 2027 MPOC bullish + methane-capture expansion"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED Day-160; BI 6.25% Day-T+15 + FOMC 4.00-4.25% Day-T+22; IDR Stage-5 Day-58 Jisdor 18,495; HSC-removal Day-T+10"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track gate 0.50-1.75/5 vs 5.00/5 DE-ACTIVATION \u2014 gap 3.25-4.50/5 STILL BINDING"
+        },
+        {
+          "type": "sizing",
+          "label": "0% deployed (gate blocks entry); max_position_pct 0.05 under RISK-STATE.json"
+        },
+        {
+          "type": "warning",
+          "label": "DQG Day-228 outage (yfinance proxy-403 + GoAPI unset); year-end thin-liquidity Thu Dec 31"
+        }
+      ],
+      "reasoning": "SKIP at market-open re-validation: pre-market plan HOLD maintained under gate; year-end last trading session 2026 + abbreviated Wk 37 4-session structure (Jan 1 2027 Fri New Year holiday); no re-entry path available.",
+      "gate_results": [
+        false,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
     }
   ],
   "stats": {
@@ -45413,18 +45462,6 @@
     "crisis_track_note": "POST-HOLIDAY-BRIDGE-RESOLVED Wk 37 Day 1 CLOSE \u2014 COMPOUND-SHOCK Day-T+7 absorption: BI-HIKE-6.25% T+12, FOMC-Warsh-HAWKISH-HIKE T+19, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11-ASING-KABUR Rp 2.85T structural-reset T+17, IDR-Stage-5-pierced-Day-55, S&P-DJI HSC-removal T+7, FTSE Russell HSC parallel + MEDC + BRPT FTSE-global-indices T+7. Hard Rule 2026-07-17 binding."
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-23T08:21:37Z",
-      "routine": "daily-summary",
-      "status": "success",
-      "summary": "EOD 2026-10-23 Wk 27 Day 5 CLOSE / WEEK 27 FULL CLOSE: equity IDR 9,716,207,500 unchanged (91 consecutive zero-P&L sessions Day 96); 0 positions 100% cash; BI RDG RECONCILED (HOLD 5.75% + DF +25bp to 5.00%); IHSG Wed Oct 21 CONFIRMED 5,328.36 reconciled anchor fresh; Tue+Thu+Fri closes PENDING 3-day backlog; alpha +27.36pp Wed reconciled basis NEW RECONCILED TRIAL HIGH WATER; 27TH CONSECUTIVE ZERO-TRADE WEEK FULL CLOSE; no risk alerts",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "Day 137 EOD snapshot committed; BI RDG outcome RECONCILED; IHSG Wed Oct 21 CONFIRMED 5,328.36 reconciled anchor fresh; dashboard+RISK-STATE updated"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-26T00:09:20Z",
       "routine": "pre-market",
@@ -49459,6 +49496,31 @@
         {
           "type": "research",
           "detail": "37th consecutive 0/3 BUY-slot week Day 4 PRE / Day 160 since KLBF hard-cut"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T02:17:47Z",
+      "routine": "market-open",
+      "status": "warning",
+      "summary": "No trades placed. 37th consecutive 0/3 BUY-slot week Day 4 OPEN. Crisis-track engagement gate STILL BINDING (0.50-1.75/5 vs 5.00/5; gap 3.25-4.50/5). AALI score 6 CANDIDATE-BLOCKED-BY-GATE; MEDC regressed to score 5. DQG Day-228 outage (yfinance proxy-403 + GoAPI unset). Year-end last session 2026 + Fri Jan 1 2027 New Year holiday.",
+      "actions": [
+        {
+          "type": "skip",
+          "ticker": "AALI",
+          "detail": "gate-blocked (crisis-track 0.50-1.75/5 vs 5.00/5 DE-ACTIVATION); Rp 400B buyback + CPO Jan 2027 catalysts noted, no entry"
+        },
+        {
+          "type": "info",
+          "detail": "0 positions; equity 9,716,207,500 IDR; cash 100%"
+        },
+        {
+          "type": "warning",
+          "detail": "DQG Day-228 outage persists (yfinance proxy-403 + GoAPI unset)"
+        },
+        {
+          "type": "warning",
+          "detail": "Telegram notify agent-proxy HTTP 403 (13th consecutive week); stdout fallback"
         }
       ]
     }
