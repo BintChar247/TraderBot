@@ -45298,6 +45298,55 @@
         null,
         null
       ]
+    },
+    {
+      "ticker": "AALI",
+      "action": "SKIP",
+      "date": "2026-12-31",
+      "time": "07:00 WIB",
+      "shares": null,
+      "price": null,
+      "thesis": "AALI Rp 400B active buyback through Feb 28 2027 + MPOC Jan 2027 CPO RM 4,350-4,650 bullish + methane-capture Rp 400B expansion Dec 2026; blocked by crisis-track gate (Wk 37 Day 4 PRE).",
+      "inputs": [
+        {
+          "type": "catalyst",
+          "label": "Rp 400B buyback + CPO Jan 2027 bullish MPOC + methane-capture expansion"
+        },
+        {
+          "type": "macro",
+          "label": "DEFENSIVE-INTENSIFIED Day-160; dual-HIKE BI 6.25% + FOMC 4.00-4.25%; IDR Stage-5 Day-58 Jisdor 18,495"
+        },
+        {
+          "type": "risk",
+          "label": "Crisis-track gate 0.50-1.75/5 vs 5.00/5 DE-ACTIVATION (gap 3.25-4.50/5 BINDING)"
+        },
+        {
+          "type": "sizing",
+          "label": "0% deployed (gate blocks entry)"
+        },
+        {
+          "type": "warning",
+          "label": "DQG Day-228 outage (yfinance proxy-403 + GoAPI unset); prices from WebSearch cluster last-known (AALI ~9,475 Dec 17 single-source)"
+        }
+      ],
+      "reasoning": "SKIP: score 6 and buyback+CPO catalysts strong but crisis-track engagement gate STILL BINDING; all new BUY entries FORBIDDEN per Hard Rule 2026-07-17. Year-end thin-liquidity Thu Dec 31 compounds; abbreviated Wk 37 4-session structure (Jan 1 2027 Fri holiday).",
+      "gate_results": [
+        false,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
     }
   ],
   "stats": {
@@ -45364,12 +45413,6 @@
     "crisis_track_note": "POST-HOLIDAY-BRIDGE-RESOLVED Wk 37 Day 1 CLOSE \u2014 COMPOUND-SHOCK Day-T+7 absorption: BI-HIKE-6.25% T+12, FOMC-Warsh-HAWKISH-HIKE T+19, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11-ASING-KABUR Rp 2.85T structural-reset T+17, IDR-Stage-5-pierced-Day-55, S&P-DJI HSC-removal T+7, FTSE Russell HSC parallel + MEDC + BRPT FTSE-global-indices T+7. Hard Rule 2026-07-17 binding."
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-23T04:35:33Z",
-      "routine": "midday",
-      "status": "success",
-      "summary": "No open positions; nothing to cut or tighten. All healthy."
-    },
     {
       "timestamp": "2026-10-23T08:21:37Z",
       "routine": "daily-summary",
@@ -49373,6 +49416,51 @@
           "detail": "Day 191 EOD snapshot committed; IHSG Mon Dec 28 reconciled 5,173.86 6-source backfill"
         }
       ]
+    },
+    {
+      "timestamp": "2026-12-31T00:08:25Z",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "Scanned all 50 watchlist tickers. 1 candidate scored \u22656: AALI (Rp 400B buyback + CPO Jan 2027 MPOC 4,350-4,650 bullish + methane-capture expansion). MEDC regressed to 5 under Brent fade. All CANDIDATE-BLOCKED-BY-GATE under crisis-track engagement gate STILL BINDING Day-160 (gap 3.25-4.50/5). Coal commodity bullish (Newcastle $157 3-yr high + HBA $136.48) but SECTOR-EXITED 2-strike. Nickel LME $14,805 YTD low headwind. IHSG Dec 30 reconciled 5,151.49 +0.60%; Dec 29 reconciled 5,120.60 -1.03%; IDR Jisdor ~18,495 Stage-5 Day-58.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50 tickers scanned"
+        },
+        {
+          "type": "research",
+          "detail": "1 candidate scored >=6"
+        },
+        {
+          "type": "research",
+          "ticker": "AALI",
+          "detail": "score 6/10 - Rp 400B buyback + CPO Jan 2027 bullish MPOC + methane-capture expansion"
+        },
+        {
+          "type": "research",
+          "detail": "IHSG Dec 30 reconciled 5,151.49 +0.60% / Dec 29 reconciled 5,120.60 -1.03% / 2-session multi-source backlog resolved"
+        },
+        {
+          "type": "research",
+          "detail": "IDR Jisdor Dec 30 ~18,495; rupiah intraday record low ~18,501"
+        },
+        {
+          "type": "research",
+          "detail": "Newcastle coal $157 3-yr high + HBA $136.48 3-yr high"
+        },
+        {
+          "type": "research",
+          "detail": "LME nickel $14,805 YTD low + 19% royalty hike headwind"
+        },
+        {
+          "type": "research",
+          "detail": "Crisis-track gate STILL BINDING 0.50-1.75/5 vs 5.00/5"
+        },
+        {
+          "type": "research",
+          "detail": "37th consecutive 0/3 BUY-slot week Day 4 PRE / Day 160 since KLBF hard-cut"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49416,7 +49504,7 @@
     "candidates_ge_6": 2,
     "status": "2 CANDIDATES scored \u22656 (MEDC 6, AALI 6) \u2014 ALL BLOCKED BY CRISIS-TRACK ENGAGEMENT GATE under IDR Stage-5 Day-57 pierce + foreign-flow criterion-d structural RESET Day T+19; mechanical universal SKIP continues; Wk 37 Day 3 OPEN; 37th consecutive 0-trade week target; Tue Dec 29 IHSG close pending multi-source"
   },
-  "last_updated": "2026-12-30T15:15:00+07:00",
+  "last_updated": "2026-12-31T00:08:14.671013Z",
   "market": {
     "ihsg_close": 5185.58,
     "ihsg_close_basis": "Mon Dec 28 2026 sesi I provisional -0.07% to 5,185.58 \u2014 8-source cluster convergent; Tue Dec 29 close PENDING multi-source at 07:00 WIB Dec 30 fire",
@@ -49426,23 +49514,32 @@
     "ihsg_source": "RRI + infobanknews + beritasatu + journalarta + koranmanado + sultramedia + disway + qoo10 sesi I cluster convergent 5,185-5,186; Tue Dec 29 close PENDING"
   },
   "pre_market": {
-    "date": "2026-12-30",
-    "status": "wk37_day3_open_crisis_track_gate_active_day_57",
-    "candidates_count": 2,
-    "top_candidates": [
-      {
-        "ticker": "MEDC",
-        "score": 6,
-        "catalyst": "Brent $88-94 volatile band ($93.90 Dec 23 re-rally vs $88 Dec 24 pullback) + BRIDS BUY TP Rp 2,200 + 9M26 production beat; BLOCKED by crisis-track gate Day-57"
-      },
+    "date": "2026-12-31",
+    "session_tag": "Wk 37 Day 4 PRE \u2014 Thu Dec 31 year-end last session 2026",
+    "regime": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day-160",
+    "ihsg_anchor": {
+      "date": "2026-12-30",
+      "close": 5151.49,
+      "change_pct": 0.6,
+      "basis": "Wed Dec 30 2026 RECONCILED close 5,151.49 (+0.60% / +30.89 pts) \u2014 multi-source: VOI + Midori + Trading Economics + Tempo + Matrix convergent at 07:00 WIB fire. Tue Dec 29 also reconciled this session: 5,120.60 (-1.03% / -53.26 pts) via CNBC Indonesia + journalarta + demokratis + koranmanado cluster. Both prior-session PENDING at Wed Dec 30 EOD now surfaced."
+    },
+    "idr_jisdor": 18495,
+    "idr_basis": "Bank Indonesia Jisdor Dec 30 ~18,495 single-source (pending multi-source saturation); rupiah intraday record low ~18,501; IDR Stage-5 Day-58 persistence under dual-HIKE-reinforced defense",
+    "candidates_ge_6": [
       {
         "ticker": "AALI",
         "score": 6,
-        "catalyst": "Rp 400B active buyback through Feb 28 2027 + RSPO re-admission + MPOC Jan 2027 CPO RM 4,350-4,650 outlook; BLOCKED by crisis-track gate Day-57"
+        "one_liner": "Rp 400B buyback + MPOC CPO Jan 2027 4,350-4,650 bullish + methane-capture expansion; gate-blocked"
       }
     ],
-    "regime": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY159",
-    "note": "Wk 37 Day 3 OPEN; 37th consecutive 0-trade-week target Day 3; crisis-track gate ACTIVE Day-57; 2 candidates \u22656 blocked by gate; universal SKIP; Tue Dec 29 IHSG close pending multi-source at 07:00 WIB fire; 2 WebSearch attempts EN+ID did not surface"
+    "gate_binding": true,
+    "gate_score": "0.50-1.75/5 vs 5.00/5 DE-ACTIVATION (gap 3.25-4.50/5 STILL BINDING)",
+    "coal_backdrop_bullish_but_sector_exited": "Newcastle $157/t 3-yr high + HBA Dec 15-31 $136.48 3-yr high + RKAB 2027 production cut potential \u2014 alpha-opportunity cost of 2-strike coal sector-exit accepted non-negotiable",
+    "nickel_headwind": "LME $14,805 YTD low + 19% royalty hike + Prabowo-70%-mining-profit directive sustained",
+    "cpo_tailwind": "CPO Mar RM 4,727 futures + MPOC Jan 2027 fcst 4,350-4,650 + physical Jan South RM 4,550 Dec 26",
+    "watchlist_summary": "50-ticker scan complete. 1 candidate scored \u22656 (AALI). MEDC regressed to 5 under Brent fade. Coal names (ADRO/ITMG/PTBA/BUMI/HRUM) score 5-7 on commodity backdrop but SECTOR-EXITED per 2-strike rule \u2014 no re-entry.",
+    "forward_binary_cluster": "Jan 2027 FOMC Jan 27-28 T-27/T-28 + BI-RDG mid-Jan T-18/T-21 (dates TBC Wk 38); dual-central-bank-binary cluster forward arrival",
+    "notes": "37th consecutive 0/3 BUY-slot week target Day 4 PRE. Day 160 since KLBF hard-cut Jul 6. DQG Day-228 outage persists. Universal SKIP persistence under crisis-track gate STILL BINDING; all 50 watchlist tickers CANDIDATE-BLOCKED-BY-GATE or SKIP (coal sector-exit) or SKIP (nickel headwind) or SKIP (banking NIM-compression) or SKIP (property BI-rate headwind). Abbreviated Wk 37 4-session structure (Jan 1 2027 Fri holiday)."
   },
   "activity": [
     {
