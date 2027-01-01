@@ -45529,35 +45529,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-27T00:07:40Z",
-      "routine": "pre-market",
-      "status": "warning",
-      "summary": "Scanned 50 watchlist tickers Wk 28 Day 2 OPEN Day 100 milestone since KLBF hard-cut. 1 candidate \u22656 (BBRI 6, pre-blocked). Triple-stack binding: crisis-track engagement gate FURTHER-ESCALATED + MSCI STANDALONE consultation Day T+12 + DQG-Day-169 structural outage. BI RDG Day 2 outcome absorption Day 6 continues. Universal SKIP; 100% cash maintained IDR 9,716,207,500.",
-      "actions": [
-        {
-          "type": "research",
-          "detail": "50 watchlist tickers scanned Wk 28 Day 2 OPEN"
-        },
-        {
-          "type": "research",
-          "detail": "1 candidate scored >=6 (BBRI 6) pre-blocked under triple-stack"
-        },
-        {
-          "type": "research",
-          "ticker": "BBRI",
-          "detail": "score 6/10 \u2014 post-cascade mean-reversion candidate PRE-BLOCKED under crisis-track engagement gate + MSCI STANDALONE Day T+12 + DQG-Day-169"
-        },
-        {
-          "type": "research",
-          "detail": "Day 100 milestone since Jul 6 KLBF hard-cut"
-        },
-        {
-          "type": "research",
-          "detail": "Trade plan: NO BUYS universal SKIP; HOLD 100% cash"
-        }
-      ]
-    },
-    {
       "timestamp": "2026-10-27T02:18:19Z",
       "routine": "market-open",
       "status": "warning",
@@ -49575,6 +49546,12 @@
           "detail": "Notification channel api.telegram.org:443 BLOCKED 14th consecutive week; stdout fallback used"
         }
       ]
+    },
+    {
+      "timestamp": "2027-01-01T04:35:08Z",
+      "routine": "midday",
+      "status": "success",
+      "summary": "HOLIDAY-VACUOUS: IDX CLOSED (New Year 2027); 0 positions; no actions."
     }
   ],
   "exposure": {
