@@ -41937,3 +41937,132 @@ Only 1 ticker scores ≥ 6 this session (AALI); MEDC regressed to 5 under Brent 
 - [ ] Watch Brent volatility ($88-94 band) — bi-directional; no override of SKIP discipline either way.
 
 ---
+
+## 2027-01-01 (Friday) — NEW YEAR HOLIDAY / IDX CLOSED — Wk 37-to-Wk 38 bridge Day 193
+
+**Fire context:** Scheduler cron `0 0 * * 1-5` fired Fri Jan 1 2027 00:01 UTC (07:01 WIB) despite Indonesia New Year public holiday (Tahun Baru 2027) — IDX CLOSED today. Upstream: Thu Dec 31 2026 EOD closed year-end 2026 with 37th consecutive zero-trade week Day 4 LOCK-IN at IDR 9,716,207,500 equity / -2.84% cumulative / 0 positions / 140 consecutive zero-daily-P&L sessions. Routine proceeds light-scope per holiday vacuous convention; no IDX session, no intraday quotes surface, no new catalysts or flow signals emerge today. Multi-source reconciliation of Thu Dec 31 sesi II close deferred to Mon Jan 5 2027 pre-market Wk 38 Day 1 after single-day holiday + weekend bridge.
+
+### Global Overnight (Thu Dec 31 2026 U.S. close + other Asia overnight)
+
+| Market | Close | Change | Note |
+|--------|-------|--------|------|
+| S&P 500 | PENDING Dec 31 | n/a | Dec 24 reconciled 7,433.8 (+8.58% YTD from 2025 YE 6,846.6); Christmas Eve Dec 24 intraday 7,430.93 (Kalshi); Dec 31 sesi close not yet surfaced multi-source |
+| Nasdaq | PENDING Dec 31 | n/a | Dec 23 carry 25,028.96 (+7.7% YTD) |
+| Dow | PENDING Dec 31 | n/a | Dec 23 carry 50,106.46 (+4.3% YTD) |
+| Shanghai Composite | n/a | n/a | New Year holiday regional carry |
+| Hang Seng | n/a | n/a | New Year holiday regional carry |
+| Nikkei 225 | n/a | n/a | Japan multi-day New Year holiday |
+| VIX | n/a | n/a | not surfaced; carry ~12-14 band |
+
+### Macro Snapshot
+
+| Indicator | Value | Change | Note |
+|-----------|-------|--------|------|
+| IHSG | 5,151.49 Day-1-stale | carry | Wed Dec 30 reconciled anchor; Thu Dec 31 sesi II close PENDING multi-source (publication window did not surface clean cluster at Thu 15:15 WIB fire); defer reconcile Mon Jan 5 2027 |
+| IDR/USD (Jisdor) | ~18,495 Day-2-stale | carry | Tue Dec 30 2026 Jisdor anchor ~18,495 (or single-source BI 18,487 Dec 29 carry); Fri Jan 1 2027 public holiday → no Jisdor fixing today; next print Mon Jan 5 2027 |
+| Indo 10Y SUN yield | n/a | carry | ~7.20-7.40% band stale carry |
+| US 10Y yield | ~5.24% Day-66 | carry | Breakout-persistence slight-fade carry Wk 34-37 |
+| Indo-US spread | ~200 bp | carry | estimate stale |
+| Newcastle coal (USD/t) | ~$157 3-yr-high | sustained | Dec 26 2026 ~$157.25 (journalarta); Dec 15 high $160.65; Wood Mackenzie Dec monthly avg $153 |
+| Indo HBA reference coal | $136.48/t | Dec H2 | Dec 15-31 2026 official reference (6,322 kcal/kg GAR); +0.3% vs Dec H1 $136.01 |
+| CPO palm oil (MYR/t) | ~4,550 physical | carry | MPOC Jan 2027 forecast RM 4,350-4,650 bullish |
+| LME nickel (USD/t) | ~$14,805 YTD-low | carry | sustained fade; 19% royalty hike + Prabowo-70%-mining-profit directive compounding |
+| Brent crude (USD/bbl) | ~$91 Day-47+ | carry | sustained ~$88-94 band; COGS-relief tailwind consumer names; negative for MEDC |
+
+### Flow & Positioning
+
+| Metric | Value | Note |
+|--------|-------|------|
+| Foreign net buy/sell (YTD 2026) | -Rp 105.97T | 6x 2025 full-year outflow (per IDN Times) |
+| Week Dec 21-23 (3 sessions) | -Rp 697.8B (Bisnis) or -Rp 137.62B (Kabar Bursa) | conflicting source magnitudes; banks + BBRI top seller |
+| Criterion (d) re-arm counter | 0.50-0.75/5 | structural RESET Day T+21 since Fri Dec 11 2026 ASING-KABUR Rp 2.85T |
+| IDX today | CLOSED (holiday) | no intraday flow to observe |
+
+### Sector Momentum (carry from Thu Dec 31 EOD)
+
+| Sector | Trend | Key Driver | Note |
+|--------|-------|------------|------|
+| Banking | Foreign net-sell sustained | BI rate 6.25% / NIM compression | BBRI top net-sell; BBCA ex-div absorbed |
+| Coal / Energy | Commodity bullish but sector-EXITED | Newcastle $157 3-yr high + HBA $136.48 | ADRO/ITMG/PTBA/BUMI/HRUM all 2-strike exited |
+| Nickel / Mining | Deep headwind | LME $14,805 YTD low + 19% royalty hike + Prabowo-70% | ANTM/INCO/MDKA/NCKL/MBMA weak |
+| CPO / Agri | Bullish MPOC Jan 2027 | CPO RM 4,350-4,650 forecast | AALI buyback + RSPO + Q4 Feb 25 2027 catalyst sustained |
+| Property | Headwind | BI 6.25% + weak purchasing power | BSDE/CTRA/SMRA/PWON all SKIP |
+| Consumer | COGS relief tailwind | Brent $91 + CPO input-cost mixed | MYOR/ICBP/INDF Nataru absorbed |
+| Telco | Mixed | fiber spin-off Phase-2 forward | TLKM/ISAT carry |
+| Infrastructure / SOE | SOE restructuring overhang | fiscal uncertainty | WSKT/PTPP/ADHI weak |
+
+### Corporate Calendar Today
+
+| Event | Ticker | Time | Expected Impact |
+|-------|--------|------|-----------------|
+| NEW YEAR HOLIDAY | — | IDX CLOSED | No trading sessions; next session Mon Jan 5 2027 |
+
+Forward window (Wk 38 Jan 5-9 2027):
+- Jan 2027 FOMC T-27/T-28 forward (Jan 27-28 2027)
+- Jan 2027 BI-RDG mid-month T-18/T-21 forward (dates TBC next pre-market)
+- Jan CPI release (late-Jan typical window)
+- Q4-2026 earnings season ramp (AALI Feb 25 2027 flagged; big-4 banks + miners + CPO on quarterly schedules)
+
+### Watchlist Scan — 50-ticker carry from Thu Dec 31 2026 pre-market
+
+**IDX CLOSED (New Year holiday) → no fresh live quotes surface Fri Jan 1 2027; watchlist scan scores CARRY-FORWARD from Thu Dec 31 pre-market scan (4-day holiday-staleness compounded by DQG Day-229 structural outage). Full re-scan scheduled Mon Jan 5 2027 pre-market Wk 38 Day 1.**
+
+Carry summary (Thu Dec 31 pre-market scan):
+- Catalyst-track ≥6 candidates: **AALI (6)** — CPO tailwind + active Rp 400B buyback thru Feb 28 2027 + MPOC Jan 2027 RM 4,350-4,650 forecast + Q4 Feb 25 2027 catalyst + methane-capture Rp 400B expansion. CANDIDATE-BLOCKED-BY-GATE under crisis-track engagement gate Hard Rule 2026-07-17 (IDR Stage-5 pierce Day-59 + foreign-flow criterion-d 0.50-0.75/5 structural RESET + dual-HIKE anchor).
+- Score 5 notables: MEDC (regressed from 6 under Brent fade); ICBP/INDF/MYOR (Nataru consumer); TLKM/ISAT (telco mixed); ASII/UNTR (industrial); AKRA (distribution); LSIP (CPO lesser). All SKIP under gate.
+- Sector-EXITED (2-strike): coal names (ADRO/ITMG/PTBA/BUMI/HRUM) — commodity bullish but non-overridable exit discipline.
+- Defensive-Quality track (LQ45 mega-cap > IDR 100T at score 5-6 under catalyst track): BBCA/BBRI/BMRI/BBNI/TLKM/ASII/UNVR/ICBP/ADRO eligible roster — **DEFENSIVE track check FAILS data-sourcing requirement** (DQG Day-229 outage persists; no numeric 10-year P/E or P/B mean + σ sourceable from any WebSearch cluster with required rigor; TRADING-STRATEGY.md explicit "do NOT fabricate numbers" guidance binding). All eligible remain WATCH under catalyst track + gate override; no DEFENSIVE-CANDIDATE tag applied.
+
+### Top Candidates (score ≥ 6) — CARRY FROM Thu Dec 31
+
+#### 1. AALI — Active Rp 400B buyback thru Feb 28 2027 + MPOC Jan 2027 CPO bullish + methane-capture
+
+**Fundamental case (carry from Thu Dec 31 pre-market deep-dive; no material update Fri Jan 1 under IDX closed):**
+- Thesis: PT Astra Agro Lestari (plantation-CPO leader under ASII group) runs active Rp 400B share buyback through Feb 28 2027 = structural price support + management under-valuation signal + de facto corporate-insider accumulation.
+- Thesis: MPOC Jan 2027 CPO forecast RM 4,350-4,650 vs current RM 4,550 physical / RM 4,727 futures = structural bullish bias into Jan 2027 production-decline window; Dec 2026 Rp 400B methane-capture expansion plan = ESG re-rating optionality.
+- Valuation: Dec 17 close ~9,475 (single-source carry; current tape unknown under DQG) vs 52-wk high 10,100 (93.8% of high).
+- Catalyst: buyback execution through Feb 28 2027 (T+58 forward); MPOC Jan 2027 CPO rally window; Q4-2026 earnings Feb 25 2027 (T-55 forward); methane-capture phased execution.
+- Analyst view: sector buy-bias (rising CPO + buyback confluence); no specific target this session.
+- Insider activity: Rp 400B buyback = de facto corporate-insider accumulation; Oct 8 2026 Rp 233/share dividend paid.
+
+**Technical context:** Price IDR ~9,475 single-source Dec 17 carry (DQG Day-229 outage persists; no fresh multi-source cluster); 50/200-day MA unknown; support ~8,500 swing-low est; resistance ~10,100 52-wk high; uptrend (bucked market rout).
+
+**Trade plan (BLOCKED by crisis-track gate):**
+- Entry: n/a (gate ACTIVE) — reference ~9,475 | Stop ~8,812 (-7% hard-cut) | Target ~11,500 | R:R ~3:1.
+- Position size: 0% — gate ACTIVE.
+- Conviction (if gate lifts): MEDIUM (near 52-wk high reduces margin-of-safety; buyback floor + CPO + ESG confluence but near-high entry).
+- ADV: unknown (DQG Day-229).
+- **Gate status: BLOCKED by crisis-track engagement gate under IDR Stage-5 Day-59 + foreign-flow criterion-d structural RESET Day T+21 + dual-HIKE anchor + HSC-removal compound-shock passive-outflow Day-T+11 absorption continuation.**
+
+### Held Position Updates
+
+- **None (0 open positions since KLBF close Jul 6 Day-161).** Universal SKIP persistence continues Day 4 LOCK-IN CLOSE (Thu Dec 31) + Day 5 HOLIDAY (today). No overnight news items relevant to held positions (no positions). No -6% warnings, no -7% hard-cut triggers, no thesis-break exits possible.
+
+### Macro Regime Assessment
+
+**Regime: DEFENSIVE — INTENSIFIED — CASCADE-INFLECTION-CONFIRMED-Day-161** (Day-160 at Thu Dec 31 EOD + 1 holiday day).
+- Reasoning: Dual-HIKE anchor (BI 6.25% Day T+16 + FOMC 4.00-4.25% Day T+23) + IDR Stage-5 pierce Day-59 under sub-17,750 structurally-impossible trajectory + FTSE/S&P-DJI HSC compound-shock passive-outflow absorption Day T+11 + foreign-flow criterion-d 0.50-0.75/5 structural RESET Day T+21 with no near-term re-arm path + 23-WEEK framework durability milestone (Wk 13-37) completed Thu Dec 31 EOD close 37th consecutive zero-trade week LOCK-IN.
+- What would change it: all FIVE re-entry criteria concurrent — (a) IDR sub-17,750 sustained 3-of-3 (structurally impossible near-term); (b) multi-source cluster convergence ≤4% under DQG; (c) MSCI accessibility overhang absorbed neutral; (d) foreign-flow 2+ consecutive net-BUY sessions; (e) R:R ≥2:1 at fresh cluster mark. Current 0.50-1.75/5 vs 5.00/5 = gap 3.25-4.50/5 STILL BINDING.
+- Position sizing adjustment: 0% deployed / 100% cash (fully conservative); max_position_pct 0.05 under RISK-STATE.json; defensive-track + catalyst-track both suspended under gate.
+
+### Flagged Risks
+
+- **New Year holiday vacuous routine firing** — cron `0 0 * * 1-5` does not exclude Indonesia holidays; IDX CLOSED Fri Jan 1 2027; routine operates on carry only; full Mon Jan 5 2027 pre-market re-scan mandatory.
+- **IDR Stage 5 pierce Day-59 persistence** — Jisdor ~18,495 Dec 30 fresh; sub-17,750 criterion (a) 3-of-3 reversal structurally impossible under dual-HIKE-reinforced defense + Prabowo-overlay cluster.
+- **Jan 2027 dual-central-bank-binary cluster forward arrival** — FOMC Jan 27-28 T-26/T-27 + BI-RDG mid-Jan T-18/T-21 (dates TBC); both potential hawkish-surprise-HIKE candidates per MEDIUM-confidence central-bank-SURPRISE-HAWKISH-HIKE-ADVERSE-REACTION pattern (2-obs Wk 31 + Wk 35).
+- **Foreign flow criterion-d structural RESET Day T+21** — YTD 2026 Rp 105.97T outflow (6x 2025); no 3-consec net-BUY sequence anywhere in sight.
+- **Coal commodity bullish tailwind + 2-strike sector-exit alpha-opportunity cost** — Newcastle $157 3-yr high + HBA $136.48 + RKAB 2027 production cut potential all actionable only for non-2-strike names; ADRO/ITMG/PTBA/BUMI/HRUM SECTOR-EXITED. Alpha cost of discipline accepted.
+- **DQG Day-229 outage** — yfinance proxy-403 confirmed this session + GoAPI key unset + broker.sh paper-mode stub; manual WebSearch cluster only data path.
+- **Brent $91 bi-directional volatility** — Iran-talks overhang; cross-sector transmission risk to MEDC if rally resumes; relief to ICBP/MYOR/INDF/AKRA if fade sustains.
+- **Notification channel BLOCKED** — 14th consecutive week structural operating constraint Wk 24-37 cumulative (api.telegram.org:443 agent-proxy HTTP 403); stdout fallback preserves message integrity.
+
+### Plan for /market-open (Fri Jan 1 2027 — IDX HOLIDAY → NO market-open RUN)
+
+- [ ] **VACUOUS — IDX CLOSED, no market-open session to execute.** Next market-open fire Mon Jan 5 2027 09:15 WIB Wk 38 Day 1.
+- [ ] **Midday + EOD routines today (11:30 + 15:15 WIB)** — may fire on cron Mon-Fri schedule despite holiday; if fired, operate on carry + maintain 0-position lock-in + tag HOLIDAY-VACUOUS.
+- [ ] Next full pre-market scan: Mon Jan 5 2027 07:00 WIB Wk 38 Day 1 — reconcile Thu Dec 31 sesi II close + Fri Jan 1 Jisdor-skip + weekend USD/Asia overnight + any 2027 new-year regime-context catalyst (FOMC Jan 27-28 + BI-RDG mid-Jan T-18 to T-22 forward + Indonesia Jan CPI release + US NFP-Dec release + global macro transitions).
+- [ ] No deep-dive candidate progresses to entry under gate; AALI (score 6) remains CANDIDATE-BLOCKED-BY-GATE reference carry for Mon Jan 5 re-scan.
+- [ ] Coal commodity bullish carry but sector-EXITED; no override.
+- [ ] Jan 2027 FOMC + BI-RDG forward binary awareness; no speculative pre-positioning.
+
+---

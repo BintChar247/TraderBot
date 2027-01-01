@@ -45480,12 +45480,6 @@
   },
   "activity_log": [
     {
-      "timestamp": "2026-10-26T04:35:28Z",
-      "routine": "midday",
-      "status": "success",
-      "summary": "All positions healthy. 0 open positions; no cuts, no stop tightens, no thesis exits. Wk 28 Day 1 MIDDAY."
-    },
-    {
       "timestamp": "2026-10-26T08:21:10Z",
       "routine": "daily-summary",
       "status": "success",
@@ -49502,6 +49496,27 @@
           "detail": "Year-end 2026 EOD snapshot committed; Dec 30 IHSG anchor 5,151.49 freshest; Thu Dec 31 close pending multi-source"
         }
       ]
+    },
+    {
+      "timestamp": "2027-01-01T00:05:38Z",
+      "routine": "pre-market",
+      "status": "success",
+      "summary": "2027-01-01 Fri NEW YEAR HOLIDAY / IDX CLOSED: 50-ticker scan carry-forward from Thu Dec 31; AALI (6) CANDIDATE-BLOCKED-BY-GATE reference only; crisis-track engagement gate STILL BINDING (0.50-1.75/5 vs 5.00/5); 0 positions 140 consec zero-daily-P&L / 37th week LOCK-IN closed; next full pre-market Mon Jan 5 2027 Wk 38 Day 1.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "50-ticker carry-forward scan (IDX holiday closed)"
+        },
+        {
+          "type": "research",
+          "detail": "1 candidate scored \u22656 (AALI)"
+        },
+        {
+          "type": "research",
+          "ticker": "AALI",
+          "detail": "score 6/10 \u2014 CPO buyback + MPOC Jan 2027 bullish + Feb 25 Q4 catalyst; BLOCKED BY GATE"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49514,15 +49529,15 @@
     "equity_pct": 0.0
   },
   "macro": {
-    "regime_label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-DAY159-Wk37-Day3-PRE-HSC-REMOVAL-DAY-T+9",
-    "ihsg_last": 5185.58,
-    "ihsg_last_date": "2026-12-28",
+    "regime_label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day-161-NEW-YEAR-2027-HOLIDAY-Fri-Jan-1-IDX-CLOSED-Wk37-to-Wk38-bridge-Day-193",
+    "ihsg_last": 5151.49,
+    "ihsg_last_date": "2026-12-30",
     "ihsg_change_pct": -0.07,
     "ihsg_ytd_pct": -32.07,
-    "ihsg_stale_days": 2,
-    "idr_usd": 18434,
-    "idr_last_date": "2026-12-24",
-    "idr_stage_5_pierced_day": 57,
+    "ihsg_stale_days": 3,
+    "idr_usd": 18495,
+    "idr_last_date": "2026-12-30",
+    "idr_stage_5_pierced_day": 59,
     "brent_usd": 93.9,
     "brent_range_low": 88.31,
     "brent_range_high": 93.9,
@@ -49540,12 +49555,12 @@
     "updated": "2026-12-30T07:00+07:00"
   },
   "research": {
-    "date": "2026-12-30",
+    "date": "2027-01-01",
     "scanned": 50,
-    "candidates_ge_6": 2,
-    "status": "2 CANDIDATES scored \u22656 (MEDC 6, AALI 6) \u2014 ALL BLOCKED BY CRISIS-TRACK ENGAGEMENT GATE under IDR Stage-5 Day-57 pierce + foreign-flow criterion-d structural RESET Day T+19; mechanical universal SKIP continues; Wk 37 Day 3 OPEN; 37th consecutive 0-trade week target; Tue Dec 29 IHSG close pending multi-source"
+    "candidates_ge_6": 1,
+    "status": "HOLIDAY vacuous \u2014 IDX CLOSED New Year Fri Jan 1 2027; 50-ticker scan is CARRY-FORWARD from Thu Dec 31 pre-market; AALI (6) CANDIDATE-BLOCKED-BY-GATE reference carry; crisis-track engagement gate STILL BINDING; full re-scan Mon Jan 5 2027 pre-market Wk 38 Day 1"
   },
-  "last_updated": "2026-12-31T15:15+07:00",
+  "last_updated": "2027-01-01T07:05+07:00",
   "market": {
     "ihsg_close": 5185.58,
     "ihsg_close_basis": "Mon Dec 28 2026 sesi I provisional -0.07% to 5,185.58 \u2014 8-source cluster convergent; Tue Dec 29 close PENDING multi-source at 07:00 WIB Dec 30 fire",
@@ -49555,32 +49570,33 @@
     "ihsg_source": "RRI + infobanknews + beritasatu + journalarta + koranmanado + sultramedia + disway + qoo10 sesi I cluster convergent 5,185-5,186; Tue Dec 29 close PENDING"
   },
   "pre_market": {
-    "date": "2026-12-31",
-    "session_tag": "Wk 37 Day 4 PRE \u2014 Thu Dec 31 year-end last session 2026",
-    "regime": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day-160",
+    "date": "2027-01-01",
+    "session_tag": "Fri Jan 1 2027 NEW YEAR HOLIDAY / IDX CLOSED \u2014 Wk 37-to-Wk 38 bridge Day 193",
+    "regime": "DEFENSIVE \u2014 INTENSIFIED \u2014 CASCADE-INFLECTION-CONFIRMED-Day-161",
+    "holiday": true,
+    "idx_open": false,
     "ihsg_anchor": {
       "date": "2026-12-30",
       "close": 5151.49,
       "change_pct": 0.6,
-      "basis": "Wed Dec 30 2026 RECONCILED close 5,151.49 (+0.60% / +30.89 pts) \u2014 multi-source: VOI + Midori + Trading Economics + Tempo + Matrix convergent at 07:00 WIB fire. Tue Dec 29 also reconciled this session: 5,120.60 (-1.03% / -53.26 pts) via CNBC Indonesia + journalarta + demokratis + koranmanado cluster. Both prior-session PENDING at Wed Dec 30 EOD now surfaced."
+      "basis": "Wed Dec 30 2026 reconciled anchor Day-2-stale across New Year bridge; Thu Dec 31 sesi II close PENDING multi-source; next reconcile Mon Jan 5 2027 pre-market"
     },
-    "idr_jisdor": 18495,
-    "idr_basis": "Bank Indonesia Jisdor Dec 30 ~18,495 single-source (pending multi-source saturation); rupiah intraday record low ~18,501; IDR Stage-5 Day-58 persistence under dual-HIKE-reinforced defense",
-    "candidates_ge_6": [
-      {
-        "ticker": "AALI",
-        "score": 6,
-        "one_liner": "Rp 400B buyback + MPOC CPO Jan 2027 4,350-4,650 bullish + methane-capture expansion; gate-blocked"
-      }
+    "idr_anchor": {
+      "date": "2026-12-30",
+      "jisdor": 18495,
+      "stage_5_pierced_day": 59,
+      "note": "Fri Jan 1 2027 public holiday \u2014 no Jisdor fixing today; next print Mon Jan 5 2027"
+    },
+    "coal_newcastle_usd_t": 157,
+    "coal_hba_usd_t": 136.48,
+    "brent_usd_bbl": 91,
+    "candidates_ge_6": 1,
+    "candidates_list": [
+      "AALI (6) \u2014 CANDIDATE-BLOCKED-BY-GATE"
     ],
-    "gate_binding": true,
-    "gate_score": "0.50-1.75/5 vs 5.00/5 DE-ACTIVATION (gap 3.25-4.50/5 STILL BINDING)",
-    "coal_backdrop_bullish_but_sector_exited": "Newcastle $157/t 3-yr high + HBA Dec 15-31 $136.48 3-yr high + RKAB 2027 production cut potential \u2014 alpha-opportunity cost of 2-strike coal sector-exit accepted non-negotiable",
-    "nickel_headwind": "LME $14,805 YTD low + 19% royalty hike + Prabowo-70%-mining-profit directive sustained",
-    "cpo_tailwind": "CPO Mar RM 4,727 futures + MPOC Jan 2027 fcst 4,350-4,650 + physical Jan South RM 4,550 Dec 26",
-    "watchlist_summary": "50-ticker scan complete. 1 candidate scored \u22656 (AALI). MEDC regressed to 5 under Brent fade. Coal names (ADRO/ITMG/PTBA/BUMI/HRUM) score 5-7 on commodity backdrop but SECTOR-EXITED per 2-strike rule \u2014 no re-entry.",
-    "forward_binary_cluster": "Jan 2027 FOMC Jan 27-28 T-27/T-28 + BI-RDG mid-Jan T-18/T-21 (dates TBC Wk 38); dual-central-bank-binary cluster forward arrival",
-    "notes": "37th consecutive 0/3 BUY-slot week target Day 4 PRE. Day 160 since KLBF hard-cut Jul 6. DQG Day-228 outage persists. Universal SKIP persistence under crisis-track gate STILL BINDING; all 50 watchlist tickers CANDIDATE-BLOCKED-BY-GATE or SKIP (coal sector-exit) or SKIP (nickel headwind) or SKIP (banking NIM-compression) or SKIP (property BI-rate headwind). Abbreviated Wk 37 4-session structure (Jan 1 2027 Fri holiday)."
+    "gate_status": "CRISIS-TRACK ENGAGEMENT GATE STILL BINDING 0.50-1.75/5 vs 5.00/5 DE-ACTIVATION (gap 3.25-4.50/5)",
+    "plan": "VACUOUS market-open (IDX closed holiday); next full pre-market scan Mon Jan 5 2027 Wk 38 Day 1",
+    "notes": "Routine fired on cron `0 0 * * 1-5` despite Indonesia New Year holiday; carry-only operation; DQG Day-229 outage persists; 38th consecutive zero-trade week commencing"
   },
   "activity": [
     {
