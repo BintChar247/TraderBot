@@ -3076,6 +3076,23 @@
       "trades_today": 0,
       "trades_this_week": 0,
       "notes": "EOD 15:15 WIB \u2014 Wk 37 Day 4 CLOSE / YEAR-END 2026 LAST TRADING SESSION. 0 positions / 100% cash / 0 trades Wk 37 LOCK-IN (4-day truncated week Mon-Thu; Fri Jan 1 2027 New Year holiday). 140th consecutive zero daily-P&L session lock-in. Crisis-track engagement gate STILL BINDING (score 0.50-1.75/5 vs 5.00/5 de-arm; gap 3.25-4.50/5). COMPOUND-SHOCK Day-T+10 absorption: BI-HIKE-6.25% T+15, FOMC-Warsh-HAWKISH-HIKE T+22, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11-ASING-KABUR Rp 2.85T structural-reset T+20, IDR-Stage-5-Day-58 Jisdor 18,495 fresh, S&P-DJI HSC-removal T+10, FTSE-Russell HSC parallel + MEDC + BRPT FTSE-global-indices removal T+10. Pre-market AALI (score 6) BLOCKED by gate; MEDC regressed to 5 under Brent fade. No risk-alert thresholds breached (daily 0.00% >-2%; weekly 0.00% >-5%; DD -3.10% >-12%). Cum alpha +29.68pp provisional (improved +0.29pp vs Dec 30 due to IHSG anchor advance from Dec 28 reconciled 5,173.86 to Dec 30 reconciled 5,151.49). Year-end 2026 trial milestone fully closed."
+    },
+    {
+      "date": "2027-01-01",
+      "day_label": "Day 193 Fri \u2014 Wk 37-to-Wk 38 bridge / IDX CLOSED New Year 2027 \u2014 HOLIDAY-VACUOUS \u2014 EOD 15:15 WIB fire \u2014 141 consecutive sessions 0.00% daily P&L \u2014 37TH CONSECUTIVE ZERO-TRADE WEEK LOCK-IN CLOSED (Wk-38-Day-0-bridge) \u2014 Day 161 since KLBF hard-cut Jul 6 \u2014 Destry-HAWKISH-PIVOT-Day-44 \u2014 IDR-Stage-5-pierced-Day-59-Jisdor-18,495-stale-holiday-carry \u2014 MSCI-STANDALONE-Day-T+78 \u2014 DQG-Day-229 \u2014 FOMC-WARSH-HAWKISH-HIKE-25BP-Day-T+23-ABSORPTION-vacuous \u2014 BI-HIKE-6.25%-Day-T+16-ABSORPTION-HAWKISH-HIKE-DOUBLE-vacuous \u2014 NOV-CPI-3.01%-DOVISH-Day-T+31 \u2014 AMRAN-SULAIMAN-VP-INAUGURATED-Day-T+21 \u2014 US-AI-SELL-OFF-NVIDIA-TRANSMISSION-Day-T+28 \u2014 FRI-DEC-11-FOREIGN-FLOW-JUMBO-NET-SELL-Rp-2.85T-STRUCTURAL-RESET-Day-T+21 \u2014 S&P-DJI-HSC-REMOVAL + FTSE-RUSSELL-HSC + MEDC + BRPT FTSE-GLOBAL-INDICES-REMOVAL-COMPOUND-SHOCK-DAY-T+11-ABSORPTION-ACROSS-HOLIDAY-BRIDGE \u2014 IHSG-WED-DEC-30-FINAL-YEAR-END-2026-CLOSE-5,151.49-+0.60%-MULTI-SOURCE-CONFIRMED-THIS-SESSION \u2014 THU-DEC-31-2026-WAS-IDX-CLOSED-CONFIRMED-MULTI-SOURCE-THIS-SESSION \u2014 IHSG-2026-FULL-YEAR--40.42%-vs-2025-close-8,646.94 \u2014 FRI-JAN-1-2027-NEW-YEAR-HOLIDAY-TODAY + WEEKEND-SAT-SUN-JAN-2-3",
+      "portfolio_value": 9716207500,
+      "cash": 9716207500,
+      "daily_pnl_idr": 0,
+      "daily_pnl_pct": 0.0,
+      "cumulative_pnl_pct": -2.84,
+      "ihsg_close": 5151.49,
+      "ihsg_close_basis": "Wed Dec 30 2026 FINAL year-end 2026 close 5,151.49 (+0.60%) MULTI-SOURCE CONFIRMED THIS SESSION (CNBC Indonesia + databoks katadata + Bisnis + journalarta + bareksa + swa + bloombergtechnoz + pusatdata kontan + VOI cluster 9+ sources convergent). Thu Dec 31 2026 was itself an IDX holiday (BEI meliburkan perdagangan) \u2014 confirmed multi-source this session, resolving prior 'Dec 31 sesi II pending' framing as factually wrong. IHSG 2026 full-year: -40.42% vs 2025 close 8,646.94. Year range: 4,904.29 Nov 3 low \u2192 9,134.70 Jan 20 high. Foreign net sell 2026 cumulative: Rp 103.94 triliun. No Fri Jan 1 2027 print (IDX CLOSED New Year); anchor 5,151.49 is Day-2-stale-by-holiday-closure, but FINAL as year-end 2026 close.",
+      "ihsg_cumulative_pct": -32.52,
+      "alpha_pct": 29.68,
+      "positions_count": 0,
+      "trades_today": 0,
+      "trades_this_week": 0,
+      "notes": "EOD 15:15 WIB \u2014 Wk 37-to-Wk 38 bridge / IDX CLOSED New Year 2027 \u2014 HOLIDAY-VACUOUS. 0 positions / 100% cash / Wk 37 LOCK-IN CLOSED Thu Dec 31 (Fri Jan 1 is Wk-38-Day-0 bridge; trades budget rolls to 0/3 fresh at Mon Jan 5 Wk 38 Day 1). 141st consecutive zero daily-P&L session lock-in. MATERIAL reconciliation this session: IHSG year-end 2026 FINAL close confirmed Wed Dec 30 5,151.49 (+0.60%) multi-source 9+ sources; Thu Dec 31 2026 was itself an IDX holiday (not a session with pending close) \u2014 resolves yesterday's ambiguity. IHSG 2026 full-year: -40.42%. Cumulative alpha FINAL YEAR-END 2026: +29.68pp (portfolio -2.84% vs IHSG -32.52%; no longer provisional/stale \u2014 multi-source confirmed). Crisis-track engagement gate STILL BINDING (score 0.50-1.75/5 vs 5.00/5 de-arm; gap 3.25-4.50/5). COMPOUND-SHOCK Day-T+11 absorption across holiday bridge: BI-HIKE-6.25% T+16, FOMC-Warsh-HAWKISH-HIKE T+23, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11-ASING-KABUR Rp 2.85T structural-reset T+21, IDR-Stage-5-Day-59 Jisdor 18,495 stale-holiday-carry, S&P-DJI HSC-removal T+11, FTSE-Russell HSC parallel + MEDC + BRPT FTSE-global-indices removal T+11. Pre-market + market-open + midday today all HOLIDAY-VACUOUS. AALI (score 6) BLOCKED by gate; MEDC score 5. No risk-alert thresholds breached (daily 0.00% >-2%; weekly 0.00% >-5%; DD -3.10% >-12%). Holiday bridge: Sat Jan 2 + Sun Jan 3 weekend, Mon Jan 4 possibly cuti bersama (pending confirm). Live session resumption earliest Mon Jan 4 else Tue Jan 5."
     }
   ],
   "positions": [],
@@ -45465,8 +45482,8 @@
     }
   ],
   "stats": {
-    "trial_days_elapsed": 189,
-    "trial_window": "April 20 - May 2, 2026 (extended; current Day 162 Wk 31 Day 5 CLOSE WEEK-CLOSE 31st-consecutive-zero-trade-week-CONFIRMED-CLOSE post-cabinet-reshuffle Day-47 Post-BI-RDG-NOV-17-18-Day-T+2-RATE-DECISION-RECONCILED-HIKE-25bp-to-6%-first-hike-under-Destry MSCI-STANDALONE-overlay-Day-T+36 MSCI-Nov-11-binary-RESOLVED-status-quo-BRPT-BRMS-removed-no-LQ45-removal HSC-exclusion-methodology-shift-Day-17 BEI-new-suspension-UMA-rules-Nov-2026-Day-15 IDR-Stage-5-pierced-Day-23-carry foreign-flow-YTD-~Rp-98-127T+Fri-Nov-6+Mon-Nov-9+Thu-Nov-12-net-BUY-3-consec-provisional Brent-crash-Day-12-COGS-RELIEF-~$90-93-band-sustained 111-consecutive-zero-P&L-sessions)",
+    "trial_days_elapsed": 193,
+    "trial_window": "April 20 - May 2, 2026 (extended-overlay phase; current Day 193 Fri \u2014 Wk 37-to-Wk 38 bridge / IDX CLOSED New Year 2027 \u2014 HOLIDAY-VACUOUS EOD \u2014 37TH CONSECUTIVE ZERO-TRADE WEEK LOCK-IN CLOSED Thu Dec 31 2026 \u2014 Day 161 since KLBF hard-cut Jul 6 \u2014 DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day-161 \u2014 MSCI-STANDALONE-Day-T+78 \u2014 POST-BI-RDG-NOV-17-18-DAY-T+44-ABSORPTION \u2014 BI-HIKE-6.25%-Day-T+16-HAWKISH-HIKE-DOUBLE \u2014 FOMC-DEC-9-WARSH-HAWKISH-HIKE-Day-T+23 \u2014 DESTRY-HAWKISH-PIVOT-Day-44 \u2014 IDR-Stage-5-pierced-Day-59 Jisdor 18,495 stale-holiday-carry \u2014 HSC-EXCLUSION-METHODOLOGY-SHIFT-Day-57 \u2014 S&P-DJI HSC-REMOVAL + FTSE-Russell HSC + MEDC + BRPT FTSE-global-indices REMOVAL-DAY-T+11 COMPOUND-SHOCK absorption across holiday bridge \u2014 IHSG-WED-DEC-30-2026-FINAL-YEAR-END-CLOSE-5,151.49-MULTI-SOURCE-CONFIRMED-THIS-SESSION \u2014 THU-DEC-31-2026-IDX-CLOSED-CONFIRMED-MULTI-SOURCE \u2014 IHSG 2026 full-year -40.42% \u2014 141 consecutive sessions zero-daily-P&L LOCK-IN)",
     "starting_capital_idr": 10000000000,
     "current_equity_idr": 9716207500,
     "cumulative_pnl_idr": -283792500,
@@ -45520,35 +45537,14 @@
     "max_positions": 6,
     "trades_this_week": 0,
     "max_new_trades_week": 3,
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "crisis_track_gate_active": true,
     "crisis_track_score": "0.50-1.75/5",
     "crisis_track_required": "5.00/5",
     "crisis_track_gap": "3.25-4.50/5 STILL BINDING",
-    "crisis_track_note": "POST-HOLIDAY-BRIDGE-RESOLVED Wk 37 Day 1 CLOSE \u2014 COMPOUND-SHOCK Day-T+7 absorption: BI-HIKE-6.25% T+12, FOMC-Warsh-HAWKISH-HIKE T+19, HAWKISH-HIKE-DOUBLE compound, Fri-Dec-11-ASING-KABUR Rp 2.85T structural-reset T+17, IDR-Stage-5-pierced-Day-55, S&P-DJI HSC-removal T+7, FTSE Russell HSC parallel + MEDC + BRPT FTSE-global-indices T+7. Hard Rule 2026-07-17 binding."
+    "crisis_track_note": "HOLIDAY-VACUOUS Wk-37-to-Wk-38 bridge EOD Fri Jan 1 2027 \u2014 IDX CLOSED New Year \u2014 COMPOUND-SHOCK Day-T+11 absorption across holiday bridge: BI-HIKE-6.25% T+16, FOMC-Warsh T+23, HAWKISH-HIKE-DOUBLE, Fri-Dec-11-ASING-KABUR Rp 2.85T T+21, IDR-Stage-5-Day-59, S&P-DJI HSC-removal T+11, FTSE-Russell HSC + MEDC + BRPT T+11. Gate BINDING into Wk 38 Day 1 Mon Jan 4/5."
   },
   "activity_log": [
-    {
-      "timestamp": "2026-10-27T02:18:19Z",
-      "routine": "market-open",
-      "status": "warning",
-      "summary": "Wk 28 Day 2 OPEN NO-TRADE Day 100 milestone since KLBF hard-cut \u2014 universal SKIP all 50 tickers; BBRI sole \u22656 pre-blocked under triple-stack (crisis-track 0.00-0.50/5 + MSCI STANDALONE T+12 + DQG-Day-169) + BI RDG Day 2 absorption Day 6 + BEI 7% ARB active",
-      "actions": [
-        {
-          "type": "skip",
-          "ticker": "BBRI",
-          "detail": "triple-stack pre-block + BI RDG Day 2 absorption Day 6"
-        },
-        {
-          "type": "warning",
-          "detail": "28th consecutive zero-trade week Day 2 OPEN; Day 100 milestone since KLBF hard-cut"
-        },
-        {
-          "type": "warning",
-          "detail": "Telegram proxy 403 blocked 4th+ consecutive week \u2014 structural operating constraint; notification printed to stdout only"
-        }
-      ]
-    },
     {
       "timestamp": "2026-10-27T04:35:09Z",
       "routine": "midday",
@@ -49552,6 +49548,18 @@
       "routine": "midday",
       "status": "success",
       "summary": "HOLIDAY-VACUOUS: IDX CLOSED (New Year 2027); 0 positions; no actions."
+    },
+    {
+      "timestamp": "2027-01-01T08:19:37Z",
+      "routine": "daily-summary",
+      "status": "success",
+      "summary": "HOLIDAY-VACUOUS EOD: IDR 9.716B (0.00% day). Cumulative -2.84%. 0 positions. Wk 37 LOCK-IN CLOSED (37th consecutive zero-trade week). IHSG year-end 2026 FINAL reconciled 5,151.49 (-40.42% YTD) multi-source. Thu Dec 31 2026 confirmed IDX holiday. Cum alpha FINAL +29.68pp YTD.",
+      "actions": [
+        {
+          "type": "research",
+          "detail": "Day 193 EOD HOLIDAY-VACUOUS snapshot committed; IHSG year-end 2026 multi-source reconciled FINAL 5,151.49 (Wed Dec 30) with Thu Dec 31 2026 confirmed IDX holiday"
+        }
+      ]
     }
   ],
   "exposure": {
@@ -49564,12 +49572,12 @@
     "equity_pct": 0.0
   },
   "macro": {
-    "regime_label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day-161-NEW-YEAR-2027-HOLIDAY-Fri-Jan-1-IDX-CLOSED-Wk37-to-Wk38-bridge-Day-193",
+    "regime_label": "DEFENSIVE-INTENSIFIED-CASCADE-INFLECTION-CONFIRMED-Day-161-NEW-YEAR-2027-HOLIDAY-Fri-Jan-1-IDX-CLOSED-Wk37-to-Wk38-bridge-Day-193-EOD-HOLIDAY-VACUOUS-IHSG-YEAR-END-2026-FINAL-CLOSE-WED-DEC-30-5151.49-MULTI-SOURCE-CONFIRMED-THU-DEC-31-2026-IDX-CLOSED-CONFIRMED",
     "ihsg_last": 5151.49,
     "ihsg_last_date": "2026-12-30",
-    "ihsg_change_pct": -0.07,
-    "ihsg_ytd_pct": -32.07,
-    "ihsg_stale_days": 3,
+    "ihsg_change_pct": 0.6,
+    "ihsg_ytd_pct": -40.42,
+    "ihsg_stale_days": 2,
     "idr_usd": 18495,
     "idr_last_date": "2026-12-30",
     "idr_stage_5_pierced_day": 59,
@@ -49587,7 +49595,8 @@
     "foreign_flow_regular_window": "Dec 21-23 2026 3-day regular",
     "foreign_flow_all_market_last": 31.16,
     "foreign_flow_ytd_billion_IDR": -106660,
-    "updated": "2026-12-30T07:00+07:00"
+    "updated": "2026-12-30T07:00+07:00",
+    "ihsg_note": "FINAL year-end 2026 close (multi-source confirmed this session 9+ sources). Thu Dec 31 2026 was itself IDX holiday (BEI meliburkan perdagangan). Fri Jan 1 2027 IDX CLOSED New Year \u2014 stale-by-holiday. Next live print earliest Mon Jan 4 else Tue Jan 5."
   },
   "research": {
     "date": "2027-01-01",
@@ -49595,14 +49604,15 @@
     "candidates_ge_6": 1,
     "status": "HOLIDAY vacuous \u2014 IDX CLOSED New Year Fri Jan 1 2027; 50-ticker scan is CARRY-FORWARD from Thu Dec 31 pre-market; AALI (6) CANDIDATE-BLOCKED-BY-GATE reference carry; crisis-track engagement gate STILL BINDING; full re-scan Mon Jan 5 2027 pre-market Wk 38 Day 1"
   },
-  "last_updated": "2027-01-01T07:05+07:00",
+  "last_updated": "2027-01-01T15:15+07:00",
   "market": {
-    "ihsg_close": 5185.58,
-    "ihsg_close_basis": "Mon Dec 28 2026 sesi I provisional -0.07% to 5,185.58 \u2014 8-source cluster convergent; Tue Dec 29 close PENDING multi-source at 07:00 WIB Dec 30 fire",
-    "ihsg_change_pct": -0.07,
-    "ihsg_last": 5185.58,
-    "ihsg_last_label": "Mon Dec 28 2026 sesi I -0.07% 5,185.58 provisional (Day-2-stale); Wed Dec 23 5,189.21 reconciled fallback (Day-7-stale)",
-    "ihsg_source": "RRI + infobanknews + beritasatu + journalarta + koranmanado + sultramedia + disway + qoo10 sesi I cluster convergent 5,185-5,186; Tue Dec 29 close PENDING"
+    "ihsg_close": 5151.49,
+    "ihsg_close_basis": "Wed Dec 30 2026 FINAL year-end 2026 close 5,151.49 (+0.60%) MULTI-SOURCE CONFIRMED THIS SESSION (9+ sources: CNBC Indonesia + databoks katadata + Bisnis + journalarta + bareksa + swa + bloombergtechnoz + pusatdata kontan + VOI). Thu Dec 31 2026 was itself an IDX holiday (BEI meliburkan perdagangan) \u2014 confirmed multi-source, resolves prior pending framing. IHSG 2026 full-year: -40.42% vs 2025 close 8,646.94. Year range: 4,904.29 Nov 3 low \u2192 9,134.70 Jan 20 high. Foreign net sell 2026: Rp 103.94 triliun. Fri Jan 1 2027 IDX CLOSED New Year \u2014 no intraday print today.",
+    "ihsg_change_pct": 0.6,
+    "ihsg_last": 5151.49,
+    "ihsg_last_label": "Wed Dec 30 2026 FINAL year-end close 5,151.49 (+0.60%) multi-source confirmed. Next live print earliest Mon Jan 4 2027 else Tue Jan 5 post New Year + weekend + possible cuti bersama.",
+    "ihsg_source": "RRI + infobanknews + beritasatu + journalarta + koranmanado + sultramedia + disway + qoo10 sesi I cluster convergent 5,185-5,186; Tue Dec 29 close PENDING",
+    "market_status": "CLOSED \u2014 New Year 2027 holiday (Fri Jan 1). Weekend Sat Jan 2 + Sun Jan 3. Mon Jan 4 pending cuti bersama confirm."
   },
   "pre_market": {
     "date": "2027-01-01",
